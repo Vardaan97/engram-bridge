@@ -1,0 +1,15 @@
+2D final budget heartbeat, minutes and USD 136.2370400706927 11.353086672557724
+311 bypass elapsed min 28.172 stage seconds 1690.33
+311 stitched elapsed min 50.483 stage seconds 1338.65
+  final labels/s incl masked 5262.26 fit min 19.004 remaining stage seconds 198.43 peak GiB [101.02352952957153]
+311 stitched-permuted elapsed min 71.508 stage seconds 1261.51
+  final labels/s incl masked 5283.45 fit min 18.927 remaining stage seconds 125.87 peak GiB [101.02352952957153]
+311 qwen-only elapsed min 92.344 stage seconds 1250.12
+  final labels/s incl masked 5261.61 fit min 19.006 remaining stage seconds 109.76 peak GiB [101.02352952957153]
+457 bypass elapsed min 93.337 stage seconds 59.6
+457 stitched elapsed min 115.036 stage seconds 1301.97
+  final labels/s incl masked 5356.24 fit min 18.67 remaining stage seconds 181.76 peak GiB [101.02352952957153]
+457 stitched-permuted elapsed min 135.943 stage seconds 1254.37
+  final labels/s incl masked 5281.21 fit min 18.935 remaining stage seconds 118.24 peak GiB [101.02352952957153]
+last arm to complete incl four reference passes, seconds 22.336750507354736
+actual completion min 136.31486186186473

@@ -1,0 +1,44 @@
+{
+  "all": {
+    "n": 512,
+    "arms": {
+      "stitched": {
+        "em": 0.150390625,
+        "gold_logp": -9.98932649956987,
+        "gold_logp_per_token": -2.5577674669413013
+      }
+    },
+    "paired": {},
+    "em_n": 512,
+    "gold_logp_n": 512,
+    "gold_logp_per_token_n": 512
+  },
+  "nq_open": {
+    "n": 256,
+    "arms": {
+      "stitched": {
+        "em": 0.125,
+        "gold_logp": -8.963771393056959,
+        "gold_logp_per_token": -2.5072161932302164
+      }
+    },
+    "paired": {},
+    "em_n": 256,
+    "gold_logp_n": 256,
+    "gold_logp_per_token_n": 256
+  },
+  "squad": {
+    "n": 256,
+    "arms": {
+      "stitched": {
+        "em": 0.17578125,
+        "gold_logp": -11.014881606082781,
+        "gold_logp_per_token": -2.608318740652386
+      }
+    },
+    "paired": {},
+    "em_n": 256,
+    "gold_logp_n": 256,
+    "gold_logp_per_token_n": 256
+  }
+}

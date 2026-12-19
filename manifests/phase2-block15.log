@@ -1,0 +1,6 @@
+PASS block 15 native vs short-context attention BF16
+PASS real frozen block 15 input gradient real 0.00046226935228332877
+PASS real frozen block 15 input gradient permuted 0.0006828919285908341
+PASS real frozen block 15 input gradient qwen-only 0.0025879947934299707
+PASS real frozen block 15 input gradient stitched 0.006554318126291037
+PASS real frozen block 15 input gradient stitched-permuted 0.005567590240389109

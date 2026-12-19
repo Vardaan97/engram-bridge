@@ -1,0 +1,17 @@
+{
+  "split": "confirm",
+  "seeds": [
+    311,
+    457
+  ],
+  "comparison": "stitched minus stitched-permuted",
+  "labels": 824320,
+  "documents": 696,
+  "success": true,
+  "delta_nll": -0.005278608152211453,
+  "delta_ppl_percent": -0.5264700781479731,
+  "ci95_delta_nll": [
+    -0.006012506049709961,
+    -0.004583871186985508
+  ]
+}

@@ -1,0 +1,11 @@
+QA Counter({'squad': 256, 'nq_open': 256})
+train code 2500096 labels 632 documents
+train en 12499968 labels 3723 documents
+train hi 4999936 labels 2009 documents
+eval code 196608 labels 138 documents
+eval en 262144 labels 161 documents
+eval external_code 98304 labels 150 documents
+eval external_en 98304 labels 128 documents
+eval external_hi 73728 labels 93 documents
+eval hi 196608 labels 128 documents
+PASS disjoint documents, unique blocks, hashes, counts and QA splits

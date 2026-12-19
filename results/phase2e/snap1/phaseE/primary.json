@@ -1,0 +1,14 @@
+{
+  "split": "confirm",
+  "seed": 311,
+  "comparison": "combined-real minus qwen-only",
+  "labels": 824320,
+  "documents": 696,
+  "success": false,
+  "delta_nll": -9.447192058930018e-05,
+  "delta_ppl_percent": -0.009446745825793305,
+  "ci95_delta_nll": [
+    -0.0005340116752109384,
+    0.0003754464846660496
+  ]
+}

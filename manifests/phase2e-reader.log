@@ -1,0 +1,2 @@
+PASS 14,155,784 trainables, 4096+1024 columns, BF16 bit-exact zero init and live gradients
+PASS full wkv oracle, signed Qwen banks, selected donor gates, masking, bypass and row sensitivity

@@ -1,0 +1,110 @@
+{
+  "version": 3,
+  "length": 256,
+  "counts": [
+    [
+      "en",
+      48828,
+      1024
+    ],
+    [
+      "hi",
+      19531,
+      768
+    ],
+    [
+      "code",
+      9766,
+      768
+    ],
+    [
+      "external_hi",
+      0,
+      288
+    ],
+    [
+      "external_en",
+      0,
+      384
+    ],
+    [
+      "external_code",
+      0,
+      384
+    ]
+  ],
+  "qa": 512,
+  "q_sha": "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e",
+  "d_sha": "c90dfa01249db1be4245780a052ede752e1361c612ac6d08e2bdada7d599476b",
+  "files": {
+    "train.ids.npy": "19621cc30487897e5ecf2281ffb35679c5f69424308a720d56890b2c698a4e50",
+    "train.win.npy": "747bcedbd52e597adc48c98d3749464eab3cf361e4bd0c0aa9e5c043cf9f355e",
+    "train.valid.npy": "cad81573c49f0e5dc5641aa2697cb15ef628a0e03a5f2574fd336064736fae55",
+    "train.json": "3d733101bd85ada03964ac6a6bb122d9707ff401a5e74e27cedaf75068df06a2",
+    "eval.ids.npy": "e747311ae03b85275de49ea8501a6e5a715318eef1a0876a2ce1fe5b86269996",
+    "eval.win.npy": "1d7e2a19ce86d6f11264ce6ecfbba5c7436e2b166b5554cda3bc1dd8bd1c08f1",
+    "eval.valid.npy": "1a0f9c44a905609b986584d7a5ff89132df6db544838d086cb4763d72053255f",
+    "eval.json": "91e264643241db09d2890cd0f3cdab3365871eee36cbc8485d62871db796a4ad",
+    "qa.json": "0e27932bda9caacba78a25c822eae1b0b0667d06f33ad0ccc454ce329045c807"
+  },
+  "sources": {
+    "hi.parquet": {
+      "url": "https://huggingface.co/datasets/wikimedia/wikipedia/resolve/b04c8d1ceb2f5cd4588862100d08de323dccfbaa/20231101.hi/train-00000-of-00002.parquet",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Hindi Wikipedia contributors, 2023-11-01",
+      "sha256": "48001d229cb28d1e74c1f6bac76a1d0ccfc2ffa05c8fb9c2201a5b56108e7c58",
+      "bytes": 134883945
+    },
+    "qa.parquet": {
+      "url": "https://huggingface.co/datasets/rajpurkar/squad/resolve/7b6d24c440a36b6815f21b70d25016731768db1f/plain_text/validation-00000-of-00001.parquet",
+      "license": "CC BY-SA 4.0",
+      "attribution": "SQuAD 1.1 validation, Rajpurkar et al.",
+      "sha256": "8c6646d36bd5a95061e076788cf3161d11f6f3e7d625dac7a83bbed0a49f69f7",
+      "bytes": 1819889
+    },
+    "python.tgz": {
+      "url": "https://www.python.org/ftp/python/3.12.8/Python-3.12.8.tgz",
+      "license": "PSF License v2, see included LICENSE",
+      "attribution": "Python Software Foundation, CPython 3.12.8 Lib/**/*.py",
+      "sha256": "5978435c479a376648cb02854df3b892ace9ed7d32b1fead652712bee9d03a45",
+      "bytes": 27078774
+    },
+    "en-clean.parquet": {
+      "url": "https://huggingface.co/datasets/wikimedia/wikipedia/resolve/b04c8d1ceb2f5cd4588862100d08de323dccfbaa/20231101.en/train-00000-of-00041.parquet",
+      "license": "CC BY-SA 3.0",
+      "attribution": "English Wikipedia contributors, 2023-11-01",
+      "sha256": "382e7f6f09e488b24793a7f7cfc659879d5a22da2cf2efec6491665f0c019677",
+      "bytes": 420296449
+    },
+    "nq.parquet": {
+      "url": "https://huggingface.co/datasets/google-research-datasets/nq_open/resolve/5dd9790a83002ad084ddeb7c420dc716852c6f28/nq_open/validation-00000-of-00001.parquet",
+      "license": "CC BY-SA 3.0 (NQ-Open dataset card)",
+      "attribution": "Natural Questions Open, Google Research, Lee et al., validation split",
+      "sha256": "b074bed0bccb56fa1551a8ac1c9c51ce89bc11c7fbb6a9c713b2c33a98531e12",
+      "bytes": 213603
+    },
+    "django.tgz": {
+      "url": "https://files.pythonhosted.org/packages/e4/17/834e3e08d590dcc27d4cc3c5cd4e2fb757b7a92bab9de8ee402455732952/Django-5.1.5.tar.gz",
+      "license": "BSD-3-Clause",
+      "attribution": "Django Software Foundation, Django 5.1.5",
+      "bytes": 10700031,
+      "sha256": "19bbca786df50b9eca23cee79d495facf55c8f5c54c529d9bf1fe7b5ea086af3"
+    },
+    "en.zip": {
+      "url": "https://object.pouta.csc.fi/OPUS-GlobalVoices/v2018q4/raw/en.zip",
+      "license": "CC BY 3.0",
+      "attribution": "Global Voices authors and translators in eval.json, OPUS 2018Q4, Tiedemann 2012",
+      "bytes": 115069300,
+      "sha256": "974c2b104717a99662e6756272e2463989e7e78002e1a78e8e0e83c046fa9b3f"
+    },
+    "hi.zip": {
+      "url": "https://object.pouta.csc.fi/OPUS-GlobalVoices/v2018q4/raw/hi.zip",
+      "license": "CC BY 3.0",
+      "attribution": "Global Voices authors and translators in eval.json, OPUS 2018Q4, Tiedemann 2012",
+      "bytes": 324537,
+      "sha256": "f495a710bd15af671f0acfc83bb76b1961edee43406d92b15e893759d0d501ed"
+    }
+  },
+  "previous": "7f5cb27025defcb6bc69c45e66587ff962caedac66b09568857f6c85e0e0be5c",
+  "base_manifest": "f69b5ff1afeffc50df4414eb98247be706f71bb183c66a9ceed86d052df4278b"
+}

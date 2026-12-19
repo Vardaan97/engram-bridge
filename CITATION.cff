@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use the experiment code or results."
+title: "engram-bridge: Cross-model transfer of a frozen Engram table through a causal tokeniser bridge"
+type: software
+authors:
+  - name: Vardaan97
+license: Apache-2.0
+keywords:
+  - language models
+  - tokenisation
+  - conditional memory
+  - model stitching

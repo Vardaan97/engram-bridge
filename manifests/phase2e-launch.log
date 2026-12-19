@@ -1,0 +1,16 @@
+Phase 2E budget elapsed
+phase2.tar.gz: OK
+ckpt/phaseD/seed-311/qwen-only.pt: OK
+final/phaseD/spec.json: OK
+final/phaseD/seed-311/losses.json: OK
+final/phaseD/seed-457/losses.json: OK
+final/phaseD/seed-311/qa-records.json: OK
+final/phaseD/seed-457/qa-records.json: OK
+Check hf sandbox exec fixture -- bash -lc 'tail -30 /data/results/launch.log; true'
+Check hf sandbox exec fixture -- bash -lc 'tail -30 /data/results/launch.log; true'
+PASS private input archive contains only Qwen-only 311 and five pinned JSON files
+PASS syntax, local transport mock, invalid caps, fresh and resume, no resume copies
+PASS source allowlist 39 files
+PASS outer timeout maps to 75 and kill grace is inside cap
+PASS supervisor propagates failed fit as exit 1, distinct from STOP 75
+PASS persisted allocation, unchanged resume clock, exit codes, STOP before/during staging

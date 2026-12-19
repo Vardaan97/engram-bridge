@@ -1,0 +1,29 @@
+QA Counter({'squad': 256, 'nq_open': 256})
+train en 12499968 labels 3171 documents
+train hi 4999936 labels 2009 documents
+train code 2500096 labels 632 documents
+eval en 262144 labels 147 documents
+eval hi 196608 labels 128 documents
+eval code 196608 labels 138 documents
+PASS disjoint documents, unique blocks, hashes, counts and QA splits
+oracle 4000
+oracle 8000
+oracle 12000
+oracle 16000
+oracle 20000
+oracle 24000
+oracle 28000
+oracle 32000
+oracle 36000
+oracle 40000
+oracle 44000
+oracle 48000
+oracle 52000
+oracle 56000
+oracle 60000
+oracle 64000
+oracle 68000
+oracle 72000
+oracle 76000
+oracle 80000
+PASS all 20655360 positions against exact full prefix oracle

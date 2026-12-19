@@ -1,0 +1,25 @@
+[
+  {
+    "id": "571c3c47dd7acb1400e4c09f",
+    "arms": {
+      "bypass": {
+        "prediction": "Water.",
+        "em": 1,
+        "gold_logp": -4.215265274047852,
+        "gold_logp_per_token": -4.215265274047852
+      },
+      "real": {
+        "prediction": "Water.",
+        "em": 1,
+        "gold_logp": -4.335445404052734,
+        "gold_logp_per_token": -4.335445404052734
+      },
+      "permuted": {
+        "prediction": "Water.",
+        "em": 1,
+        "gold_logp": -4.239664077758789,
+        "gold_logp_per_token": -4.239664077758789
+      }
+    }
+  }
+]

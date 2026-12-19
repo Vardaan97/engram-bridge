@@ -1,0 +1,1020 @@
+Fri Dec 18 10:57:38 UTC 2026
+Staging pinned public inputs
+Collecting transformers==5.24.1
+  Downloading transformers-5.24.1-py3-none-any.whl.metadata (31 kB)
+Collecting tokenizers==0.23.3
+  Downloading tokenizers-0.23.3-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (9.8 kB)
+Collecting safetensors==0.8.0
+  Downloading safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.2 kB)
+Requirement already satisfied: numpy<2.6,>=2.2 in /usr/local/lib/python3.12/dist-packages (2.5.2)
+Collecting pyarrow==26.0.1
+  Downloading pyarrow-26.0.1-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (3.0 kB)
+Requirement already satisfied: sympy==1.14.0 in /usr/local/lib/python3.12/dist-packages (1.14.0)
+Collecting huggingface-hub<3.0,>=1.31.0 (from transformers==5.24.1)
+  Downloading huggingface_hub-2.8.0-py3-none-any.whl.metadata (16 kB)
+Requirement already satisfied: packaging>=20.0 in /usr/local/lib/python3.12/dist-packages (from transformers==5.24.1) (26.3)
+Requirement already satisfied: pyyaml>=5.1 in /usr/local/lib/python3.12/dist-packages (from transformers==5.24.1) (6.0.3)
+Collecting regex>=2025.10.22 (from transformers==5.24.1)
+  Downloading regex-2026.12.10-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (42 kB)
+Collecting typer (from transformers==5.24.1)
+  Downloading typer-0.29.4-py3-none-any.whl.metadata (16 kB)
+Collecting tqdm>=4.60 (from transformers==5.24.1)
+  Downloading tqdm-4.70.2-py3-none-any.whl.metadata (57 kB)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in /usr/local/lib/python3.12/dist-packages (from sympy==1.14.0) (1.3.0)
+Collecting click<9.0.0,>=8.4.2 (from huggingface-hub<3.0,>=1.31.0->transformers==5.24.1)
+  Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+Requirement already satisfied: filelock>=3.10.0 in /usr/local/lib/python3.12/dist-packages (from huggingface-hub<3.0,>=1.31.0->transformers==5.24.1) (3.32.5)
+Requirement already satisfied: fsspec>=2023.5.0 in /usr/local/lib/python3.12/dist-packages (from huggingface-hub<3.0,>=1.31.0->transformers==5.24.1) (2026.7.0)
+Collecting hf-xet<2.0.0,>=1.8.0 (from huggingface-hub<3.0,>=1.31.0->transformers==5.24.1)
+  Downloading hf_xet-1.8.2-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (4.9 kB)
+Collecting httpx2<3,>=2.0.0 (from huggingface-hub<3.0,>=1.31.0->transformers==5.24.1)
+  Downloading httpx2-2.18.1-py3-none-any.whl.metadata (9.7 kB)
+Requirement already satisfied: typing-extensions>=4.1.0 in /usr/local/lib/python3.12/dist-packages (from huggingface-hub<3.0,>=1.31.0->transformers==5.24.1) (4.16.0)
+Collecting anyio>=4.10 (from httpx2<3,>=2.0.0->huggingface-hub<3.0,>=1.31.0->transformers==5.24.1)
+  Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+Collecting httpcore2==2.18.1 (from httpx2<3,>=2.0.0->huggingface-hub<3.0,>=1.31.0->transformers==5.24.1)
+  Downloading httpcore2-2.18.1-py3-none-any.whl.metadata (31 kB)
+Requirement already satisfied: idna>=3.18 in /usr/local/lib/python3.12/dist-packages (from httpx2<3,>=2.0.0->huggingface-hub<3.0,>=1.31.0->transformers==5.24.1) (3.19)
+Collecting truststore>=0.10 (from httpx2<3,>=2.0.0->huggingface-hub<3.0,>=1.31.0->transformers==5.24.1)
+  Downloading truststore-0.10.5-py3-none-any.whl.metadata (4.5 kB)
+Collecting h11>=0.16 (from httpcore2==2.18.1->httpx2<3,>=2.0.0->huggingface-hub<3.0,>=1.31.0->transformers==5.24.1)
+  Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+Collecting pydantic>=2.5.3 (from typer->transformers==5.24.1)
+  Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+Collecting shellingham>=1.3.0 (from typer->transformers==5.24.1)
+  Downloading shellingham-1.5.4-py2.py3-none-any.whl.metadata (3.5 kB)
+Collecting rich>=13.8.0 (from typer->transformers==5.24.1)
+  Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+Collecting annotated-doc>=0.0.2 (from typer->transformers==5.24.1)
+  Downloading annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
+Collecting annotated-types>=0.6.0 (from pydantic>=2.5.3->typer->transformers==5.24.1)
+  Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+Collecting pydantic-core==2.50.5 (from pydantic>=2.5.3->typer->transformers==5.24.1)
+  Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+Collecting typing-inspection>=0.4.4 (from pydantic>=2.5.3->typer->transformers==5.24.1)
+  Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+Collecting markdown-it-py>=2.2.0 (from rich>=13.8.0->typer->transformers==5.24.1)
+  Downloading markdown_it_py-4.4.0-py3-none-any.whl.metadata (8.1 kB)
+Requirement already satisfied: pygments<3.0.0,>=2.13.0 in /usr/local/lib/python3.12/dist-packages (from rich>=13.8.0->typer->transformers==5.24.1) (2.21.0)
+Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=13.8.0->typer->transformers==5.24.1)
+  Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+Downloading transformers-5.24.1-py3-none-any.whl (13.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 13.6/13.6 MB 44.4 MB/s  0:00:00
+Downloading tokenizers-0.23.3-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.4/3.4 MB 120.3 MB/s  0:00:00
+Downloading safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (516 kB)
+Downloading pyarrow-26.0.1-cp312-cp312-manylinux_2_28_x86_64.whl (55.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 55.0/55.0 MB 291.9 MB/s  0:00:00
+Downloading huggingface_hub-2.8.0-py3-none-any.whl (874 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 874.9/874.9 kB 1.2 GB/s  0:00:00
+Downloading click-8.5.1-py3-none-any.whl (126 kB)
+Downloading hf_xet-1.8.2-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.4/4.4 MB 561.8 MB/s  0:00:00
+Downloading httpx2-2.18.1-py3-none-any.whl (99 kB)
+Downloading httpcore2-2.18.1-py3-none-any.whl (87 kB)
+Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+Downloading regex-2026.12.10-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (824 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 824.5/824.5 kB 1.2 GB/s  0:00:00
+Downloading tqdm-4.70.2-py3-none-any.whl (80 kB)
+Downloading truststore-0.10.5-py3-none-any.whl (19 kB)
+Downloading typer-0.29.4-py3-none-any.whl (123 kB)
+Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 854.9 MB/s  0:00:00
+Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+Downloading markdown_it_py-4.4.0-py3-none-any.whl (100 kB)
+Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Downloading shellingham-1.5.4-py2.py3-none-any.whl (9.8 kB)
+Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+Installing collected packages: typing-inspection, truststore, tqdm, shellingham, safetensors, regex, pydantic-core, pyarrow, mdurl, hf-xet, h11, click, anyio, annotated-types, annotated-doc, pydantic, markdown-it-py, httpcore2, rich, httpx2, typer, huggingface-hub, tokenizers, transformers
+  Attempting uninstall: click
+    Found existing installation: click 8.3.3
+    Uninstalling click-8.3.3:
+      Successfully uninstalled click-8.3.3
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+spin 0.18 requires click!=8.3.0,<8.4,>=8, but you have click 8.5.1 which is incompatible.
+Successfully installed annotated-doc-0.0.7 annotated-types-0.8.0 anyio-4.16.0 click-8.5.1 h11-0.16.0 hf-xet-1.8.2 httpcore2-2.18.1 httpx2-2.18.1 huggingface-hub-2.8.0 markdown-it-py-4.4.0 mdurl-0.1.2 pyarrow-26.0.1 pydantic-2.14.4 pydantic-core-2.50.5 regex-2026.12.10 rich-15.0.0 safetensors-0.8.0 shellingham-1.5.4 tokenizers-0.23.3 tqdm-4.70.2 transformers-5.24.1 truststore-0.10.5 typer-0.29.4 typing-inspection-0.4.5
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Downloading bytes:           |  0.00B
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]
+tokenizer-compat/tokenizer.json: reconstructing file:   0%|          |  0.00B / 13.3MB
+tokenizer-compat/tokenizer.json: downloading bytes:           |  0.00B
+model.safetensors.index.json:   0%|          | 0.00/150k [00:00<?, ?B/s]
+Reconstructing (incomplete total...):   0%|          |  0.00B /  102GB
+Reconstructing (incomplete total...):   0%|          |  0.00B /  102GB
+model.safetensors.index.json: 100%|██████████| 150k/150k [00:00<00:00, 2.22MB/s]
+Downloading bytes:           |  0.00B
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B
+Fetching 36 files:   0%|          | 0/36 [00:00<?, ?it/s]
+Reconstructing (incomplete total...):   0%|          |  0.00B / 7.68GB
+Reconstructing (incomplete total...):   0%|          |  0.00B / 7.68GB
+Reconstructing (incomplete total...):   0%|          |  0.00B / 11.5GB
+Reconstructing (incomplete total...):   0%|          |  0.00B / 15.4GB
+Reconstructing (incomplete total...):   0%|          | 3.31kB /  102GB
+Reconstructing (incomplete total...):   0%|          | 3.31kB /  102GB
+Reconstructing (incomplete total...):   0%|          |  0.00B / 15.4GB
+Reconstructing (incomplete total...):   0%|          | 3.83kB / 19.2GB
+Reconstructing (incomplete total...):   0%|          | 13.8MB /  102GB
+Downloading bytes:           | 14.6MB,   ???B/s
+Downloading bytes:           |  187MB, 14.1MB/s
+Reconstructing (incomplete total...):   0%|          |  270MB /  102GB
+Downloading bytes:           |  367MB,  106MB/s
+Reconstructing (incomplete total...):   0%|          |  416MB /  102GB,  106MB/s
+Downloading bytes:           |  646MB,  139MB/s
+tokenizer-compat/tokenizer.json: downloading bytes:           | 16.9kB
+Downloading bytes:           | 20.7kB
+Downloading bytes:           |  965MB,  194MB/s
+tokenizer-compat/tokenizer.json: reconstructing file: 100%|██████████| 13.3MB / 13.3MB
+tokenizer-compat/tokenizer.json: downloading bytes: ██████████| 5.67MB,  499kB/s
+tokenizer-compat/tokenizer.json: downloading bytes: ██████████| 5.67MB,  499kB/s
+tokenizer-compat/tokenizer.json: reconstructing file: 100%|██████████| 13.3MB / 13.3MB, 1.17MB/s
+Reconstructing (incomplete total...):   1%|          |  819MB /  102GB,  106MB/s
+wikitext-103-raw-v1/train-00000-of-00002(…): reconstructing file:   0%|          |  0.00B /  157MB
+wikitext-103-raw-v1/train-00000-of-00002(…): downloading bytes:           |  0.00B
+Downloading bytes:           | 99.0MB, 4.47kB/s
+Downloading bytes:           | 99.0MB, 38.0MB/s
+Reconstructing (incomplete total...):   0%|          | 67.1MB / 19.2GB
+Downloading bytes: ▎         |  622MB, 38.0MB/s
+Downloading bytes: ▎         |  622MB,  264MB/s
+Reconstructing (incomplete total...):   5%|▌         | 1.02GB / 19.2GB, 10.9MB/s
+Downloading bytes: ▋         | 1.26GB,  264MB/s
+Reconstructing (incomplete total...):   9%|▉         | 1.71GB / 19.2GB,  176MB/s
+Downloading bytes: ▉         | 1.92GB,  368MB/s
+Reconstructing (incomplete total...):  14%|█▎        | 2.60GB / 19.2GB,  278MB/s
+Downloading bytes: █▍        | 2.77GB,  451MB/s
+Downloading bytes: █▍        | 2.80GB,  717MB/s
+Downloading bytes: █▍        | 2.80GB,  717MB/s
+Reconstructing (incomplete total...):  19%|█▉        | 3.69GB / 19.2GB,  414MB/s
+Downloading bytes: █▊        | 3.55GB,  717MB/s
+Reconstructing (incomplete total...):  23%|██▎       | 4.48GB / 19.2GB,  550MB/s
+Downloading bytes: ██▎       | 4.50GB,  676MB/s
+Reconstructing (incomplete total...):  30%|███       | 5.84GB / 19.2GB,  587MB/s
+Downloading bytes: ██▉       | 5.57GB,  753MB/s
+Downloading bytes: ███▌      | 6.74GB,  830MB/s
+Reconstructing (incomplete total...):  36%|███▌      | 6.89GB / 19.2GB,  772MB/s
+Fetching 36 files:   6%|▌         | 2/36 [00:14<04:07,  7.29s/it]
+Reconstructing (incomplete total...):  35%|███▍      | 7.98GB / 23.0GB,  803MB/s
+Downloading bytes: ███▌      | 8.20GB,  930MB/s
+Reconstructing (incomplete total...):  38%|███▊      | 8.79GB / 23.0GB,  803MB/s
+Downloading bytes: ████▏     | 9.58GB, 1.08GB/s
+Downloading bytes: ████▏     | 9.58GB, 1.22GB/s
+Reconstructing (incomplete total...):  45%|████▌     | 10.4GB / 23.0GB, 1.06GB/s
+Fetching 36 files:   8%|▊         | 3/36 [00:16<02:49,  5.13s/it]
+Reconstructing (incomplete total...):  42%|████▏     | 11.2GB / 26.9GB, 1.21GB/s
+Downloading bytes: ████      | 11.1GB, 1.22GB/s
+Reconstructing (incomplete total...):  48%|████▊     | 13.0GB / 26.9GB, 1.21GB/s
+Downloading bytes:           | 1.24GB,  239MB/s
+Fetching 36 files:  11%|█         | 4/36 [00:18<02:00,  3.76s/it]
+Reconstructing (incomplete total...):  44%|████▍     | 13.6GB / 30.7GB, 1.43GB/s
+Reconstructing (incomplete total...):   1%|          | 1.09GB /  102GB,  176MB/s
+Downloading bytes: ▎         | 2.58GB, 49.0MB/s
+Reconstructing (incomplete total...):   2%|▏         | 1.89GB /  102GB, 45.4MB/s
+Downloading bytes: ▍         | 4.29GB,  161MB/s
+Reconstructing (incomplete total...):   4%|▍         | 3.97GB /  102GB,  109MB/s
+Downloading bytes: ▌         | 6.15GB,  332MB/s
+Reconstructing (incomplete total...):   6%|▌         | 5.65GB /  102GB,  308MB/s
+Downloading bytes: ▊         | 8.11GB,  539MB/s
+Downloading bytes: ▉         | 10.1GB,  771MB/s
+Reconstructing (incomplete total...):   8%|▊         | 8.33GB /  102GB,  483MB/s
+Downloading bytes: █▏        | 12.0GB,  999MB/s
+Reconstructing (incomplete total...):  11%|█         | 11.0GB /  102GB,  741MB/s
+wikitext-103-raw-v1/train-00000-of-00002(…): downloading bytes:           | 16.9kB
+Downloading bytes: ████      | 12.4GB, 1.29GB/s
+wikitext-103-raw-v1/train-00000-of-00002(…): downloading bytes: ██▋       | 41.7MB, 2.53MB/s
+Downloading bytes: ████▍     | 13.7GB,  426MB/s
+Reconstructing (incomplete total...):  13%|█▎        | 12.9GB /  102GB, 1.04GB/s
+Reconstructing (incomplete total...):  48%|████▊     | 14.6GB / 30.7GB, 1.43GB/s
+wikitext-103-raw-v1/train-00000-of-00002(…): reconstructing file:  48%|████▊     | 74.6MB /  157MB
+wikitext-103-raw-v1/train-00000-of-00002(…): downloading bytes: ███████▊  |  123MB, 8.31MB/s
+Downloading bytes: ████▉     | 15.2GB,  533MB/s
+Reconstructing (incomplete total...):  53%|█████▎    | 16.2GB / 30.7GB,  502MB/s
+Downloading bytes: █▎        | 13.7GB, 1.18GB/s
+wikitext-103-raw-v1/train-00000-of-00002(…): downloading bytes: ██████████|  157MB, 10.7MB/s
+wikitext-103-raw-v1/train-00000-of-00002(…): downloading bytes: ██████████|  157MB, 10.7MB/s
+wikitext-103-raw-v1/train-00000-of-00002(…): reconstructing file: 100%|██████████|  157MB /  157MB, 11.3MB/s
+20231101.hi/train-00000-of-00002.parquet: reconstructing file:   0%|          |  0.00B /  135MB
+20231101.hi/train-00000-of-00002.parquet: downloading bytes:           |  0.00B
+Downloading bytes: █████▎    | 16.3GB,  662MB/s
+Reconstructing (incomplete total...):  61%|██████    | 18.7GB / 30.7GB,  617MB/s
+Downloading bytes: █▍        | 15.1GB,  843MB/s
+Fetching 36 files:  14%|█▍        | 5/36 [00:28<03:07,  6.06s/it]
+Reconstructing (incomplete total...):  55%|█████▌    | 19.1GB / 34.6GB,  860MB/s
+Reconstructing (incomplete total...):  50%|█████     | 19.2GB / 38.4GB,  860MB/s
+Downloading bytes: █▋        | 17.4GB,  913MB/s
+Reconstructing (incomplete total...):  15%|█▌        | 15.7GB /  102GB, 1.07GB/s
+Downloading bytes: █▉        | 19.2GB, 1.18GB/s
+Downloading bytes: ████▌     | 17.4GB,  723MB/s
+Reconstructing (incomplete total...):  18%|█▊        | 18.3GB /  102GB,  901MB/s
+Reconstructing (incomplete total...):  53%|█████▎    | 20.3GB / 38.4GB,  860MB/s
+Downloading bytes: ████▊     | 18.7GB,  597MB/s
+Reconstructing (incomplete total...):  20%|█▉        | 20.3GB /  102GB, 1.16GB/s
+Downloading bytes: ██        | 20.9GB, 1.31GB/s
+Reconstructing (incomplete total...):  56%|█████▋    | 21.6GB / 38.4GB,  722MB/s
+Downloading bytes: █████▎    | 20.4GB,  710MB/s
+Reconstructing (incomplete total...):  62%|██████▏   | 23.7GB / 38.4GB,  801MB/s
+Downloading bytes: █████▊    | 22.5GB,  910MB/s
+Fetching 36 files:  19%|█▉        | 7/36 [00:34<02:09,  4.46s/it]
+Reconstructing (incomplete total...):  60%|█████▉    | 25.2GB / 42.1GB, 1.02GB/s
+Downloading bytes: ██▏       | 22.4GB, 1.19GB/s
+Reconstructing (incomplete total...):  22%|██▏       | 22.0GB /  102GB, 1.26GB/s
+Reconstructing (incomplete total...):  62%|██████▏   | 26.3GB / 42.1GB, 1.02GB/s
+Downloading bytes: █████▊    | 24.4GB, 1.16GB/s
+Downloading bytes: ██▎       | 23.7GB, 1.02GB/s
+Reconstructing (incomplete total...):  68%|██████▊   | 28.5GB / 42.1GB, 1.31GB/s
+Downloading bytes: ██████▏   | 26.0GB, 1.33GB/s
+Downloading bytes: ██████▏   | 26.1GB, 1.38GB/s
+Fetching 36 files:  22%|██▏       | 8/36 [00:36<01:47,  3.85s/it]
+Reconstructing (incomplete total...):  66%|██████▌   | 30.2GB / 45.8GB, 1.51GB/s
+Downloading bytes: ██▍       | 25.0GB, 1.03GB/s
+Reconstructing (incomplete total...):  24%|██▎       | 24.0GB /  102GB, 1.06GB/s
+Reconstructing (incomplete total...):  67%|██████▋   | 30.7GB / 45.8GB, 1.51GB/s
+Reconstructing (incomplete total...):  63%|██████▎   | 30.7GB / 49.0GB, 1.49GB/s
+Downloading bytes: ██▋       | 27.6GB, 1.10GB/s
+Reconstructing (incomplete total...):  25%|██▌       | 25.7GB /  102GB, 1.03GB/s
+20231101.hi/train-00000-of-00002.parquet: downloading bytes:           |  135kB
+Downloading bytes: ██▉       | 30.0GB, 1.43GB/s
+Reconstructing (incomplete total...):  27%|██▋       | 27.2GB /  102GB, 1.07GB/s
+20231101.hi/train-00000-of-00002.parquet: downloading bytes: ████▉     | 66.1MB, 4.55MB/s
+Downloading bytes: █████▋    | 27.6GB, 1.38GB/s
+20231101.hi/train-00000-of-00002.parquet: reconstructing file: 100%|██████████|  135MB /  135MB
+20231101.hi/train-00000-of-00002.parquet: downloading bytes: ██████████|  134MB, 10.1MB/s
+20231101.hi/train-00000-of-00002.parquet: downloading bytes: ██████████|  134MB, 10.1MB/s
+20231101.hi/train-00000-of-00002.parquet: reconstructing file: 100%|██████████|  135MB /  135MB, 10.8MB/s
+Reconstructing (incomplete total...):  29%|██▊       | 29.1GB /  102GB, 1.16GB/s
+Downloading bytes: ███▏      | 31.8GB, 1.67GB/s
+plain_text/validation-00000-of-00001.par(…): reconstructing file:   0%|          |  0.00B / 1.82MB
+plain_text/validation-00000-of-00001.par(…): downloading bytes:           |  0.00B
+Reconstructing (incomplete total...):  66%|██████▋   | 32.5GB / 49.0GB, 1.49GB/s
+Downloading bytes: ██████    | 29.5GB,  808MB/s
+Downloading bytes: ██████    | 29.5GB, 1.14GB/s
+Downloading bytes: ██████▎   | 31.2GB, 1.14GB/s
+Downloading bytes: ███▎      | 33.5GB, 1.41GB/s
+Reconstructing (incomplete total...):  70%|███████   | 34.5GB / 49.0GB,  977MB/s
+Downloading bytes: ██████▋   | 32.7GB, 1.26GB/s
+Downloading bytes: ███▍      | 35.0GB, 1.21GB/s
+Fetching 36 files:  28%|██▊       | 10/36 [00:43<01:37,  3.74s/it]
+Reconstructing (incomplete total...):  68%|██████▊   | 35.6GB / 52.3GB, 1.02GB/s
+Reconstructing (incomplete total...):  71%|███████▏  | 37.2GB / 52.3GB, 1.02GB/s
+Reconstructing (incomplete total...):  69%|██████▉   | 38.4GB / 55.5GB, 1.22GB/s
+Downloading bytes: ███▋      | 37.3GB, 1.21GB/s
+Downloading bytes: ███▊      | 38.9GB, 1.46GB/s
+Reconstructing (incomplete total...):  70%|██████▉   | 38.8GB / 55.5GB, 1.22GB/s
+Downloading bytes: ██████▏   | 34.2GB, 1.29GB/s
+Downloading bytes: ████      | 40.7GB, 1.51GB/s
+Reconstructing (incomplete total...):  72%|███████▏  | 40.2GB / 55.5GB, 1.13GB/s
+Downloading bytes: ██████▍   | 35.7GB,  925MB/s
+Reconstructing (incomplete total...):  76%|███████▌  | 42.0GB / 55.5GB, 1.16GB/s
+Fetching 36 files:  33%|███▎      | 12/36 [00:47<01:15,  3.15s/it]
+Reconstructing (incomplete total...):  72%|███████▏  | 42.1GB / 58.7GB, 1.29GB/s
+Downloading bytes: ██████▎   | 37.0GB, 1.03GB/s
+Downloading bytes: ████▏     | 42.3GB, 1.45GB/s
+Reconstructing (incomplete total...):  74%|███████▍  | 43.5GB / 58.7GB, 1.29GB/s
+Downloading bytes: ██████▋   | 39.1GB, 1.08GB/s
+plain_text/validation-00000-of-00001.par(…): downloading bytes: ▎         | 51.7kB
+plain_text/validation-00000-of-00001.par(…): reconstructing file: 100%|██████████| 1.82MB / 1.82MB
+plain_text/validation-00000-of-00001.par(…): downloading bytes: ██████████| 1.79MB,  148kB/s
+plain_text/validation-00000-of-00001.par(…): downloading bytes: ██████████| 1.79MB,  148kB/s
+plain_text/validation-00000-of-00001.par(…): reconstructing file: 100%|██████████| 1.82MB / 1.82MB,  151kB/s
+Reconstructing (incomplete total...):  77%|███████▋  | 45.5GB / 58.7GB, 1.34GB/s
+Downloading bytes: ████▎     | 43.7GB, 1.29GB/s
+Downloading bytes: ██████▉   | 41.0GB, 1.30GB/s
+Reconstructing (incomplete total...):  82%|████████▏ | 48.2GB / 58.7GB, 1.49GB/s
+Fetching 36 files:  36%|███▌      | 13/36 [00:51<01:12,  3.15s/it]
+Reconstructing (incomplete total...):  79%|███████▊  | 48.7GB / 61.9GB, 1.80GB/s
+Downloading bytes: ████▍     | 45.0GB, 1.18GB/s
+Reconstructing (incomplete total...):  75%|███████▌  | 49.0GB / 65.1GB, 1.80GB/s
+Downloading bytes: ██████▌   | 42.7GB, 1.47GB/s  0 train en
+Downloading bytes: ████▌     | 46.3GB, 1.16GB/s
+Reconstructing (incomplete total...):  77%|███████▋  | 50.2GB / 65.1GB, 1.80GB/s
+Downloading bytes: ██████▊   | 44.3GB, 1.36GB/s
+Reconstructing (incomplete total...):  30%|███       | 30.7GB /  102GB, 1.28GB/s  256 train en
+Reconstructing (incomplete total...):  80%|████████  | 52.2GB / 65.1GB, 1.56GB/s
+Downloading bytes: ███████   | 46.1GB, 1.41GB/s
+Downloading bytes: ████▋     | 47.5GB, 1.13GB/s
+Fetching 36 files:  42%|████▏     | 15/36 [00:54<00:54,  2.61s/it]
+Reconstructing (incomplete total...):  79%|███████▉  | 54.3GB / 68.4GB, 1.65GB/s  512 train en
+Reconstructing (incomplete total...):  33%|███▎      | 33.9GB /  102GB,  361MB/s
+Downloading bytes: ███████   | 48.0GB, 1.51GB/s
+Reconstructing (incomplete total...):  80%|████████  | 54.8GB / 68.4GB, 1.65GB/s
+Downloading bytes: ████▊     | 48.6GB, 1.02GB/s
+Downloading bytes: ███████▎  | 49.7GB, 1.59GB/s  768 train
+Fetching 36 files:  44%|████▍     | 16/36 [00:56<00:47,  2.37s/it]
+Reconstructing (incomplete total...):  79%|███████▉  | 56.6GB / 71.6GB, 1.86GB/s   en
+Reconstructing (incomplete total...):  79%|███████▉  | 56.9GB / 71.6GB, 1.86GB/s
+Reconstructing (incomplete total...):  37%|███▋      | 37.1GB /  102GB,  564MB/s
+Downloading bytes: ████▉     | 49.6GB,  976MB/s
+Downloading bytes: ███████▏  | 51.3GB, 1.59GB/s
+Reconstructing (incomplete total...):  83%|████████▎ | 59.3GB / 71.6GB, 1.71GB/s
+Reconstructing (incomplete total...):  40%|███▉      | 40.3GB /  102GB,  785MB/s  1024 train en
+Downloading bytes: ████▉     | 50.7GB,  929MB/s
+Downloading bytes: ███████▍  | 53.3GB, 1.60GB/s
+Fetching 36 files:  47%|████▋     | 17/36 [00:57<00:42,  2.24s/it]
+Reconstructing (incomplete total...):  81%|████████  | 60.6GB / 74.8GB, 1.88GB/s
+Reconstructing (incomplete total...):  82%|████████▏ | 61.6GB / 74.8GB, 1.88GB/s  1280 train en
+Downloading bytes: █████     | 51.6GB,  878MB/s
+Downloading bytes: ███████▎  | 55.2GB, 1.70GB/s
+Reconstructing (incomplete total...):  43%|████▎     | 43.5GB /  102GB, 1.07GB/s
+Reconstructing (incomplete total...):  86%|████████▌ | 64.3GB / 74.8GB, 1.80GB/s
+Downloading bytes: █████▏    | 52.6GB,  898MB/s
+Fetching 36 files:  50%|█████     | 18/36 [00:59<00:39,  2.21s/it]
+Reconstructing (incomplete total...):  83%|████████▎ | 65.0GB / 78.1GB, 1.98GB/s  1536 train en
+Reconstructing (incomplete total...):  80%|████████  | 65.1GB / 81.3GB, 1.98GB/s
+Downloading bytes: ███████   | 57.0GB, 1.73GB/s
+Reconstructing (incomplete total...):  46%|████▌     | 46.7GB /  102GB, 1.24GB/s
+Downloading bytes: █████▎    | 54.2GB,  921MB/s  1792 train en
+Reconstructing (incomplete total...):  51%|█████     | 51.5GB /  102GB, 1.43GB/s
+Downloading bytes: █████▍    | 55.8GB, 1.11GB/s
+Downloading bytes: ███████▏  | 58.6GB, 1.51GB/s
+Reconstructing (incomplete total...):  54%|█████▍    | 55.3GB /  102GB, 1.90GB/s
+Downloading bytes: █████▌    | 57.1GB, 1.21GB/s
+Downloading bytes: ███████▍  | 60.1GB, 1.36GB/s
+Reconstructing (incomplete total...):  82%|████████▏ | 66.6GB / 81.3GB, 1.98GB/s  2048 train en
+Fetching 36 files:  56%|█████▌    | 20/36 [01:03<00:32,  2.02s/it]
+Reconstructing (incomplete total...):  82%|████████▏ | 69.2GB / 84.5GB, 1.26GB/s
+Downloading bytes: █████▊    | 58.6GB, 1.20GB/s
+Reconstructing (incomplete total...):  83%|████████▎ | 70.3GB / 84.5GB, 1.26GB/s
+Downloading bytes: ███████▎  | 61.5GB, 1.35GB/s  2304 train en
+Fetching 36 files:  58%|█████▊    | 21/36 [01:04<00:28,  1.88s/it]
+Reconstructing (incomplete total...):  82%|████████▏ | 71.6GB / 87.7GB, 1.70GB/s
+Downloading bytes: █████▉    | 60.1GB, 1.24GB/s
+Reconstructing (incomplete total...):  58%|█████▊    | 58.9GB /  102GB, 2.26GB/s
+Downloading bytes: ███████▏  | 63.0GB, 1.32GB/s
+Reconstructing (incomplete total...):  83%|████████▎ | 72.5GB / 87.7GB, 1.70GB/s
+Downloading bytes: ██████    | 61.4GB, 1.31GB/s  2560 train en
+Downloading bytes: ███████▎  | 64.4GB, 1.22GB/s
+Downloading bytes: ██████▏   | 63.1GB, 1.31GB/s  2816 train en
+Reconstructing (incomplete total...):  85%|████████▌ | 74.8GB / 87.7GB, 1.57GB/s
+Fetching 36 files:  61%|██████    | 22/36 [01:07<00:29,  2.10s/it]
+Reconstructing (incomplete total...):  82%|████████▏ | 74.8GB / 90.9GB, 1.51GB/s
+Reconstructing (incomplete total...):  61%|██████    | 61.6GB /  102GB, 1.88GB/s
+Downloading bytes: ██████▎   | 64.7GB, 1.40GB/s
+Downloading bytes: ███████▏  | 65.7GB, 1.25GB/s  3072 train en
+Reconstructing (incomplete total...):  64%|██████▍   | 64.8GB /  102GB, 1.61GB/s
+Downloading bytes: ███████▍  | 67.5GB, 1.03GB/s
+Reconstructing (incomplete total...):  84%|████████▍ | 76.7GB / 90.9GB, 1.51GB/s
+Downloading bytes: ██████▌   | 66.2GB, 1.45GB/s
+Downloading bytes: ███████▋  | 69.4GB, 1.21GB/s  3328 train en
+Downloading bytes: ██████▋   | 67.5GB, 1.23GB/s
+Reconstructing (incomplete total...):  86%|████████▌ | 78.3GB / 90.9GB, 1.33GB/s
+Fetching 36 files:  64%|██████▍   | 23/36 [01:11<00:34,  2.66s/it]
+Reconstructing (incomplete total...):  84%|████████▍ | 79.5GB / 94.2GB, 1.28GB/s  3584 train en
+Downloading bytes: ██████▊   | 69.6GB, 1.21GB/s
+Downloading bytes: ███████   | 72.2GB, 1.41GB/s  3840 train en
+Reconstructing (incomplete total...):  67%|██████▋   | 68.1GB /  102GB, 1.78GB/s
+Downloading bytes: ███████▌  | 70.9GB, 1.36GB/s
+Reconstructing (incomplete total...):  86%|████████▋ | 81.3GB / 94.2GB, 1.28GB/s
+Downloading bytes: ███████▎  | 74.1GB, 1.73GB/s
+Reconstructing (incomplete total...):  86%|████████▋ | 81.3GB / 94.2GB, 1.01GB/s
+Fetching 36 files:  67%|██████▋   | 24/36 [01:14<00:31,  2.63s/it]
+Reconstructing (incomplete total...):  84%|████████▎ | 81.5GB / 97.5GB, 1.01GB/s
+Downloading bytes: ███████▍  | 72.3GB,  858MB/s  4096 train en
+Reconstructing (incomplete total...):  72%|███████▏  | 72.9GB /  102GB, 1.25GB/s
+Reconstructing (incomplete total...):  85%|████████▌ | 83.0GB / 97.5GB, 1.01GB/s
+Downloading bytes: ███████▍  | 75.9GB, 1.63GB/s
+Downloading bytes: ███████▌  | 73.8GB,  955MB/s
+Reconstructing (incomplete total...):  87%|████████▋ | 84.8GB / 97.5GB, 1.11GB/s  4352 train en
+Fetching 36 files:  69%|██████▉   | 25/36 [01:16<00:27,  2.47s/it]
+Reconstructing (incomplete total...):  85%|████████▍ | 85.1GB /  101GB, 1.21GB/s
+Downloading bytes: ███████▍  | 75.2GB, 1.05GB/s
+Downloading bytes: ███████▌  | 77.4GB, 1.41GB/s
+Reconstructing (incomplete total...):  74%|███████▍  | 75.6GB /  102GB, 1.66GB/s
+Reconstructing (incomplete total...):  86%|████████▌ | 86.4GB /  101GB, 1.21GB/s  4608 train en
+Fetching 36 files:  72%|███████▏  | 26/36 [01:18<00:22,  2.25s/it]
+Reconstructing (incomplete total...):  84%|████████▍ | 87.7GB /  104GB, 1.23GB/s
+Downloading bytes: ███████▎  | 76.6GB, 1.14GB/s
+Downloading bytes: ███████▊  | 78.9GB, 1.36GB/s
+Reconstructing (incomplete total...):  85%|████████▌ | 88.7GB /  104GB, 1.23GB/s
+Downloading bytes: ███████▌  | 78.0GB, 1.14GB/s
+Reconstructing (incomplete total...):  77%|███████▋  | 77.8GB /  102GB, 1.52GB/s  4864 train en
+Downloading bytes: ███████▉  | 80.3GB, 1.32GB/s
+Reconstructing (incomplete total...):  87%|████████▋ | 90.4GB /  104GB, 1.32GB/s
+Downloading bytes: ████████  | 82.3GB, 1.32GB/s
+Fetching 36 files:  75%|███████▌  | 27/36 [01:20<00:20,  2.30s/it]
+Reconstructing (incomplete total...):  84%|████████▍ | 90.9GB /  108GB, 1.41GB/s  5120 train en
+Reconstructing (incomplete total...):  80%|███████▉  | 81.0GB /  102GB, 1.40GB/s
+Downloading bytes: ████████▎ | 84.2GB, 1.48GB/s
+Downloading bytes: ███████▎  | 79.4GB, 1.22GB/s  5376 train hi
+Reconstructing (incomplete total...):  85%|████████▌ | 92.1GB /  108GB, 1.41GB/s
+Reconstructing (incomplete total...):  82%|████████▏ | 83.0GB /  102GB, 1.45GB/s
+Downloading bytes: ███████▍  | 80.8GB,  906MB/s
+Downloading bytes: ████████▍ | 85.9GB, 1.58GB/s
+Reconstructing (incomplete total...):  87%|████████▋ | 94.2GB /  108GB, 1.10GB/s
+Fetching 36 files:  78%|███████▊  | 28/36 [01:23<00:20,  2.53s/it]
+Reconstructing (incomplete total...):  84%|████████▍ | 94.2GB /  112GB, 1.27GB/s
+Downloading bytes: ████████▋ | 87.7GB, 1.52GB/s  5632 train hi
+Downloading bytes: ███████▎  | 82.0GB, 1.01GB/s
+Reconstructing (incomplete total...):  85%|████████▍ | 86.3GB /  102GB, 1.49GB/s
+Downloading bytes: ████████▊ | 89.4GB, 1.57GB/s
+Downloading bytes: ███████▍  | 83.2GB,  919MB/s
+Reconstructing (incomplete total...):  86%|████████▌ | 95.7GB /  112GB, 1.27GB/s  5888 train hi
+Downloading bytes: ████████▉ | 90.9GB, 1.51GB/s
+Downloading bytes: ███████▌  | 84.4GB,  978MB/s
+Reconstructing (incomplete total...):  87%|████████▋ | 97.0GB /  112GB, 1.09GB/s
+Reconstructing (incomplete total...):  88%|████████▊ | 88.9GB /  102GB, 1.56GB/s
+Fetching 36 files:  81%|████████  | 29/36 [01:27<00:19,  2.77s/it]
+Reconstructing (incomplete total...):  86%|████████▌ | 97.5GB /  114GB, 1.14GB/s  6144 train hi
+Downloading bytes: █████████ | 92.5GB, 1.43GB/s
+Downloading bytes: ███████▌  | 85.7GB, 1.03GB/s
+Reconstructing (incomplete total...):  87%|████████▋ | 98.3GB /  114GB, 1.14GB/s
+Reconstructing (incomplete total...):  90%|████████▉ | 91.4GB /  102GB, 1.45GB/s
+Downloading bytes: ███████▋  | 87.0GB, 1.07GB/s
+Downloading bytes: █████████▎| 93.9GB, 1.43GB/s  6400 train hi
+Reconstructing (incomplete total...):  88%|████████▊ |  100GB /  114GB, 1.11GB/s
+Downloading bytes: ███████▊  | 88.2GB, 1.13GB/s
+Fetching 36 files:  83%|████████▎ | 30/36 [01:29<00:16,  2.75s/it]
+Downloading bytes: █████████▍| 95.4GB, 1.34GB/s
+Reconstructing (incomplete total...):  90%|████████▉ |  102GB /  114GB, 1.22GB/s
+Reconstructing (incomplete total...):  93%|█████████▎| 94.0GB /  102GB, 1.49GB/s
+Downloading bytes: ███████▉  | 89.9GB, 1.13GB/s  6656 train hi
+Reconstructing (incomplete total...):  91%|█████████▏|  104GB /  114GB, 1.29GB/s
+Reconstructing (incomplete total...):  95%|█████████▍| 96.0GB /  102GB, 1.42GB/s
+Downloading bytes: █████████▌| 96.7GB, 1.27GB/s
+Downloading bytes: ████████  | 91.5GB, 1.27GB/s
+Fetching 36 files:  92%|█████████▏| 33/36 [01:31<00:04,  1.60s/it]6912 train hi
+Reconstructing (incomplete total...):  93%|█████████▎|  106GB /  114GB, 1.44GB/s
+Downloading bytes: █████████▋| 98.0GB, 1.18GB/s
+Downloading bytes: ████████▏ | 93.0GB, 1.36GB/s
+Reconstructing (incomplete total...):  96%|█████████▋| 97.8GB /  102GB, 1.51GB/s
+Downloading bytes: █████████▊| 99.4GB, 1.21GB/s
+Reconstructing (incomplete total...):  95%|█████████▍|  108GB /  114GB, 1.52GB/s
+Fetching 36 files:  94%|█████████▍| 34/36 [01:33<00:03,  1.63s/it]7168 train hi
+Downloading bytes: ████████▎ | 94.6GB, 1.39GB/s
+Reconstructing (incomplete total...): 100%|█████████▉|  101GB /  102GB, 1.34GB/s
+Fetching 5 files: 100%|██████████| 5/5 [01:34<00:00, 18.96s/it]
+Fetching 5 files: 100%|██████████| 5/5 [01:34<00:00, 18.96s/it]
+Downloading bytes: ██████████| 99.9GB, 1.25GB/s
+Download complete: ██████████| 99.9GB, 1.25GB/s
+Reconstruction complete: 100%|██████████|  102GB /  102GB, 1.71GB/s
+Reconstructing (incomplete total...):  96%|█████████▋|  109GB /  114GB, 1.57GB/s
+Downloading bytes: ████████▌ | 96.9GB, 1.24GB/s
+Downloading bytes: ████████▌ | 96.9GB, 1.67GB/s  7424 train code
+Fetching 36 files:  97%|█████████▋| 35/36 [01:35<00:01,  1.79s/it]
+Reconstructing (incomplete total...):  99%|█████████▊|  112GB /  114GB, 1.41GB/s
+Fetching 36 files: 100%|██████████| 36/36 [01:36<00:00,  1.61s/it]
+Fetching 36 files: 100%|██████████| 36/36 [01:36<00:00,  2.69s/it]
+Downloading bytes: ██████████| 98.4GB, 1.67GB/s
+Download complete: ██████████| 98.4GB, 1.67GB/s
+Reconstruction complete: 100%|██████████|  114GB /  114GB, 1.73GB/s               Qwen staged
+7680 train code
+7936 eval code
+8192 train code
+8448 train code
+train 2097152 valid 0.9962530136108398
+eval 81920 valid 0.9953369140625
+Public data staged
+Download complete: ██████████| 99.9GB, 1.25GB/s
+Download complete: ██████████| 98.4GB, 1.67GB/s
+Reconstruction complete: 100%|██████████|  102GB /  102GB, 1.71GB/s
+Reconstruction complete: 100%|██████████|  114GB /  114GB, 1.73GB/s  Donor staged
+Download complete: ██████████| 99.9GB, 1.25GB/s
+Reconstruction complete: 100%|██████████|  102GB /  102GB, 1.71GB/s
+Download complete: ██████████| 98.4GB, 1.67GB/s
+Reconstruction complete: 100%|██████████|  114GB /  114GB, 1.73GB/s
+Qwen checkpoint index, config, lengths and headers OK 33 shards
+CPU preflight 2097152 train tokens, 81920 eval tokens, additional cache GiB 33.25
+Dry run only. No GPU accessed.
+Qwen checkpoint index, config, lengths and headers OK 33 shards
+CPU preflight 8192 train tokens, 3072 eval tokens, additional cache GiB 0.0
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+{"arm": "real", "step": 1, "steps": 4, "nll": 2.0618478059768677, "grad": 0.018136411905288696, "alpha": [0.024899976328015327, 0.025099972262978554, 0.025099974125623703, 0.025099974125623703], "tokens_per_second": 867.0389555266363, "peak_gib": [67.61284160614014]}
+{"arm": "real", "step": 4, "steps": 4, "nll": 2.0694158375263214, "grad": 0.018925484269857407, "alpha": [0.02508852444589138, 0.02529010735452175, 0.025397473946213722, 0.025341933593153954], "tokens_per_second": 1485.5540533944386, "peak_gib": [67.64409351348877]}
+{"arm": "permuted", "step": 1, "steps": 4, "nll": 2.0613656044006348, "grad": 0.016753483563661575, "alpha": [0.025099974125623703, 0.025099920108914375, 0.025099966675043106, 0.024899974465370178], "tokens_per_second": 2338.091501757713, "peak_gib": [67.64409351348877]}
+{"arm": "permuted", "step": 4, "steps": 4, "nll": 2.071283459663391, "grad": 0.01565295085310936, "alpha": [0.025308480486273766, 0.025343406945466995, 0.025341665372252464, 0.025020260363817215], "tokens_per_second": 2452.8231379766985, "peak_gib": [67.64409351348877]}
+{
+  "all": {
+    "documents": 12,
+    "records": 12,
+    "arms": {
+      "bypass": {
+        "nll": 1.9422139669366665,
+        "ppl": 6.974174482479338
+      },
+      "real": {
+        "nll": 1.940370087554146,
+        "ppl": 6.961326794374661
+      },
+      "permuted": {
+        "nll": 1.9431365136975145,
+        "ppl": 6.980611453304492
+      }
+    },
+    "paired": {
+      "real minus bypass": {
+        "delta_nll": -0.001843879382520508,
+        "delta_ppl_percent": -0.18421804812819484,
+        "ci95_delta_nll": [
+          -0.003696512064721453,
+          0.00025957497578188156
+        ]
+      },
+      "real minus permuted": {
+        "delta_nll": -0.002766426143368269,
+        "delta_ppl_percent": -0.2762603112754767,
+        "ci95_delta_nll": [
+          -0.004749690330151015,
+          -0.0008185517520364401
+        ]
+      },
+      "permuted minus bypass": {
+        "delta_nll": 0.0009225467608477608,
+        "delta_ppl_percent": 0.09229724380030321,
+        "ci95_delta_nll": [
+          -0.001644088457133056,
+          0.003226684507464578
+        ]
+      }
+    }
+  },
+  "code": {
+    "documents": 1,
+    "records": 1,
+    "arms": {
+      "bypass": {
+        "nll": 0.7247609111345812,
+        "ppl": 2.064237504759311
+      },
+      "real": {
+        "nll": 0.7243735321193794,
+        "ppl": 2.063438017329899
+      },
+      "permuted": {
+        "nll": 0.727455079455924,
+        "ppl": 2.06980640646313
+      }
+    },
+    "paired": {
+      "real minus bypass": {
+        "delta_nll": -0.0003873790152018053,
+        "delta_ppl_percent": -0.03873039936386684,
+        "ci95_delta_nll": null
+      },
+      "real minus permuted": {
+        "delta_nll": -0.0030815473365446433,
+        "delta_ppl_percent": -0.30768042428244247,
+        "ci95_delta_nll": null
+      },
+      "permuted minus bypass": {
+        "delta_nll": 0.002694168321342838,
+        "delta_ppl_percent": 0.2697800854300563,
+        "ci95_delta_nll": null
+      }
+    }
+  },
+  "en": {
+    "documents": 8,
+    "records": 8,
+    "arms": {
+      "bypass": {
+        "nll": 2.11382078861018,
+        "ppl": 8.279816353400363
+      },
+      "real": {
+        "nll": 2.1110049607257713,
+        "ppl": 8.256534609709409
+      },
+      "permuted": {
+        "nll": 2.1146869873596312,
+        "ppl": 8.286991427042652
+      }
+    },
+    "paired": {
+      "real minus bypass": {
+        "delta_nll": -0.002815827884408373,
+        "delta_ppl_percent": -0.28118671595164385,
+        "ci95_delta_nll": [
+          -0.004579851959909875,
+          -0.0010773672216267854
+        ]
+      },
+      "real minus permuted": {
+        "delta_nll": -0.003682026633860108,
+        "delta_ppl_percent": -0.367525628587678,
+        "ci95_delta_nll": [
+          -0.006015069022768691,
+          -0.0013226772835280094
+        ]
+      },
+      "permuted minus bypass": {
+        "delta_nll": 0.0008661987494517354,
+        "delta_ppl_percent": 0.08665740079301647,
+        "ci95_delta_nll": [
+          -0.002525918222104795,
+          0.003765345987848518
+        ]
+      }
+    }
+  },
+  "hi": {
+    "documents": 3,
+    "records": 3,
+    "arms": {
+      "bypass": {
+        "nll": 1.8904134610746606,
+        "ppl": 6.622106098200239
+      },
+      "real": {
+        "nll": 1.8906759442414014,
+        "ppl": 6.623844517722338
+      },
+      "permuted": {
+        "nll": 1.890895728679066,
+        "ppl": 6.625300495659628
+      }
+    },
+    "paired": {
+      "real minus bypass": {
+        "delta_nll": 0.0002624831667408974,
+        "delta_ppl_percent": 0.026251761846157486,
+        "ci95_delta_nll": [
+          -0.0046361238772334445,
+          0.006931664178516428
+        ]
+      },
+      "real minus permuted": {
+        "delta_nll": -0.0002197844376645719,
+        "delta_ppl_percent": -0.02197602868344101,
+        "ci95_delta_nll": [
+          -0.0036446442724873407,
+          0.0015452650506091459
+        ]
+      },
+      "permuted minus bypass": {
+        "delta_nll": 0.0004822676044054693,
+        "delta_ppl_percent": 0.0482383914123317,
+        "ci95_delta_nll": [
+          -0.003053355851669437,
+          0.005491638269631949
+        ]
+      }
+    }
+  }
+}
+QA 1 {'bypass': {'em': 1.0, 'gold_logp': -4.215265274047852, 'gold_logp_per_token': -4.215265274047852}, 'real': {'em': 1.0, 'gold_logp': -4.335445404052734, 'gold_logp_per_token': -4.335445404052734}, 'permuted': {'em': 1.0, 'gold_logp': -4.239664077758789, 'gold_logp_per_token': -4.239664077758789}}
+Pilot complete
+Qwen checkpoint index, config, lengths and headers OK 33 shards
+CPU preflight 2097152 train tokens, 81920 eval tokens, additional cache GiB 33.25
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+prefix train 4 8192 0.72
+prefix train 132 8192 4.76
+prefix train 260 8192 9.17
+prefix train 388 8192 13.25
+prefix train 516 8192 17.23
+prefix train 644 8192 21.23
+prefix train 772 8192 25.22
+prefix train 900 8192 29.28
+prefix train 1028 8192 34.24
+prefix train 1156 8192 39.74
+prefix train 1284 8192 43.81
+prefix train 1412 8192 47.89
+prefix train 1540 8192 51.99
+prefix train 1668 8192 56.14
+prefix train 1796 8192 60.36
+prefix train 1924 8192 64.53
+prefix train 2052 8192 68.61
+prefix train 2180 8192 74.74
+prefix train 2308 8192 78.88
+prefix train 2436 8192 83.0
+prefix train 2564 8192 87.15
+prefix train 2692 8192 91.33
+prefix train 2820 8192 95.42
+prefix train 2948 8192 99.55
+prefix train 3076 8192 104.82
+prefix train 3204 8192 109.37
+prefix train 3332 8192 113.5
+prefix train 3460 8192 117.65
+prefix train 3588 8192 121.93
+prefix train 3716 8192 126.07
+prefix train 3844 8192 130.36
+prefix train 3972 8192 134.62
+prefix train 4100 8192 141.12
+prefix train 4228 8192 145.3
+prefix train 4356 8192 149.47
+prefix train 4484 8192 153.61
+prefix train 4612 8192 157.76
+prefix train 4740 8192 161.91
+prefix train 4868 8192 166.04
+prefix train 4996 8192 171.97
+prefix train 5124 8192 176.66
+prefix train 5252 8192 180.81
+prefix train 5380 8192 184.95
+prefix train 5508 8192 189.09
+prefix train 5636 8192 193.23
+prefix train 5764 8192 197.38
+prefix train 5892 8192 201.55
+prefix train 6020 8192 208.05
+prefix train 6148 8192 212.16
+prefix train 6276 8192 216.24
+prefix train 6404 8192 220.34
+prefix train 6532 8192 224.46
+prefix train 6660 8192 228.56
+prefix train 6788 8192 232.65
+prefix train 6916 8192 237.03
+prefix train 7044 8192 243.21
+prefix train 7172 8192 247.28
+prefix train 7300 8192 251.4
+prefix train 7428 8192 255.51
+prefix train 7556 8192 259.64
+prefix train 7684 8192 263.74
+prefix train 7812 8192 267.84
+prefix train 7940 8192 274.29
+prefix train 8068 8192 278.45
+prefix eval 4 320 0.14
+prefix eval 132 320 4.29
+prefix eval 260 320 8.59
+{"arm": "real", "step": 1, "steps": 512, "nll": 2.1434598565101624, "grad": 0.011001452803611755, "alpha": [0.025004759430885315, 0.025004759430885315, 0.025004761293530464, 0.025004759430885315], "tokens_per_second": 4540.8361625414855, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 11, "steps": 512, "nll": 2.1731158792972565, "grad": 0.016203371807932854, "alpha": [0.02522766776382923, 0.02528746984899044, 0.025200681760907173, 0.025208130478858948], "tokens_per_second": 7781.906899752037, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 21, "steps": 512, "nll": 2.2437183260917664, "grad": 0.07936927676200867, "alpha": [0.026010997593402863, 0.026128379628062248, 0.02576396055519581, 0.026004843413829803], "tokens_per_second": 8388.711244920994, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 31, "steps": 512, "nll": 2.1819753646850586, "grad": 0.4514907896518707, "alpha": [0.027203040197491646, 0.027309512719511986, 0.02667567878961563, 0.02717951498925686], "tokens_per_second": 8703.660527583717, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 41, "steps": 512, "nll": 2.071748971939087, "grad": 1.4784419536590576, "alpha": [0.02857087180018425, 0.02867371216416359, 0.02761710248887539, 0.02855885587632656], "tokens_per_second": 8953.790318679394, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 51, "steps": 512, "nll": 2.2413254976272583, "grad": 1.7790708541870117, "alpha": [0.030060455203056335, 0.03017374500632286, 0.02873574011027813, 0.030033273622393608], "tokens_per_second": 9111.935274049842, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 61, "steps": 512, "nll": 2.172145962715149, "grad": 0.8486266732215881, "alpha": [0.03155139461159706, 0.03171740472316742, 0.029252879321575165, 0.03141579031944275], "tokens_per_second": 9266.200101371569, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 71, "steps": 512, "nll": 1.9570691585540771, "grad": 0.17274212837219238, "alpha": [0.032201509922742844, 0.032849036157131195, 0.0282248817384243, 0.03197209909558296], "tokens_per_second": 9384.767054357846, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 81, "steps": 512, "nll": 1.9806495308876038, "grad": 0.14504103362560272, "alpha": [0.031968388706445694, 0.03346698731184006, 0.0272543765604496, 0.03177178278565407], "tokens_per_second": 9477.547537896724, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 91, "steps": 512, "nll": 2.210459053516388, "grad": 0.809018611907959, "alpha": [0.03238527476787567, 0.03449093550443649, 0.026827307417988777, 0.031964290887117386], "tokens_per_second": 9553.242735715501, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 101, "steps": 512, "nll": 2.0652392506599426, "grad": 0.19621755182743073, "alpha": [0.03308895602822304, 0.035775210708379745, 0.026669377461075783, 0.032454896718263626], "tokens_per_second": 9614.590824294944, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 111, "steps": 512, "nll": 2.0311668515205383, "grad": 0.15067549049854279, "alpha": [0.033326730132102966, 0.03689468279480934, 0.026488665491342545, 0.03263133019208908], "tokens_per_second": 9670.568678168715, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 121, "steps": 512, "nll": 2.0640920400619507, "grad": 0.25799843668937683, "alpha": [0.03340853750705719, 0.0378793440759182, 0.026454521343111992, 0.03277447074651718], "tokens_per_second": 9723.56615404277, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 131, "steps": 512, "nll": 1.9277056157588959, "grad": 0.4231002926826477, "alpha": [0.03354470804333687, 0.03892293944954872, 0.026651006191968918, 0.033096276223659515], "tokens_per_second": 9762.812336549867, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 141, "steps": 512, "nll": 1.889266699552536, "grad": 0.23949174582958221, "alpha": [0.03387917950749397, 0.03999951109290123, 0.02691597118973732, 0.033515263348817825], "tokens_per_second": 9804.816406037338, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 151, "steps": 512, "nll": 1.9493458271026611, "grad": 0.7051730751991272, "alpha": [0.03419174626469612, 0.041018884629011154, 0.027336379513144493, 0.03386642038822174], "tokens_per_second": 9829.904450898808, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 161, "steps": 512, "nll": 1.8984985947608948, "grad": 0.43527692556381226, "alpha": [0.034275371581315994, 0.04192061349749565, 0.02773129940032959, 0.03397117927670479], "tokens_per_second": 9864.1786419951, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 171, "steps": 512, "nll": 1.9694740176200867, "grad": 0.47089093923568726, "alpha": [0.03454425185918808, 0.04293622449040413, 0.028060216456651688, 0.03432648628950119], "tokens_per_second": 9891.995320969354, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 181, "steps": 512, "nll": 1.9766524136066437, "grad": 0.7707209587097168, "alpha": [0.03504233807325363, 0.043901700526475906, 0.02852499485015869, 0.03464441001415253], "tokens_per_second": 9912.94206728394, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 191, "steps": 512, "nll": 1.9553214013576508, "grad": 0.31454846262931824, "alpha": [0.03561564162373543, 0.044950760900974274, 0.028882194310426712, 0.03517627343535423], "tokens_per_second": 9933.975478308832, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 201, "steps": 512, "nll": 1.9352163672447205, "grad": 0.1335737109184265, "alpha": [0.03575291857123375, 0.045870937407016754, 0.02880791574716568, 0.03537766635417938], "tokens_per_second": 9948.157666982948, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 211, "steps": 512, "nll": 1.9385395348072052, "grad": 0.727806568145752, "alpha": [0.03600364923477173, 0.04680245369672775, 0.02925562672317028, 0.03547157719731331], "tokens_per_second": 9970.738100698978, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 221, "steps": 512, "nll": 1.8721282184123993, "grad": 0.18155910074710846, "alpha": [0.03664899244904518, 0.047916170209646225, 0.029932770878076553, 0.03597811982035637], "tokens_per_second": 9991.977869763583, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 231, "steps": 512, "nll": 1.727848768234253, "grad": 0.26575717329978943, "alpha": [0.037150587886571884, 0.0488070510327816, 0.030484559014439583, 0.03621070832014084], "tokens_per_second": 10007.435829769433, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 241, "steps": 512, "nll": 1.9120079278945923, "grad": 0.4311385452747345, "alpha": [0.037646498531103134, 0.049735598266124725, 0.030553990975022316, 0.036621127277612686], "tokens_per_second": 10027.453094945757, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 251, "steps": 512, "nll": 1.7519226968288422, "grad": 0.8359046578407288, "alpha": [0.03800253942608833, 0.050735365599393845, 0.0306383203715086, 0.037048403173685074], "tokens_per_second": 10041.5308241176, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 261, "steps": 512, "nll": 2.1368404030799866, "grad": 0.26229575276374817, "alpha": [0.03808912634849548, 0.0516277477145195, 0.03084527514874935, 0.03721845522522926], "tokens_per_second": 10057.064138614329, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 271, "steps": 512, "nll": 1.834266185760498, "grad": 0.5601286888122559, "alpha": [0.03839755430817604, 0.05261930450797081, 0.03121124766767025, 0.03756168112158775], "tokens_per_second": 10068.511348359674, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 281, "steps": 512, "nll": 2.049683839082718, "grad": 0.21942715346813202, "alpha": [0.038755327463150024, 0.0535966120660305, 0.03142809867858887, 0.03797171637415886], "tokens_per_second": 10069.648483784857, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 291, "steps": 512, "nll": 1.7890223264694214, "grad": 0.3195944130420685, "alpha": [0.039008405059576035, 0.054528143256902695, 0.031028136610984802, 0.03833135962486267], "tokens_per_second": 10077.238208668754, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 301, "steps": 512, "nll": 2.0191143453121185, "grad": 0.40710487961769104, "alpha": [0.03919481858611107, 0.055481527000665665, 0.03072282113134861, 0.038790568709373474], "tokens_per_second": 10074.642492923485, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 311, "steps": 512, "nll": 2.0723173916339874, "grad": 0.39088013768196106, "alpha": [0.039449576288461685, 0.05636448785662651, 0.030557455494999886, 0.039185184985399246], "tokens_per_second": 10080.95994521287, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 321, "steps": 512, "nll": 1.980206310749054, "grad": 0.11352724581956863, "alpha": [0.03987957164645195, 0.05730538070201874, 0.03069172240793705, 0.03959612920880318], "tokens_per_second": 10088.127606323229, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 331, "steps": 512, "nll": 1.9104037582874298, "grad": 0.1420632302761078, "alpha": [0.04036745801568031, 0.05829239636659622, 0.031089190393686295, 0.03995667025446892], "tokens_per_second": 10093.221650768466, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 341, "steps": 512, "nll": 1.6838493049144745, "grad": 0.15286460518836975, "alpha": [0.040639687329530716, 0.05921723693609238, 0.03147844970226288, 0.04027627408504486], "tokens_per_second": 10089.269091438164, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 351, "steps": 512, "nll": 1.8745082020759583, "grad": 0.0794256404042244, "alpha": [0.040634769946336746, 0.06009082868695259, 0.03145729377865791, 0.04063017666339874], "tokens_per_second": 10094.22374630468, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 361, "steps": 512, "nll": 2.2193455696105957, "grad": 0.535224974155426, "alpha": [0.04069047048687935, 0.06090790033340454, 0.031722620129585266, 0.04095661640167236], "tokens_per_second": 10105.471361645657, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 371, "steps": 512, "nll": 1.8435232937335968, "grad": 0.23808620870113373, "alpha": [0.04082132503390312, 0.06186562776565552, 0.03174776956439018, 0.041214026510715485], "tokens_per_second": 10114.78046438719, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 381, "steps": 512, "nll": 1.7482064962387085, "grad": 0.20125439763069153, "alpha": [0.041074346750974655, 0.06278272718191147, 0.03185699135065079, 0.041457172483205795], "tokens_per_second": 10120.731128674977, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 391, "steps": 512, "nll": 1.9935353100299835, "grad": 0.09938974678516388, "alpha": [0.04138331115245819, 0.06376051157712936, 0.032011546194553375, 0.04179281368851662], "tokens_per_second": 10129.632791812644, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 401, "steps": 512, "nll": 1.8465424180030823, "grad": 0.17187418043613434, "alpha": [0.041363853961229324, 0.06459296494722366, 0.03195466846227646, 0.04200548678636551], "tokens_per_second": 10133.877515204824, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 411, "steps": 512, "nll": 2.1225220561027527, "grad": 0.24070419371128082, "alpha": [0.0413648784160614, 0.06547705084085464, 0.03202326223254204, 0.042291540652513504], "tokens_per_second": 10141.57718285496, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 421, "steps": 512, "nll": 1.7989715933799744, "grad": 0.15961328148841858, "alpha": [0.04141028970479965, 0.066264308989048, 0.032155752182006836, 0.04245319217443466], "tokens_per_second": 10148.789259085088, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 431, "steps": 512, "nll": 1.988982766866684, "grad": 0.10338006168603897, "alpha": [0.04156137630343437, 0.06710460036993027, 0.03239807114005089, 0.04271912947297096], "tokens_per_second": 10151.038929907845, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 441, "steps": 512, "nll": 2.0299313962459564, "grad": 0.16716985404491425, "alpha": [0.04171522334218025, 0.06780784577131271, 0.0325101763010025, 0.042941026389598846], "tokens_per_second": 10158.003204460183, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 451, "steps": 512, "nll": 1.8281008899211884, "grad": 0.13932928442955017, "alpha": [0.042123157531023026, 0.06871729344129562, 0.032842036336660385, 0.04332544654607773], "tokens_per_second": 10162.202779270136, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 461, "steps": 512, "nll": 1.9852294623851776, "grad": 0.2616201341152191, "alpha": [0.04249796271324158, 0.06950778514146805, 0.03318284824490547, 0.04356043040752411], "tokens_per_second": 10168.923036796903, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 471, "steps": 512, "nll": 2.0882824063301086, "grad": 0.07866909354925156, "alpha": [0.04262547567486763, 0.07027611881494522, 0.033435966819524765, 0.043760642409324646], "tokens_per_second": 10176.452567598591, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 481, "steps": 512, "nll": 1.739027738571167, "grad": 0.12830394506454468, "alpha": [0.0426962673664093, 0.07114265114068985, 0.033629581332206726, 0.04398993030190468], "tokens_per_second": 10179.725060206763, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 491, "steps": 512, "nll": 2.0164256393909454, "grad": 0.1343848556280136, "alpha": [0.04274117574095726, 0.07195962965488434, 0.033667486160993576, 0.04413774237036705], "tokens_per_second": 10187.43954086628, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 501, "steps": 512, "nll": 1.8582156598567963, "grad": 0.09668639302253723, "alpha": [0.04282069951295853, 0.07277849316596985, 0.033640701323747635, 0.04423137381672859], "tokens_per_second": 10191.340117817419, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 511, "steps": 512, "nll": 1.9414172172546387, "grad": 0.16997326910495758, "alpha": [0.0430331788957119, 0.0735456570982933, 0.033583249896764755, 0.0443994514644146], "tokens_per_second": 10194.893908108488, "peak_gib": [50.36433458328247]}
+{"arm": "real", "step": 512, "steps": 512, "nll": 2.0113315880298615, "grad": 0.18796293437480927, "alpha": [0.04306646063923836, 0.07362827658653259, 0.03359773010015488, 0.044423848390579224], "tokens_per_second": 10195.393458733397, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 1, "steps": 512, "nll": 2.1410867869853973, "grad": 0.011259609833359718, "alpha": [0.025004759430885315, 0.024995237588882446, 0.025004759430885315, 0.024995235726237297], "tokens_per_second": 10441.817091327215, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 11, "steps": 512, "nll": 2.172474205493927, "grad": 0.014978822320699692, "alpha": [0.025133058428764343, 0.025272991508245468, 0.025157542899250984, 0.025105100125074387], "tokens_per_second": 10358.57853769494, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 21, "steps": 512, "nll": 2.244021713733673, "grad": 0.06738727539777756, "alpha": [0.025806954130530357, 0.026109425351023674, 0.0255682785063982, 0.02588733658194542], "tokens_per_second": 10319.034674490158, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 31, "steps": 512, "nll": 2.1846477389335632, "grad": 0.38467928767204285, "alpha": [0.02700064145028591, 0.02729816548526287, 0.02630995586514473, 0.02706289291381836], "tokens_per_second": 10322.409336198527, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 41, "steps": 512, "nll": 2.078708916902542, "grad": 1.3568127155303955, "alpha": [0.028355153277516365, 0.028661223128437996, 0.02732352912425995, 0.02844197489321232], "tokens_per_second": 10321.014797471182, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 51, "steps": 512, "nll": 2.249017894268036, "grad": 1.8964869976043701, "alpha": [0.02986210212111473, 0.030168725177645683, 0.028522366657853127, 0.029932565987110138], "tokens_per_second": 10307.749297644381, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 61, "steps": 512, "nll": 2.171840727329254, "grad": 1.104011058807373, "alpha": [0.031411562114953995, 0.03173264116048813, 0.02932877466082573, 0.0313752256333828], "tokens_per_second": 10311.421511296434, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 71, "steps": 512, "nll": 1.9517377018928528, "grad": 0.2933990955352783, "alpha": [0.03233787789940834, 0.0330357700586319, 0.028315704315900803, 0.032190848141908646], "tokens_per_second": 10312.623198503905, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 81, "steps": 512, "nll": 1.977950245141983, "grad": 0.33894842863082886, "alpha": [0.03213172033429146, 0.03363994508981705, 0.027084141969680786, 0.031995926052331924], "tokens_per_second": 10335.243021173177, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 91, "steps": 512, "nll": 2.2081245481967926, "grad": 0.7270769476890564, "alpha": [0.03237573057413101, 0.0345250628888607, 0.026383046060800552, 0.031987227499485016], "tokens_per_second": 10353.850318578809, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 101, "steps": 512, "nll": 2.0627400279045105, "grad": 0.2998378872871399, "alpha": [0.032953593879938126, 0.035744111984968185, 0.02613729238510132, 0.0323476679623127], "tokens_per_second": 10354.171852378551, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 111, "steps": 512, "nll": 2.0253746509552, "grad": 0.12006383389234543, "alpha": [0.0331897996366024, 0.03684684634208679, 0.026007801294326782, 0.032509446144104004], "tokens_per_second": 10361.2837436282, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 121, "steps": 512, "nll": 2.064259886741638, "grad": 0.23751436173915863, "alpha": [0.033261992037296295, 0.037799034267663956, 0.0260191448032856, 0.032637741416692734], "tokens_per_second": 10368.862288572007, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 131, "steps": 512, "nll": 1.9266835451126099, "grad": 0.2751926779747009, "alpha": [0.03324134647846222, 0.03878597542643547, 0.026120057329535484, 0.03289634734392166], "tokens_per_second": 10379.968933547732, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 141, "steps": 512, "nll": 1.8886331021785736, "grad": 0.20384104549884796, "alpha": [0.03329179808497429, 0.0397968627512455, 0.026379073038697243, 0.03322102501988411], "tokens_per_second": 10390.26009320299, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 151, "steps": 512, "nll": 1.9495778381824493, "grad": 0.7132070064544678, "alpha": [0.03330685943365097, 0.04077516868710518, 0.026844820007681847, 0.0334983766078949], "tokens_per_second": 10392.015519297702, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 161, "steps": 512, "nll": 1.8945424854755402, "grad": 0.4928611218929291, "alpha": [0.033140506595373154, 0.04166140407323837, 0.02733023650944233, 0.033572543412446976], "tokens_per_second": 10405.400002439292, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 171, "steps": 512, "nll": 1.9680843353271484, "grad": 0.45935675501823425, "alpha": [0.03318361937999725, 0.04266401380300522, 0.02771947719156742, 0.03390892967581749], "tokens_per_second": 10410.080228182514, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 181, "steps": 512, "nll": 1.9785726964473724, "grad": 0.782024621963501, "alpha": [0.033430006355047226, 0.04360436648130417, 0.0282443854957819, 0.03422192111611366], "tokens_per_second": 10417.181080226534, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 191, "steps": 512, "nll": 1.9554481506347656, "grad": 0.40165477991104126, "alpha": [0.03388172388076782, 0.04463309422135353, 0.028446150943636894, 0.03475329652428627], "tokens_per_second": 10418.494073509208, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 201, "steps": 512, "nll": 1.9344609379768372, "grad": 0.15005235373973846, "alpha": [0.03408600017428398, 0.04556683823466301, 0.028447620570659637, 0.034963078796863556], "tokens_per_second": 10418.913886799182, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 211, "steps": 512, "nll": 1.9373753666877747, "grad": 0.7739118337631226, "alpha": [0.03439564257860184, 0.046515945345163345, 0.028931166976690292, 0.03503412380814552], "tokens_per_second": 10423.433649676248, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 221, "steps": 512, "nll": 1.874328464269638, "grad": 0.22786259651184082, "alpha": [0.035095542669296265, 0.04765345901250839, 0.029490726068615913, 0.03552829101681709], "tokens_per_second": 10427.636279851746, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 231, "steps": 512, "nll": 1.7316865026950836, "grad": 0.21449270844459534, "alpha": [0.035657256841659546, 0.04856470599770546, 0.030060190707445145, 0.03576737642288208], "tokens_per_second": 10430.652852989298, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 241, "steps": 512, "nll": 1.9135180711746216, "grad": 0.4712804853916168, "alpha": [0.03617626056075096, 0.04949919134378433, 0.03028150647878647, 0.03616864234209061], "tokens_per_second": 10434.425270176436, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 251, "steps": 512, "nll": 1.750600814819336, "grad": 0.7090393304824829, "alpha": [0.03646254912018776, 0.05049147084355354, 0.030348122119903564, 0.036593835800886154], "tokens_per_second": 10434.970180166847, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 261, "steps": 512, "nll": 2.1347526013851166, "grad": 0.22544299066066742, "alpha": [0.036514367908239365, 0.0514143742620945, 0.030436184257268906, 0.03682995215058327], "tokens_per_second": 10435.803737227707, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 271, "steps": 512, "nll": 1.8343585133552551, "grad": 0.568412721157074, "alpha": [0.03682250156998634, 0.05243789404630661, 0.03081454522907734, 0.037207163870334625], "tokens_per_second": 10414.929145508366, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 281, "steps": 512, "nll": 2.049324691295624, "grad": 0.30628401041030884, "alpha": [0.03724905475974083, 0.053461704403162, 0.031206021085381508, 0.03764532506465912], "tokens_per_second": 10413.204443556318, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 291, "steps": 512, "nll": 1.7872457206249237, "grad": 0.2651712894439697, "alpha": [0.0375814363360405, 0.05443016067147255, 0.03129827231168747, 0.03803523629903793], "tokens_per_second": 10413.297776221081, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 301, "steps": 512, "nll": 2.0207449793815613, "grad": 0.4790385961532593, "alpha": [0.03772488236427307, 0.055375270545482635, 0.03122292272746563, 0.038460873067379], "tokens_per_second": 10411.718897700033, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 311, "steps": 512, "nll": 2.0735279619693756, "grad": 0.2847276031970978, "alpha": [0.03796055540442467, 0.05631064251065254, 0.03123384527862072, 0.03890330716967583], "tokens_per_second": 10413.512608301135, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 321, "steps": 512, "nll": 1.9796347320079803, "grad": 0.16270865499973297, "alpha": [0.03829661011695862, 0.05724087730050087, 0.031321439892053604, 0.039316851645708084], "tokens_per_second": 10415.218532750807, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 331, "steps": 512, "nll": 1.9146009385585785, "grad": 0.09983574599027634, "alpha": [0.038749270141124725, 0.05824288725852966, 0.03159210458397865, 0.03971927613019943], "tokens_per_second": 10415.44774863051, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 341, "steps": 512, "nll": 1.6841290891170502, "grad": 0.20122653245925903, "alpha": [0.03911735862493515, 0.059214308857917786, 0.031951744109392166, 0.04005472734570503], "tokens_per_second": 10418.36365864848, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 351, "steps": 512, "nll": 1.8754383325576782, "grad": 0.07070592045783997, "alpha": [0.0393793061375618, 0.06012589856982231, 0.032060761004686356, 0.040393851697444916], "tokens_per_second": 10416.293703399548, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 361, "steps": 512, "nll": 2.217279374599457, "grad": 0.4425351917743683, "alpha": [0.03960956260561943, 0.06094886362552643, 0.0321621373295784, 0.040666911751031876], "tokens_per_second": 10419.567104440453, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 371, "steps": 512, "nll": 1.840188443660736, "grad": 0.24896320700645447, "alpha": [0.03955783322453499, 0.06181928887963295, 0.031757988035678864, 0.04085097089409828], "tokens_per_second": 10421.973592854614, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 381, "steps": 512, "nll": 1.7480675876140594, "grad": 0.154867023229599, "alpha": [0.03955880552530289, 0.06268378347158432, 0.03153447061777115, 0.04108966141939163], "tokens_per_second": 10422.198498379747, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 391, "steps": 512, "nll": 1.994320034980774, "grad": 0.15609242022037506, "alpha": [0.039735227823257446, 0.06364194303750992, 0.03153788670897484, 0.041416820138692856], "tokens_per_second": 10424.043354359279, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 401, "steps": 512, "nll": 1.845363050699234, "grad": 0.15284809470176697, "alpha": [0.0398021824657917, 0.06451980024576187, 0.031592484563589096, 0.04166262969374657], "tokens_per_second": 10423.35055634, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 411, "steps": 512, "nll": 2.1246641278266907, "grad": 0.278243750333786, "alpha": [0.03983516991138458, 0.06542728841304779, 0.031646158546209335, 0.04192494601011276], "tokens_per_second": 10425.19446252785, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 421, "steps": 512, "nll": 1.7996326982975006, "grad": 0.168345645070076, "alpha": [0.03983568400144577, 0.06620464473962784, 0.03165895491838455, 0.04206497594714165], "tokens_per_second": 10425.137430642406, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 431, "steps": 512, "nll": 1.9889749586582184, "grad": 0.09625548124313354, "alpha": [0.04004298150539398, 0.06713566929101944, 0.03180146962404251, 0.04232006147503853], "tokens_per_second": 10424.466623128354, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 441, "steps": 512, "nll": 2.0313045978546143, "grad": 0.11822135001420975, "alpha": [0.040255166590213776, 0.06789951026439667, 0.031826093792915344, 0.0425521545112133], "tokens_per_second": 10426.934011664443, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 451, "steps": 512, "nll": 1.8265601992607117, "grad": 0.10806113481521606, "alpha": [0.04040154814720154, 0.06868402659893036, 0.03195732831954956, 0.042848050594329834], "tokens_per_second": 10425.03585147232, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 461, "steps": 512, "nll": 1.9863985180854797, "grad": 0.19172927737236023, "alpha": [0.040526218712329865, 0.06946897506713867, 0.03205830976366997, 0.04310232773423195], "tokens_per_second": 10426.507822656607, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 471, "steps": 512, "nll": 2.0894461274147034, "grad": 0.11290998756885529, "alpha": [0.04049171879887581, 0.0702168419957161, 0.032175492495298386, 0.043267473578453064], "tokens_per_second": 10426.234836099118, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 481, "steps": 512, "nll": 1.7393228113651276, "grad": 0.10216880589723587, "alpha": [0.040550339967012405, 0.07114873081445694, 0.032416146248579025, 0.04350879788398743], "tokens_per_second": 10423.143789792166, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 491, "steps": 512, "nll": 2.014875292778015, "grad": 0.10640496760606766, "alpha": [0.04050818085670471, 0.07200896739959717, 0.03251669928431511, 0.04367445036768913], "tokens_per_second": 10422.486091335983, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 501, "steps": 512, "nll": 1.862410843372345, "grad": 0.07553327083587646, "alpha": [0.04044879972934723, 0.07279135286808014, 0.03255883604288101, 0.043703675270080566], "tokens_per_second": 10419.65832743506, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 511, "steps": 512, "nll": 1.942157506942749, "grad": 0.061318427324295044, "alpha": [0.04062483832240105, 0.07357366383075714, 0.03273896500468254, 0.04382125288248062], "tokens_per_second": 10419.66201859566, "peak_gib": [50.36433458328247]}
+{"arm": "permuted", "step": 512, "steps": 512, "nll": 2.0113831162452698, "grad": 0.08764722943305969, "alpha": [0.04063785821199417, 0.07363969087600708, 0.03275557607412338, 0.04383090138435364], "tokens_per_second": 10419.27607390837, "peak_gib": [50.36433458328247]}
+{
+  "all": {
+    "documents": 60,
+    "records": 320,
+    "arms": {
+      "bypass": {
+        "nll": 1.8846486541889476,
+        "ppl": 6.584040760446724
+      },
+      "real": {
+        "nll": 1.6844894777885564,
+        "ppl": 5.3896986689799915
+      },
+      "permuted": {
+        "nll": 1.6850535540529883,
+        "ppl": 5.392739727685487
+      }
+    },
+    "paired": {
+      "real minus bypass": {
+        "delta_nll": -0.2001591764003913,
+        "delta_ppl_percent": -18.139955916459076,
+        "ci95_delta_nll": [
+          -0.21754519391463004,
+          -0.1823206953735102
+        ]
+      },
+      "real minus permuted": {
+        "delta_nll": -0.0005640762644318134,
+        "delta_ppl_percent": -0.05639172033247033,
+        "ci95_delta_nll": [
+          -0.001360105779161976,
+          0.00023451905505444574
+        ]
+      },
+      "permuted minus bypass": {
+        "delta_nll": -0.1995951001359595,
+        "delta_ppl_percent": -18.093767582939584,
+        "ci95_delta_nll": [
+          -0.2170603138325588,
+          -0.1815969461091865
+        ]
+      }
+    }
+  },
+  "code": {
+    "documents": 12,
+    "records": 64,
+    "arms": {
+      "bypass": {
+        "nll": 1.1219127631592736,
+        "ppl": 3.070722153712226
+      },
+      "real": {
+        "nll": 1.0340844097954438,
+        "ppl": 2.8125299315293155
+      },
+      "permuted": {
+        "nll": 1.033666596718124,
+        "ppl": 2.811355065197919
+      }
+    },
+    "paired": {
+      "real minus bypass": {
+        "delta_nll": -0.08782835336382981,
+        "delta_ppl_percent": -8.408192251154324,
+        "ci95_delta_nll": [
+          -0.11328074391978478,
+          -0.06399900928921133
+        ]
+      },
+      "real minus permuted": {
+        "delta_nll": 0.00041781307731973,
+        "delta_ppl_percent": 0.04179003733609056,
+        "ci95_delta_nll": [
+          -0.0021122056017429678,
+          0.0023750271948960473
+        ]
+      },
+      "permuted minus bypass": {
+        "delta_nll": -0.08824616644114955,
+        "delta_ppl_percent": -8.446452512831728,
+        "ci95_delta_nll": [
+          -0.1144074661249749,
+          -0.06333099628334213
+        ]
+      }
+    }
+  },
+  "en": {
+    "documents": 30,
+    "records": 160,
+    "arms": {
+      "bypass": {
+        "nll": 2.183407079183287,
+        "ppl": 8.876497727781143
+      },
+      "real": {
+        "nll": 1.9625738891302524,
+        "ppl": 7.117623482295343
+      },
+      "permuted": {
+        "nll": 1.9632946417420818,
+        "ppl": 7.1227553772013925
+      }
+    },
+    "paired": {
+      "real minus bypass": {
+        "delta_nll": -0.22083319005303464,
+        "delta_ppl_percent": -19.814957423815688,
+        "ci95_delta_nll": [
+          -0.23494596072850196,
+          -0.20739929026339654
+        ]
+      },
+      "real minus permuted": {
+        "delta_nll": -0.0007207526118295227,
+        "delta_ppl_percent": -0.07204929320578314,
+        "ci95_delta_nll": [
+          -0.0018235571521580485,
+          0.0004002938407845684
+        ]
+      },
+      "permuted minus bypass": {
+        "delta_nll": -0.22011243744120512,
+        "delta_ppl_percent": -19.75714301250807,
+        "ci95_delta_nll": [
+          -0.23453107469188664,
+          -0.20628163090210955
+        ]
+      }
+    }
+  },
+  "hi": {
+    "documents": 18,
+    "records": 96,
+    "arms": {
+      "bypass": {
+        "nll": 1.8952085398848328,
+        "ppl": 6.653935870977026
+      },
+      "real": {
+        "nll": 1.6546188375478057,
+        "ppl": 5.231085648697632
+      },
+      "permuted": {
+        "nll": 1.6555763794610758,
+        "ppl": 5.236097031379741
+      }
+    },
+    "paired": {
+      "real minus bypass": {
+        "delta_nll": -0.24058970233702678,
+        "delta_ppl_percent": -21.383587847390377,
+        "ci95_delta_nll": [
+          -0.260378639807186,
+          -0.21970365743405293
+        ]
+      },
+      "real minus permuted": {
+        "delta_nll": -0.0009575419132699936,
+        "delta_ppl_percent": -0.0957083616303349,
+        "ci95_delta_nll": [
+          -0.0020286393550362747,
+          0.00025689291582182776
+        ]
+      },
+      "permuted minus bypass": {
+        "delta_nll": -0.2396321604237568,
+        "delta_ppl_percent": -21.308273285012845,
+        "ci95_delta_nll": [
+          -0.260211181403215,
+          -0.21810775940941454
+        ]
+      }
+    }
+  }
+}
+QA 10
+QA 20
+QA 30
+QA 32 {'bypass': {'em': 0.25, 'gold_logp': -8.653518020175397, 'gold_logp_per_token': -3.1458287724914653}, 'real': {'em': 0.15625, 'gold_logp': -8.652937835082412, 'gold_logp_per_token': -3.172852390507857}, 'permuted': {'em': 0.15625, 'gold_logp': -8.729795758612454, 'gold_logp_per_token': -3.2038025864555193}}
+Main experiment complete
+Fri Dec 18 11:16:16 UTC 2026

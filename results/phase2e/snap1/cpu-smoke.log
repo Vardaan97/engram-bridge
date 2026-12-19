@@ -1,0 +1,386 @@
+/usr/local/lib/python3.12/dist-packages/fla/utils/hardware.py:62: UserWarning: Triton is not supported on current platform, roll back to CPU.
+  _cpu_device_warning()
+/usr/local/lib/python3.12/dist-packages/fla/utils/hardware.py:164: UserWarning: Triton is not supported on current platform, roll back to CPU.
+  _cpu_device_warning()
+PASS ridge, KL-anchored chunked gradient and 1-TV
+probe L1-real {'1': -0.255171537399292, '3': -0.2653696537017822, '5': -0.21852350234985352}
+probe L1-permuted {'1': -0.20793378353118896, '3': -0.26690661907196045, '5': -0.266260027885437}
+probe L14-real {'1': -0.24824225902557373, '3': -0.187341570854187, '5': -0.2197054624557495}
+probe L14-permuted {'1': -0.2008911371231079, '3': -0.21978390216827393, '5': -0.3424900770187378}
+Caching /tmp/tmpb93b5smj/A/cache/native/train [3, 5] 0 8
+Caching /tmp/tmpb93b5smj/A/cache/native/eval [3, 5] 0 8
+Starting /tmp/tmpb93b5smj/A/L1-site5 bypass
+Eval /tmp/tmpb93b5smj/A/L1-site5 bypass NLL 6.244628708809614 KL 0.0 1-TV 1.0
+QA bypass {'em': 0.0, 'gold_logp': -15.639108180999756, 'gold_logp_per_token': -6.257243394851685}
+Starting /tmp/tmpb93b5smj/A/L1-site5 stitched
+reader parameters 1288
+{"arm": "stitched", "step": 1, "steps": 4, "nll": 6.233155250549316, "grad": 0.2915196418762207, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.1401122808456421, 0.14403651654720306, 0.15027689933776855, 0.14439056813716888], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 1209.274424778711}
+{"arm": "stitched", "step": 4, "steps": 4, "nll": 6.236237662179129, "grad": 0.3100541830062866, "alpha": [0.4992811977863312, 0.5001387596130371, 0.5001153349876404, 0.49981677532196045], "bias": [-2.0072028636932373, -1.9989031553268433, -1.9989814758300781, -2.001896381378174], "mean_gate": [0.12445847690105438, 0.12290080636739731, 0.1577761173248291, 0.1652904599905014], "lr": 0.00012500000000000006, "kl": 1.2692341572671597e-06, "tokens_per_second": 1572.737132546474}
+Eval /tmp/tmpb93b5smj/A/L1-site5 stitched NLL 6.244762379676104 KL 1.2025096438605942e-06 1-TV 0.9994324166327715
+QA stitched {'em': 0.0, 'gold_logp': -15.638376235961914, 'gold_logp_per_token': -6.2569444974263515}
+Starting /tmp/tmpb93b5smj/A/L1-site5 stitched-permuted
+reader parameters 1288
+{"arm": "stitched-permuted", "step": 1, "steps": 4, "nll": 6.233155250549316, "grad": 0.2627195417881012, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.1280229389667511, 0.14482639729976654, 0.17048215866088867, 0.1360672414302826], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 1992.9463383439481}
+{"arm": "stitched-permuted", "step": 4, "steps": 4, "nll": 6.236451830182757, "grad": 0.2748888432979584, "alpha": [0.49922409653663635, 0.49941399693489075, 0.5000524520874023, 0.4995654821395874], "bias": [-2.0075860023498535, -2.0062386989593506, -2.0073745250701904, -2.004586696624756], "mean_gate": [0.11572712659835815, 0.1217065304517746, 0.15812423825263977, 0.16822966933250427], "lr": 0.00012500000000000006, "kl": 8.802732866440368e-07, "tokens_per_second": 1885.3369860998193}
+Eval /tmp/tmpb93b5smj/A/L1-site5 stitched-permuted NLL 6.244578152894974 KL 1.1619189130840368e-06 1-TV 0.9994313539937139
+QA stitched-permuted {'em': 0.0, 'gold_logp': -15.638960838317871, 'gold_logp_per_token': -6.257250626881918}
+Starting /tmp/tmpb93b5smj/A/L14-site3 bypass
+Eval /tmp/tmpb93b5smj/A/L14-site3 bypass NLL 6.244628708809614 KL 0.0 1-TV 1.0
+QA bypass {'em': 0.0, 'gold_logp': -15.639108180999756, 'gold_logp_per_token': -6.257243394851685}
+Starting /tmp/tmpb93b5smj/A/L14-site3 stitched
+reader parameters 1288
+{"arm": "stitched", "step": 1, "steps": 4, "nll": 6.233155250549316, "grad": 0.3087010681629181, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.12114456295967102, 0.14875628054141998, 0.19607244431972504, 0.17651790380477905], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 1289.037597246292}
+{"arm": "stitched", "step": 4, "steps": 4, "nll": 6.236219133649554, "grad": 0.354652464389801, "alpha": [0.49924108386039734, 0.5000664591789246, 0.4992467761039734, 0.4994606375694275], "bias": [-2.0075557231903076, -2.0072171688079834, -2.007750988006592, -2.0050268173217773], "mean_gate": [0.14008411765098572, 0.14168234169483185, 0.14346593618392944, 0.19976085424423218], "lr": 0.00012500000000000006, "kl": 1.2566030948489373e-06, "tokens_per_second": 1347.1729391495458}
+Eval /tmp/tmpb93b5smj/A/L14-site3 stitched NLL 6.244550462812185 KL 1.061017498749095e-06 1-TV 0.9994546761736274
+QA stitched {'em': 0.0, 'gold_logp': -15.641639232635498, 'gold_logp_per_token': -6.258317073186239}
+Starting /tmp/tmpb93b5smj/A/L14-site3 stitched-permuted
+reader parameters 1288
+{"arm": "stitched-permuted", "step": 1, "steps": 4, "nll": 6.233155250549316, "grad": 0.3041871190071106, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.12322305142879486, 0.11456649005413055, 0.17336376011371613, 0.16997230052947998], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 1298.8320778296084}
+{"arm": "stitched-permuted", "step": 4, "steps": 4, "nll": 6.2357177734375, "grad": 0.29986730217933655, "alpha": [0.49977681040763855, 0.4993595778942108, 0.4995107054710388, 0.5007117390632629], "bias": [-2.002197265625, -2.005525827407837, -2.004354953765869, -2.000613212585449], "mean_gate": [0.12848712503910065, 0.13913773000240326, 0.16164101660251617, 0.15841829776763916], "lr": 0.00012500000000000006, "kl": 1.0041278853480305e-06, "tokens_per_second": 1347.4452398696342}
+Eval /tmp/tmpb93b5smj/A/L14-site3 stitched-permuted NLL 6.2445888966321945 KL 1.3162666461230543e-06 1-TV 0.9994060676544905
+QA stitched-permuted {'em': 0.0, 'gold_logp': -15.644543647766113, 'gold_logp_per_token': -6.259490648905436}
+Starting /tmp/tmpb93b5smj/A/L1-site3 bypass
+Eval /tmp/tmpb93b5smj/A/L1-site3 bypass NLL 6.244628708809614 KL 0.0 1-TV 1.0
+QA bypass {'em': 0.0, 'gold_logp': -15.639108180999756, 'gold_logp_per_token': -6.257243394851685}
+Starting /tmp/tmpb93b5smj/A/L1-site3 stitched
+reader parameters 1288
+{"arm": "stitched", "step": 1, "steps": 4, "nll": 6.233155250549316, "grad": 0.3083690106868744, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.14151495695114136, 0.1440916210412979, 0.151589035987854, 0.1534191071987152], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 1323.601115162173}
+{"arm": "stitched", "step": 4, "steps": 4, "nll": 6.2362774440220425, "grad": 0.31787192821502686, "alpha": [0.4992285370826721, 0.499240517616272, 0.49929141998291016, 0.499277800321579], "bias": [-2.0077402591705322, -2.007700204849243, -2.007340669631958, -2.0077016353607178], "mean_gate": [0.126630961894989, 0.12376169860363007, 0.15985867381095886, 0.16223680973052979], "lr": 0.00012500000000000006, "kl": 1.29124236991629e-06, "tokens_per_second": 1323.4296952126913}
+Eval /tmp/tmpb93b5smj/A/L1-site3 stitched NLL 6.244703985750675 KL 1.2106270679268505e-06 1-TV 0.9994199192151427
+QA stitched {'em': 0.0, 'gold_logp': -15.638946056365967, 'gold_logp_per_token': -6.257170915603638}
+Starting /tmp/tmpb93b5smj/A/L1-site3 stitched-permuted
+reader parameters 1288
+{"arm": "stitched-permuted", "step": 1, "steps": 4, "nll": 6.233155250549316, "grad": 0.28021809458732605, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.12961076200008392, 0.1449553668498993, 0.17294898629188538, 0.14299914240837097], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 1225.4393241297582}
+{"arm": "stitched-permuted", "step": 4, "steps": 4, "nll": 6.236009870256696, "grad": 0.28264302015304565, "alpha": [0.49944189190864563, 0.49962079524993896, 0.5006124973297119, 0.4993477463722229], "bias": [-2.0051894187927246, -2.004258871078491, -1.993422269821167, -2.0061118602752686], "mean_gate": [0.11647211015224457, 0.12227502465248108, 0.1626514494419098, 0.1685531884431839], "lr": 0.00012500000000000006, "kl": 9.364494612132798e-07, "tokens_per_second": 1240.6567041032936}
+Eval /tmp/tmpb93b5smj/A/L1-site3 stitched-permuted NLL 6.244582407176495 KL 1.3049866414149847e-06 1-TV 0.9993964503519237
+QA stitched-permuted {'em': 0.0, 'gold_logp': -15.63786506652832, 'gold_logp_per_token': -6.256842454274496}
+Screen selection for PLE ablation {'layer': 14, 'site': 3, 'seed': 71, 'external_delta': -0.00034546852111816406}
+Caching /tmp/tmpb93b5smj/A/cache/without-ple/train [3] 0 8
+Caching /tmp/tmpb93b5smj/A/cache/without-ple/eval [3] 0 8
+Starting /tmp/tmpb93b5smj/A/without-ple bypass
+Eval /tmp/tmpb93b5smj/A/without-ple bypass NLL 6.24470517411828 KL 0.0 1-TV 1.0
+QA bypass {'em': 0.0, 'gold_logp': -15.642839431762695, 'gold_logp_per_token': -6.258805433909098}
+Starting /tmp/tmpb93b5smj/A/without-ple stitched
+reader parameters 1288
+{"arm": "stitched", "step": 1, "steps": 4, "nll": 6.23345947265625, "grad": 0.3104502856731415, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.12231772392988205, 0.149806946516037, 0.19762305915355682, 0.17814001441001892], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 1252.3993733727295}
+{"arm": "stitched", "step": 4, "steps": 4, "nll": 6.235895429338727, "grad": 0.35872170329093933, "alpha": [0.4992455542087555, 0.4992999732494354, 0.499234676361084, 0.4994163513183594], "bias": [-2.0075972080230713, -2.0073320865631104, -2.0076537132263184, -2.0058164596557617], "mean_gate": [0.14028069376945496, 0.1415143460035324, 0.14501556754112244, 0.19818970561027527], "lr": 0.00012500000000000006, "kl": 1.2412987676465751e-06, "tokens_per_second": 1289.6243116226537}
+Eval /tmp/tmpb93b5smj/A/without-ple stitched NLL 6.244705472141504 KL 1.090255969948828e-06 1-TV 0.9994529220275581
+QA stitched {'em': 0.0, 'gold_logp': -15.644209861755371, 'gold_logp_per_token': -6.2593159675598145}
+Starting /tmp/tmpb93b5smj/A/without-ple stitched-permuted
+reader parameters 1288
+{"arm": "stitched-permuted", "step": 1, "steps": 4, "nll": 6.23345947265625, "grad": 0.30439648032188416, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.12333644181489944, 0.11497759073972702, 0.17300492525100708, 0.16915899515151978], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 1237.7865758029177}
+{"arm": "stitched-permuted", "step": 4, "steps": 4, "nll": 6.235658373151507, "grad": 0.3019082248210907, "alpha": [0.49975550174713135, 0.4993603825569153, 0.499534010887146, 0.5007095336914062], "bias": [-2.002364158630371, -2.005711078643799, -2.004214286804199, -2.0005910396575928], "mean_gate": [0.12919189035892487, 0.13718608021736145, 0.16331836581230164, 0.15753543376922607], "lr": 0.00012500000000000006, "kl": 1.0657653807096982e-06, "tokens_per_second": 1221.4035434492193}
+Eval /tmp/tmpb93b5smj/A/without-ple stitched-permuted NLL 6.2447013929486275 KL 1.2972468566019302e-06 1-TV 0.9994040280580521
+QA stitched-permuted {'em': 0.0, 'gold_logp': -15.647701263427734, 'gold_logp_per_token': -6.260828177134195}
+PASS phase A gate movement [0.4992455542087555, 0.4992999732494354, 0.499234676361084, 0.4994163513183594] [-2.0075972080230713, -2.0073320865631104, -2.0076537132263184, -2.0058164596557617]
+Caching /tmp/tmpb93b5smj/B/cache/native/train [3] 0 8
+Caching /tmp/tmpb93b5smj/B/cache/native/eval [3] 0 8
+Caching /tmp/tmpb93b5smj/B/cache/monitor/eval [3] 0 8
+Starting /tmp/tmpb93b5smj/B/seed-71 bypass
+Eval /tmp/tmpb93b5smj/B/seed-71 bypass NLL 6.236208651214838 KL 0.0 1-TV 1.0
+QA bypass {'em': 0.0, 'gold_logp': -15.639108180999756, 'gold_logp_per_token': -6.257243394851685}
+Starting /tmp/tmpb93b5smj/B/seed-71 stitched
+reader parameters 1288
+{"arm": "stitched", "step": 1, "steps": 4, "nll": 6.233155250549316, "grad": 0.3083690106868744, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.14151495695114136, 0.1440916210412979, 0.151589035987854, 0.1534191071987152], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 1235.2243525904032}
+Eval /tmp/tmpb93b5smj/B/seed-71/at-64 stitched NLL 6.244685612618923 KL 8.049442108415406e-07 1-TV 0.9995305305346847
+{"arm": "stitched", "step": 4, "steps": 4, "nll": 6.2362774440220425, "grad": 0.31787192821502686, "alpha": [0.4992285370826721, 0.499240517616272, 0.49929141998291016, 0.499277800321579], "bias": [-2.0077402591705322, -2.007700204849243, -2.007340669631958, -2.0077016353607178], "mean_gate": [0.126630961894989, 0.12376169860363007, 0.15985867381095886, 0.16223680973052979], "lr": 0.00012500000000000006, "kl": 1.29124236991629e-06, "tokens_per_second": 628.2674323982675}
+Eval /tmp/tmpb93b5smj/B/seed-71 stitched NLL 6.236199788749218 KL 1.2781758371716023e-06 1-TV 0.999402686022222
+Eval /tmp/tmpb93b5smj/B/seed-71 address-swap NLL 6.2360873855650425 KL 1.3974280266282335e-06 1-TV 0.9993849042803049
+QA stitched {'em': 0.0, 'gold_logp': -15.638946056365967, 'gold_logp_per_token': -6.257170915603638}
+Starting /tmp/tmpb93b5smj/B/seed-71 stitched-permuted
+reader parameters 1288
+{"arm": "stitched-permuted", "step": 1, "steps": 4, "nll": 6.233155250549316, "grad": 0.28021809458732605, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.12961076200008392, 0.1449553668498993, 0.17294898629188538, 0.14299914240837097], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 1305.7606204808142}
+Eval /tmp/tmpb93b5smj/B/seed-71/at-64 stitched-permuted NLL 6.244549158960581 KL 8.432157265758633e-07 1-TV 0.9995165280997753
+{"arm": "stitched-permuted", "step": 4, "steps": 4, "nll": 6.236009870256696, "grad": 0.28264302015304565, "alpha": [0.49944189190864563, 0.49962079524993896, 0.5006124973297119, 0.4993477463722229], "bias": [-2.0051894187927246, -2.004258871078491, -1.993422269821167, -2.0061118602752686], "mean_gate": [0.11647211015224457, 0.12227502465248108, 0.1626514494419098, 0.1685531884431839], "lr": 0.00012500000000000006, "kl": 9.364494612132798e-07, "tokens_per_second": 658.4860814083557}
+Eval /tmp/tmpb93b5smj/B/seed-71 stitched-permuted NLL 6.236266814172268 KL 1.3256494897362359e-06 1-TV 0.9993916605599225
+QA stitched-permuted {'em': 0.0, 'gold_logp': -15.63786506652832, 'gold_logp_per_token': -6.256842454274496}
+Starting /tmp/tmpb93b5smj/B/seed-71 qwen-only
+reader parameters 246280
+{"arm": "qwen-only", "step": 1, "steps": 4, "nll": 6.233155250549316, "grad": 0.05339862033724785, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.17870503664016724, 0.11860787868499756, 0.1509929597377777, 0.10138203203678131], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 867.8342418830323}
+Eval /tmp/tmpb93b5smj/B/seed-71/at-64 qwen-only NLL 6.244427125900984 KL 4.739822728083709e-06 1-TV 0.998859794344753
+{"arm": "qwen-only", "step": 4, "steps": 4, "nll": 6.235471997942243, "grad": 0.06900212913751602, "alpha": [0.4995007812976837, 0.4995235204696655, 0.499666690826416, 0.49952563643455505], "bias": [-2.004596710205078, -2.004384994506836, -2.003631591796875, -2.0043911933898926], "mean_gate": [0.15886539220809937, 0.14882712066173553, 0.1416354775428772, 0.07504366338253021], "lr": 0.00012500000000000006, "kl": 6.335835808256109e-06, "tokens_per_second": 503.6283273619209}
+Eval /tmp/tmpb93b5smj/B/seed-71 qwen-only NLL 6.236327774822712 KL 7.469014157379661e-06 1-TV 0.9985423507168889
+QA qwen-only {'em': 0.0, 'gold_logp': -15.638792037963867, 'gold_logp_per_token': -6.257037162780762}
+Starting /tmp/tmpb93b5smj/B/seed-193 bypass
+Eval /tmp/tmpb93b5smj/B/seed-193 bypass NLL 6.236208651214838 KL 0.0 1-TV 1.0
+QA bypass {'em': 0.0, 'gold_logp': -15.639108180999756, 'gold_logp_per_token': -6.257243394851685}
+Starting /tmp/tmpb93b5smj/B/seed-193 stitched
+reader parameters 1288
+{"arm": "stitched", "step": 1, "steps": 4, "nll": 6.256053924560547, "grad": 0.27879637479782104, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.11046576499938965, 0.15047095715999603, 0.16581770777702332, 0.14166156947612762], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 1306.1920245625654}
+Eval /tmp/tmpb93b5smj/B/seed-193/at-64 stitched NLL 6.24455764144659 KL 7.001813733253925e-07 1-TV 0.9995562937110662
+{"arm": "stitched", "step": 4, "steps": 4, "nll": 6.247078486851284, "grad": 0.25045135617256165, "alpha": [0.4994182884693146, 0.4997357130050659, 0.49993181228637695, 0.49972599744796753], "bias": [-2.005728006362915, -2.003221035003662, -2.0006141662597656, -2.0027170181274414], "mean_gate": [0.14079681038856506, 0.12072442471981049, 0.1368614137172699, 0.1252298504114151], "lr": 0.00012500000000000006, "kl": 8.922133279806335e-07, "tokens_per_second": 653.9298301804358}
+Eval /tmp/tmpb93b5smj/B/seed-193 stitched NLL 6.236322797834873 KL 1.2759933607497942e-06 1-TV 0.9994092080742121
+Eval /tmp/tmpb93b5smj/B/seed-193 address-swap NLL 6.236222352832556 KL 1.2036961054562312e-06 1-TV 0.9994303346611559
+QA stitched {'em': 0.0, 'gold_logp': -15.63855266571045, 'gold_logp_per_token': -6.257021109263102}
+Starting /tmp/tmpb93b5smj/B/seed-193 stitched-permuted
+reader parameters 1288
+{"arm": "stitched-permuted", "step": 1, "steps": 4, "nll": 6.256053924560547, "grad": 0.2859537899494171, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.11210417747497559, 0.13184182345867157, 0.18372346460819244, 0.10564874857664108], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 1312.199270739034}
+Eval /tmp/tmpb93b5smj/B/seed-193/at-64 stitched-permuted NLL 6.2448085732758045 KL 8.098168740033884e-07 1-TV 0.9995221104472876
+{"arm": "stitched-permuted", "step": 4, "steps": 4, "nll": 6.247312818254743, "grad": 0.3070943355560303, "alpha": [0.49926379323005676, 0.49922508001327515, 0.49944499135017395, 0.49922776222229004], "bias": [-2.0072927474975586, -2.0077829360961914, -2.0057880878448486, -2.007862091064453], "mean_gate": [0.11332295835018158, 0.12095437198877335, 0.21625538170337677, 0.1513950675725937], "lr": 0.00012500000000000006, "kl": 1.0766181211303255e-06, "tokens_per_second": 672.419432094485}
+Eval /tmp/tmpb93b5smj/B/seed-193 stitched-permuted NLL 6.236261907964945 KL 1.130108138625019e-06 1-TV 0.9994399310089648
+QA stitched-permuted {'em': 0.0, 'gold_logp': -15.641312599182129, 'gold_logp_per_token': -6.258204460144043}
+PASS phase B gate movement [0.4992285370826721, 0.499240517616272, 0.49929141998291016, 0.499277800321579] [-2.0077402591705322, -2.007700204849243, -2.007340669631958, -2.0077016353607178]
+PASS selection, held-out confirmation, PLE restoration, eight screen fits, five confirmation fits, STOP
+Dense rows 1031 packed bytes 272184
+Packing 256 0 1031
+Packing 8 0 1031
+PASS packed dense vs FP8 memmap bitwise, both arms, scales, shuffled duplicates
+Block 1 linear_attn parity {'batch': 2, 'length': 256, 'y': {'rel_l2': 2.0, 'cos': -1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 2.0, 'cos': -0.9999999999999999, 'norm_ratio': 1.0}}
+Block 1 linear_attn parity {'batch': 2, 'length': 256, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 0.9999999999999999, 'norm_ratio': 1.0}}
+Block 1 linear_attn parity {'batch': 2, 'length': 37, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 1.9983999712610059, 'cos': -0.9976488776352587, 'norm_ratio': 0.9995756285690088}}
+PASS rejects bad forward and backward-only corruption at T=37
+Block 1 linear_attn parity {'batch': 2, 'length': 256, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 0.9999999999999999, 'norm_ratio': 1.0}}
+Block 1 linear_attn parity {'batch': 2, 'length': 37, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Site-1 suffix gradient {'site': 1, 'batch': 1, 'length': 256, 'recompute': 4, 'rel_l2': 2.0, 'cos': -0.9999999999999999, 'norm_ratio': 1.0}
+PASS reversed suffix gradient rejected before packing
+Block 1 linear_attn parity {'batch': 2, 'length': 256, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 0.9999999999999999, 'norm_ratio': 1.0}}
+Block 1 linear_attn parity {'batch': 2, 'length': 37, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Site-1 suffix gradient {'site': 1, 'batch': 1, 'length': 16, 'recompute': 4, 'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}
+Dense rows 1031 packed bytes 272184
+Packing 256 0 1031
+Packing 8 0 1031
+Site-1 memory canary {'site': 1, 'batch': 4, 'length': 16, 'chunk': 16, 'recompute': 4, 'peak_gib': None, 'error': 'fixture OOM'}
+PASS simulated OOM after packing aborts before cache
+Block 1 linear_attn parity {'batch': 2, 'length': 256, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 0.9999999999999999, 'norm_ratio': 1.0}}
+Block 1 linear_attn parity {'batch': 2, 'length': 37, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Site-1 suffix gradient {'site': 1, 'batch': 1, 'length': 256, 'recompute': 4, 'rel_l2': 0.0, 'cos': 0.9999999999999999, 'norm_ratio': 1.0}
+Dense rows 1031 packed bytes 272184
+Packing 256 0 1031
+Packing 8 0 1031
+Site-1 memory canary {'site': 1, 'batch': 16, 'length': 256, 'chunk': 128, 'recompute': 4, 'peak_gib': None, 'grad_norm': 0.026838243007659912, 'nll': 6.238710403442383}
+PASS CPU stand-ins, BF16 layer y/dx, suffix gradient and B16 T256 chunk128 reader step
+Caching /tmp/tmpulcx3bti/cache/train (3, 1, 7) 0 9
+PASS nonzero reader before native PLE, stock cache, checkpointed suffix gradients
+Block 1 linear_attn parity {'batch': 2, 'length': 256, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 0.9999999999999999, 'norm_ratio': 1.0}}
+Block 1 linear_attn parity {'batch': 2, 'length': 37, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Site-1 suffix gradient {'site': 1, 'batch': 1, 'length': 16, 'recompute': 4, 'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}
+Dense rows 1031 packed bytes 272184
+Packing 256 0 1031
+Packing 8 0 1031
+Site-1 memory canary {'site': 1, 'batch': 4, 'length': 16, 'chunk': 16, 'recompute': 4, 'peak_gib': None, 'grad_norm': 0.21773099899291992, 'nll': 6.236840724945068}
+Caching /tmp/tmpulcx3bti/cache/eval (3, 1, 7) 0 6
+Starting /tmp/tmpulcx3bti/C/L1-site3 bypass
+Eval /tmp/tmpulcx3bti/C/L1-site3 bypass NLL 6.234362299243609 KL 0.0 1-TV 1.0
+QA bypass {'em': 0.0, 'gold_logp': -15.639108180999756, 'gold_logp_per_token': -6.257243394851685}
+Starting /tmp/tmpulcx3bti/C/L1-site3 stitched
+reader parameters 1288
+{"arm": "stitched", "step": 1, "steps": 3, "nll": 6.2457804679870605, "grad": 0.21503713726997375, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.10289914906024933, 0.12932835519313812, 0.13735100626945496, 0.14362183213233948], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 1537.9754870827187}
+{"arm": "stitched", "step": 3, "steps": 3, "nll": 6.220725059509277, "grad": 0.5448209643363953, "alpha": [0.4997917413711548, 0.49976256489753723, 0.49978023767471313, 0.4997831881046295], "bias": [-1.9947582483291626, -2.002342939376831, -2.0021471977233887, -2.0021512508392334], "mean_gate": [0.0965232402086258, 0.1097814291715622, 0.10869651287794113, 0.15834015607833862], "lr": 0.00025, "kl": 1.5499207393077086e-06, "tokens_per_second": 1267.4468460500727}
+Eval /tmp/tmpulcx3bti/C/L1-site3 stitched NLL 6.234480405847232 KL 1.6781567963401283e-06 1-TV 0.9993695380787054
+Eval /tmp/tmpulcx3bti/C/L1-site3 address-swap NLL 6.234222089250882 KL 8.470214609701543e-07 1-TV 0.9995258785784245
+QA stitched {'em': 0.0, 'gold_logp': -15.640755653381348, 'gold_logp_per_token': -6.258029460906982}
+Starting /tmp/tmpulcx3bti/C/L1-site3 stitched-permuted
+reader parameters 1288
+{"arm": "stitched-permuted", "step": 1, "steps": 3, "nll": 6.2457804679870605, "grad": 0.18026994168758392, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.1083177849650383, 0.10454727709293365, 0.1542159467935562, 0.16744208335876465], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 1477.906179155554}
+{"arm": "stitched-permuted", "step": 3, "steps": 3, "nll": 6.2213263511657715, "grad": 0.5162054300308228, "alpha": [0.49970221519470215, 0.4996172785758972, 0.49978378415107727, 0.49949994683265686], "bias": [-2.002981662750244, -2.003849744796753, -2.0022060871124268, -2.0058233737945557], "mean_gate": [0.09864635020494461, 0.12847892940044403, 0.1229521632194519, 0.18456625938415527], "lr": 0.00025, "kl": 1.3252742974145804e-06, "tokens_per_second": 1166.4615286186502}
+Eval /tmp/tmpulcx3bti/C/L1-site3 stitched-permuted NLL 6.234245071808497 KL 1.29160330667825e-06 1-TV 0.9994148711363474
+QA stitched-permuted {'em': 0.0, 'gold_logp': -15.637474536895752, 'gold_logp_per_token': -6.2566193739573155}
+Completed pair {'layer': 1, 'site': 3, 'seed': 71, 'external_delta': 0.00023407737414042154, 'external': {'delta_nll': 0.00023407737414042154, 'delta_ppl_percent': 0.02341047723866919, 'ci95_delta_nll': [-0.0002754330635070801, 0.0005799233913421631]}, 'external_swap': {'delta_nll': 0.00043508410453796387, 'delta_ppl_percent': 0.043517876735523923, 'ci95_delta_nll': [-5.111098289489746e-05, 0.0008540451526641846]}, 'gold_logp': {'delta': -0.003281116485595703, 'ci95': [-0.0037965774536132812, -0.002765655517578125]}, 'em': {'delta': 0.0, 'ci95': None}}
+Starting /tmp/tmpulcx3bti/C/L1-site1 bypass
+Eval /tmp/tmpulcx3bti/C/L1-site1 bypass NLL 6.234362299243609 KL 0.0 1-TV 1.0
+QA bypass {'em': 0.0, 'gold_logp': -15.639108180999756, 'gold_logp_per_token': -6.257243394851685}
+Starting /tmp/tmpulcx3bti/C/L1-site1 stitched
+reader parameters 1288
+{"arm": "stitched", "step": 1, "steps": 3, "nll": 6.2457804679870605, "grad": 0.22893694043159485, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.10391296446323395, 0.13128577172756195, 0.13948166370391846, 0.14578767120838165], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 1049.0512087643913}
+{"arm": "stitched", "step": 3, "steps": 3, "nll": 6.2208075523376465, "grad": 0.5980764031410217, "alpha": [0.5005323886871338, 0.49976876378059387, 0.5005378723144531, 0.5005335807800293], "bias": [-1.9946670532226562, -2.00224232673645, -1.9946081638336182, -1.994655966758728], "mean_gate": [0.09289773553609848, 0.11037798225879669, 0.11506056040525436, 0.16925078630447388], "lr": 0.00025, "kl": 1.5467998082385748e-06, "tokens_per_second": 870.0039231415678}
+Eval /tmp/tmpulcx3bti/C/L1-site1 stitched NLL 6.234558805823326 KL 1.8892045522041674e-06 1-TV 0.9993200581520796
+Eval /tmp/tmpulcx3bti/C/L1-site1 address-swap NLL 6.23412009080251 KL 1.0680904409809955e-06 1-TV 0.9994659616301457
+QA stitched {'em': 0.0, 'gold_logp': -15.641430854797363, 'gold_logp_per_token': -6.258323033650717}
+Starting /tmp/tmpulcx3bti/C/L1-site1 stitched-permuted
+reader parameters 1288
+{"arm": "stitched-permuted", "step": 1, "steps": 3, "nll": 6.2457804679870605, "grad": 0.19071319699287415, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.10573508590459824, 0.10482611507177353, 0.1519649773836136, 0.1666765958070755], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 1117.8616958487867}
+{"arm": "stitched-permuted", "step": 3, "steps": 3, "nll": 6.221393585205078, "grad": 0.5246579051017761, "alpha": [0.49972498416900635, 0.4997556209564209, 0.5005694031715393, 0.4997752606868744], "bias": [-2.00268816947937, -2.0024499893188477, -1.9944006204605103, -2.002415895462036], "mean_gate": [0.09639868140220642, 0.12520059943199158, 0.12575951218605042, 0.17278356850147247], "lr": 0.00025, "kl": 1.5280548950613593e-06, "tokens_per_second": 872.7343392476337}
+Block 1 linear_attn parity {'batch': 2, 'length': 256, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 0.9999999999999999, 'norm_ratio': 1.0}}
+Block 1 linear_attn parity {'batch': 2, 'length': 37, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Site-1 suffix gradient {'site': 1, 'batch': 1, 'length': 16, 'recompute': 4, 'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}
+Dense rows 1031 packed bytes 272184
+Packing 256 0 1031
+Packing 8 0 1031
+Site-1 memory canary {'site': 1, 'batch': 4, 'length': 16, 'chunk': 16, 'recompute': 4, 'peak_gib': None, 'grad_norm': 0.21773099899291992, 'nll': 6.236840724945068}
+Completed pair {'layer': 1, 'site': 3, 'seed': 71, 'external_delta': 0.00023407737414042154, 'external': {'delta_nll': 0.00023407737414042154, 'delta_ppl_percent': 0.02341047723866919, 'ci95_delta_nll': [-0.0002754330635070801, 0.0005799233913421631]}, 'external_swap': {'delta_nll': 0.00043508410453796387, 'delta_ppl_percent': 0.043517876735523923, 'ci95_delta_nll': [-5.111098289489746e-05, 0.0008540451526641846]}, 'gold_logp': {'delta': -0.003281116485595703, 'ci95': [-0.0037965774536132812, -0.002765655517578125]}, 'em': {'delta': 0.0, 'ci95': None}}
+Starting /tmp/tmpulcx3bti/C/L1-site1 stitched-permuted
+reader parameters 1288
+Eval /tmp/tmpulcx3bti/C/L1-site1 stitched-permuted NLL 6.234490434328715 KL 1.4926202472527923e-06 1-TV 0.9993675742298365
+QA stitched-permuted {'em': 0.0, 'gold_logp': -15.637042999267578, 'gold_logp_per_token': -6.256435394287109}
+Completed pair {'layer': 1, 'site': 1, 'seed': 71, 'external_delta': 0.00028648972511291504, 'external': {'delta_nll': 0.00028648972511291504, 'delta_ppl_percent': 0.028653076721349913, 'ci95_delta_nll': [0.0001163184642791748, 0.0006246268749237061]}, 'external_swap': {'delta_nll': 0.0008176068464914957, 'delta_ppl_percent': 0.08179411780802674, 'ci95_delta_nll': [0.00038692355155944824, 0.0011598169803619385]}, 'gold_logp': {'delta': -0.004387855529785156, 'ci95': [-0.005100250244140625, -0.0036754608154296875]}, 'em': {'delta': 0.0, 'ci95': None}}
+Starting /tmp/tmpulcx3bti/C/L1-site7 bypass
+Eval /tmp/tmpulcx3bti/C/L1-site7 bypass NLL 6.234362299243609 KL 0.0 1-TV 1.0
+QA bypass {'em': 0.0, 'gold_logp': -15.639108180999756, 'gold_logp_per_token': -6.257243394851685}
+Starting /tmp/tmpulcx3bti/C/L1-site7 stitched
+reader parameters 1288
+{"arm": "stitched", "step": 1, "steps": 3, "nll": 6.2457804679870605, "grad": 0.19827555119991302, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.10388350486755371, 0.12921614944934845, 0.13637769222259521, 0.14566083252429962], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 5013.679906790407}
+{"arm": "stitched", "step": 3, "steps": 3, "nll": 6.221296787261963, "grad": 0.45742249488830566, "alpha": [0.5005314946174622, 0.499687522649765, 0.49974608421325684, 0.49977636337280273], "bias": [-1.9946848154067993, -2.0029852390289307, -2.00239634513855, -2.002187728881836], "mean_gate": [0.10163060575723648, 0.10852715373039246, 0.10392647981643677, 0.14231616258621216], "lr": 0.00025, "kl": 1.1733266092051053e-06, "tokens_per_second": 4270.662743020636}
+Eval /tmp/tmpulcx3bti/C/L1-site7 stitched NLL 6.23440042634805 KL 1.5227220787987032e-06 1-TV 0.999436479061842
+Eval /tmp/tmpulcx3bti/C/L1-site7 address-swap NLL 6.2344777683417005 KL 6.908360650944209e-07 1-TV 0.9995735952009758
+QA stitched {'em': 0.0, 'gold_logp': -15.638602256774902, 'gold_logp_per_token': -6.2571808497111}
+Starting /tmp/tmpulcx3bti/C/L1-site7 stitched-permuted
+reader parameters 1288
+{"arm": "stitched-permuted", "step": 1, "steps": 3, "nll": 6.2457804679870605, "grad": 0.17515335977077484, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.1098339781165123, 0.105769082903862, 0.15645597875118256, 0.1785842776298523], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 4756.323874622846}
+{"arm": "stitched-permuted", "step": 3, "steps": 3, "nll": 6.221484184265137, "grad": 0.4300709366798401, "alpha": [0.4997650682926178, 0.4995221793651581, 0.4997704327106476, 0.49941644072532654], "bias": [-2.0023398399353027, -2.003894805908203, -2.0022621154785156, -2.0058560371398926], "mean_gate": [0.09822489321231842, 0.12205854058265686, 0.11495162546634674, 0.17994073033332825], "lr": 0.00025, "kl": 1.0306462172593456e-06, "tokens_per_second": 4081.407644542217}
+Eval /tmp/tmpulcx3bti/C/L1-site7 stitched-permuted NLL 6.2343312948942184 KL 1.1914014266996749e-06 1-TV 0.9994692398856083
+QA stitched-permuted {'em': 0.0, 'gold_logp': -15.637430191040039, 'gold_logp_per_token': -6.256584803263346}
+Completed pair {'layer': 1, 'site': 7, 'seed': 71, 'external_delta': -5.415081977844238e-05, 'external': {'delta_nll': -5.415081977844238e-05, 'delta_ppl_percent': -0.00541493536492652, 'ci95_delta_nll': [-0.0004908442497253418, 0.00026237964630126953]}, 'external_swap': {'delta_nll': -0.00011669596036275227, 'delta_ppl_percent': -0.011668915165402196, 'ci95_delta_nll': [-0.0006760954856872559, 0.0005146265029907227]}, 'gold_logp': {'delta': -0.0011720657348632812, 'ci95': [-0.00246429443359375, 0.0001201629638671875]}, 'em': {'delta': 0.0, 'ci95': None}}
+PASS resume skipped completed arm, restored pending optimizer checkpoint and evaluated it
+Eval /tmp/tmpulcx3bti/memmap-3 stitched-permuted NLL 6.234222089250882 KL 8.470214609701543e-07 1-TV 0.9995258785784245
+Eval /tmp/tmpulcx3bti/memmap-1 stitched-permuted NLL 6.23412009080251 KL 1.0680904409809955e-06 1-TV 0.9994659616301457
+Eval /tmp/tmpulcx3bti/memmap-7 stitched-permuted NLL 6.2344777683417005 KL 6.908360650944209e-07 1-TV 0.9995735952009758
+PASS swap token losses bitwise identical to original memmap replay at all three sites
+PASS sites 3/1/7 all arms, identical stock, QA, selection, STOP/resume and expired budget
+PASS production geometry and equal 14,155,784 parameters, fixed seeds, replay indices and cap
+Dense rows 1031 packed bytes 272184
+Packing 256 0 1031
+Packing 8 0 1031
+PASS train both dense maps equal synthetic FP8 memmap bit for bit
+PASS screen both dense maps equal synthetic FP8 memmap bit for bit
+PASS confirm both dense maps equal synthetic FP8 memmap bit for bit
+PASS Phase D signature rejects kernel changes
+Block 1 linear_attn parity {'batch': 2, 'length': 256, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 0.9999999999999999, 'norm_ratio': 1.0}}
+Block 1 linear_attn parity {'batch': 2, 'length': 37, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Site-1 suffix gradient {'site': 1, 'batch': 1, 'length': 16, 'recompute': 4, 'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}
+Dense rows 1031 packed bytes 272184
+Packing 256 0 1031
+Packing 8 0 1031
+Site-1 memory canary {'site': 1, 'batch': 4, 'length': 16, 'chunk': 16, 'recompute': 4, 'peak_gib': None, 'grad_norm': 0.1976955235004425, 'nll': 6.255347728729248}
+Caching /tmp/tmp38pxfwsi/cache/train/train [3] 0 9
+Caching /tmp/tmp38pxfwsi/cache/screen/eval [3] 0 12
+Caching /tmp/tmp38pxfwsi/cache/confirm/eval [3] 0 18
+Starting 311 bypass
+Evaluated /tmp/tmp38pxfwsi/D/seed-311 bypass 288 labels
+Evaluated /tmp/tmp38pxfwsi/D/screen/seed-311 bypass 192 labels
+QA bypass {'em': 0.0, 'gold_logp': -15.636375904083252, 'gold_logp_per_token': -6.256332635879517}
+Starting 311 stitched
+reader parameters 1288
+{"arm": "stitched", "step": 1, "steps": 3, "nll": 6.245599746704102, "grad": 0.20421914756298065, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.13873043656349182, 0.13816216588020325, 0.13958346843719482, 0.13163992762565613], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 1560.0139564026936}
+{"arm": "stitched", "step": 3, "steps": 3, "nll": 6.237979888916016, "grad": 0.43243172764778137, "alpha": [0.4994552433490753, 0.4995786249637604, 0.49941563606262207, 0.4997038245201111], "bias": [-2.005507230758667, -2.00393009185791, -2.005842685699463, -2.0030200481414795], "mean_gate": [0.12617364525794983, 0.14818429946899414, 0.16711165010929108, 0.11948864907026291], "lr": 0.00025, "kl": 7.063881071189826e-07, "tokens_per_second": 1269.2264895422795}
+Evaluated /tmp/tmp38pxfwsi/D/seed-311 stitched 288 labels
+Evaluated /tmp/tmp38pxfwsi/D/seed-311 address-swap 288 labels
+Evaluated /tmp/tmp38pxfwsi/D/screen/seed-311 stitched 192 labels
+Evaluated /tmp/tmp38pxfwsi/D/screen/seed-311 address-swap 192 labels
+QA stitched {'em': 0.0, 'gold_logp': -15.637176513671875, 'gold_logp_per_token': -6.25665807723999}
+Starting 311 stitched-permuted
+reader parameters 1288
+{"arm": "stitched-permuted", "step": 1, "steps": 3, "nll": 6.245599746704102, "grad": 0.17042236030101776, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.12077944725751877, 0.13099908828735352, 0.1422004997730255, 0.12826819717884064], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 1494.7220197500255}
+{"arm": "stitched-permuted", "step": 3, "steps": 3, "nll": 6.237771511077881, "grad": 0.45792850852012634, "alpha": [0.4996226131916046, 0.5005704760551453, 0.5005756616592407, 0.5005350708961487], "bias": [-2.005230665206909, -1.9944045543670654, -1.9942872524261475, -1.9947941303253174], "mean_gate": [0.14179010689258575, 0.12774860858917236, 0.16019299626350403, 0.12685415148735046], "lr": 0.00025, "kl": 9.006204777506355e-07, "tokens_per_second": 1215.8851545184111}
+Block 1 linear_attn parity {'batch': 2, 'length': 256, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 0.9999999999999999, 'norm_ratio': 1.0}}
+Block 1 linear_attn parity {'batch': 2, 'length': 37, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Site-1 suffix gradient {'site': 1, 'batch': 1, 'length': 16, 'recompute': 4, 'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}
+Dense rows 1031 packed bytes 272184
+Packing 256 0 1031
+Packing 8 0 1031
+Site-1 memory canary {'site': 1, 'batch': 4, 'length': 16, 'chunk': 16, 'recompute': 4, 'peak_gib': None, 'grad_norm': 0.1976955235004425, 'nll': 6.255347728729248}
+Starting 311 stitched-permuted
+reader parameters 1288
+Evaluated /tmp/tmp38pxfwsi/D/seed-311 stitched-permuted 288 labels
+Evaluated /tmp/tmp38pxfwsi/D/screen/seed-311 stitched-permuted 192 labels
+QA stitched-permuted {'em': 0.0, 'gold_logp': -15.638298988342285, 'gold_logp_per_token': -6.257122039794922}
+Starting 311 qwen-only
+reader parameters 1288
+{"arm": "qwen-only", "step": 1, "steps": 3, "nll": 6.245599746704102, "grad": 0.002366981701925397, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.14503362774848938, 0.11180105060338974, 0.13440264761447906, 0.14042729139328003], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 1594.5271843043354}
+{"arm": "qwen-only", "step": 3, "steps": 3, "nll": 6.237917900085449, "grad": 0.0042363000102341175, "alpha": [0.5002323389053345, 0.5002797842025757, 0.49945953488349915, 0.4995030462741852], "bias": [-1.9982807636260986, -1.9975937604904175, -2.00522518157959, -2.0043084621429443], "mean_gate": [0.11799448728561401, 0.07992520928382874, 0.10449676960706711, 0.10503226518630981], "lr": 0.00025, "kl": 7.604879215250548e-08, "tokens_per_second": 1321.5004591293155}
+Evaluated /tmp/tmp38pxfwsi/D/seed-311 qwen-only 288 labels
+Evaluated /tmp/tmp38pxfwsi/D/screen/seed-311 qwen-only 192 labels
+QA qwen-only {'em': 0.0, 'gold_logp': -15.63657283782959, 'gold_logp_per_token': -6.256420294443766}
+Starting 457 bypass
+Evaluated /tmp/tmp38pxfwsi/D/seed-457 bypass 288 labels
+Evaluated /tmp/tmp38pxfwsi/D/screen/seed-457 bypass 192 labels
+QA bypass {'em': 0.0, 'gold_logp': -15.636375904083252, 'gold_logp_per_token': -6.256332635879517}
+Starting 457 stitched
+reader parameters 1288
+{"arm": "stitched", "step": 1, "steps": 3, "nll": 6.241365432739258, "grad": 0.1790168285369873, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.12194536626338959, 0.12803488969802856, 0.14639882743358612, 0.10548779368400574], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 1661.6085833049412}
+{"arm": "stitched", "step": 3, "steps": 3, "nll": 6.253518104553223, "grad": 0.6803402900695801, "alpha": [0.4994465112686157, 0.49943310022354126, 0.49944350123405457, 0.4994141161441803], "bias": [-2.005565643310547, -2.0056965351104736, -2.0055785179138184, -2.005866527557373], "mean_gate": [0.17447884380817413, 0.14351801574230194, 0.1215120479464531, 0.13525770604610443], "lr": 0.00025, "kl": 1.4366282812261488e-06, "tokens_per_second": 1279.2460182716563}
+Evaluated /tmp/tmp38pxfwsi/D/seed-457 stitched 288 labels
+Evaluated /tmp/tmp38pxfwsi/D/seed-457 address-swap 288 labels
+Evaluated /tmp/tmp38pxfwsi/D/screen/seed-457 stitched 192 labels
+Evaluated /tmp/tmp38pxfwsi/D/screen/seed-457 address-swap 192 labels
+QA stitched {'em': 0.0, 'gold_logp': -15.635998725891113, 'gold_logp_per_token': -6.256182988484701}
+Starting 457 stitched-permuted
+reader parameters 1288
+{"arm": "stitched-permuted", "step": 1, "steps": 3, "nll": 6.241365432739258, "grad": 0.16004860401153564, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.12622927129268646, 0.12965017557144165, 0.14081117510795593, 0.12736719846725464], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 1424.6341913846718}
+{"arm": "stitched-permuted", "step": 3, "steps": 3, "nll": 6.252971172332764, "grad": 0.4326559901237488, "alpha": [0.4994131624698639, 0.49966293573379517, 0.4995702803134918, 0.49974218010902405], "bias": [-2.005786418914795, -2.0028798580169678, -2.003713369369507, -2.0024523735046387], "mean_gate": [0.10816031694412231, 0.13232767581939697, 0.11563161760568619, 0.13459894061088562], "lr": 0.00025, "kl": 5.103714784127078e-07, "tokens_per_second": 1193.5067862342325}
+Evaluated /tmp/tmp38pxfwsi/D/seed-457 stitched-permuted 288 labels
+Evaluated /tmp/tmp38pxfwsi/D/screen/seed-457 stitched-permuted 192 labels
+QA stitched-permuted {'em': 0.0, 'gold_logp': -15.638826847076416, 'gold_logp_per_token': -6.257335583368937}
+PASS STOP between checkpoint and eval, original receipt and optimizer untouched on resume
+PASS both seeds and splits, per-token swaps match independent raw address replay
+PASS five fits, two-seed record means before bootstrap, paired control, reused QA, reference replay
+PASS 14,155,784 trainables, 4096+1024 columns, BF16 bit-exact zero init and live gradients
+PASS full wkv oracle, signed Qwen banks, selected donor gates, masking, bypass and row sensitivity
+PASS locked CLI, order, preregistration, budget and reference subset
+Dense rows 1031 packed bytes 272184
+Packing 256 0 1031
+Packing 8 0 1031
+PASS train both dense maps equal synthetic FP8 memmap bit for bit
+PASS screen both dense maps equal synthetic FP8 memmap bit for bit
+PASS confirm both dense maps equal synthetic FP8 memmap bit for bit
+reader parameters 1288
+{"arm": "qwen-only", "step": 1, "steps": 3, "nll": 6.245599746704102, "grad": 0.002366981701925397, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.14503362774848938, 0.11180105060338974, 0.13440264761447906, 0.14042729139328003], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 1089.2138655028791}
+{"arm": "qwen-only", "step": 3, "steps": 3, "nll": 6.237917900085449, "grad": 0.0042363000102341175, "alpha": [0.5002323389053345, 0.5002797842025757, 0.49945953488349915, 0.4995030462741852], "bias": [-1.9982807636260986, -1.9975937604904175, -2.00522518157959, -2.0043084621429443], "mean_gate": [0.11799448728561401, 0.07992520928382874, 0.10449676960706711, 0.10503226518630981], "lr": 0.00025, "kl": 7.604879215250548e-08, "tokens_per_second": 882.0792858966428}
+PASS distinct 2D import, 2E spec and preregistration protections
+Block 1 linear_attn parity {'batch': 2, 'length': 256, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 0.9999999999999999, 'norm_ratio': 1.0}}
+Block 1 linear_attn parity {'batch': 2, 'length': 37, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Site-1 suffix gradient {'site': 1, 'batch': 1, 'length': 16, 'recompute': 4, 'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}
+Dense rows 1031 packed bytes 272184
+Packing 256 0 1031
+Packing 8 0 1031
+Site-1 memory canary {'site': 1, 'batch': 4, 'length': 16, 'chunk': 16, 'recompute': 4, 'peak_gib': None, 'grad_norm': 0.1976955235004425, 'nll': 6.255347728729248}
+Caching /tmp/tmpxoxodjpe/cache/train/train [3] 0 9
+Caching /tmp/tmpxoxodjpe/cache/screen/eval [3] 0 12
+Caching /tmp/tmpxoxodjpe/cache/confirm/eval [3] 0 18
+Starting 311 combined-real
+reader parameters 1288
+{"arm": "stitched", "step": 1, "steps": 3, "nll": 6.245599746704102, "grad": 0.0022615264169871807, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.13219594955444336, 0.10900618135929108, 0.12814846634864807, 0.14180222153663635], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 1600.1356513219362}
+{"arm": "stitched", "step": 3, "steps": 3, "nll": 6.237920761108398, "grad": 0.004896508064121008, "alpha": [0.4996959865093231, 0.49945196509361267, 0.49947279691696167, 0.5005467534065247], "bias": [-2.0029029846191406, -2.0046873092651367, -2.004993200302124, -1.994857668876648], "mean_gate": [0.12374494224786758, 0.1106514036655426, 0.0906156376004219, 0.12856224179267883], "lr": 0.00025, "kl": 1.305224088810064e-07, "tokens_per_second": 1291.7007419410916}
+Evaluated 311 combined-real confirm 288
+Evaluated 311 combined-real screen 192
+QA stitched {'em': 0.0, 'gold_logp': -15.636547088623047, 'gold_logp_per_token': -6.256430625915527}
+Starting 311 qwen-only
+Evaluated 311 qwen-only confirm 288
+Evaluated 311 qwen-only screen 192
+QA qwen-only {'em': 0.0, 'gold_logp': -15.63657283782959, 'gold_logp_per_token': -6.256420294443766}
+Starting 311 combined-permuted
+reader parameters 1288
+{"arm": "stitched-permuted", "step": 1, "steps": 3, "nll": 6.245599746704102, "grad": 0.0022457672748714685, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.12687605619430542, 0.12230539321899414, 0.13043726980686188, 0.13127011060714722], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 1529.2331317437108}
+{"arm": "stitched-permuted", "step": 3, "steps": 3, "nll": 6.237971305847168, "grad": 0.005161089822649956, "alpha": [0.49962538480758667, 0.4995010793209076, 0.4996110796928406, 0.5005237460136414], "bias": [-2.004298448562622, -2.0047824382781982, -2.0044844150543213, -1.9963005781173706], "mean_gate": [0.12077406793832779, 0.10534139722585678, 0.12340778112411499, 0.1259770393371582], "lr": 0.00025, "kl": 3.690278305157335e-08, "tokens_per_second": 1267.2169353104907}
+Block 1 linear_attn parity {'batch': 2, 'length': 256, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 0.9999999999999999, 'norm_ratio': 1.0}}
+Block 1 linear_attn parity {'batch': 2, 'length': 37, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Site-1 suffix gradient {'site': 1, 'batch': 1, 'length': 16, 'recompute': 4, 'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}
+Dense rows 1031 packed bytes 272184
+Packing 256 0 1031
+Packing 8 0 1031
+Site-1 memory canary {'site': 1, 'batch': 4, 'length': 16, 'chunk': 16, 'recompute': 4, 'peak_gib': None, 'grad_norm': 0.1976955235004425, 'nll': 6.255347728729248}
+Starting 311 combined-permuted
+reader parameters 1288
+Evaluated 311 combined-permuted confirm 288
+Evaluated 311 combined-permuted screen 192
+QA stitched-permuted {'em': 0.0, 'gold_logp': -15.636205673217773, 'gold_logp_per_token': -6.256277402242025}
+Starting 457 qwen-only
+reader parameters 1288
+{"arm": "qwen-only", "step": 1, "steps": 3, "nll": 6.241365432739258, "grad": 0.0019801112357527018, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.11852912604808807, 0.11837773770093918, 0.12714087963104248, 0.13086669147014618], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 1524.7520023696184}
+{"arm": "qwen-only", "step": 3, "steps": 3, "nll": 6.253088474273682, "grad": 0.005850545130670071, "alpha": [0.4994522035121918, 0.49942004680633545, 0.499636173248291, 0.4994746148586273], "bias": [-2.0054123401641846, -2.005667209625244, -2.0038094520568848, -2.005082368850708], "mean_gate": [0.09070877730846405, 0.13338103890419006, 0.11477502435445786, 0.16163897514343262], "lr": 0.00025, "kl": 1.1619774653581771e-07, "tokens_per_second": 1263.586250315382}
+Evaluated 457 qwen-only confirm 288
+Evaluated 457 qwen-only screen 192
+QA qwen-only {'em': 0.0, 'gold_logp': -15.636632919311523, 'gold_logp_per_token': -6.256439685821533}
+PASS early primary, STOP at third arm, skip receipts, checkpoint resume, imported control unchanged
+PASS three-minute replay limit
+PASS raw address replay, both splits, all strata, matched bootstrap, historical means and QA, reference dispatch
+PASS damaged score and foreign checkpoint rejected, factory restored after exception

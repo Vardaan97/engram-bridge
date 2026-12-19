@@ -1,0 +1,140 @@
+{
+  "all": {
+    "n": 128,
+    "arms": {
+      "bypass": {
+        "em": 0.078125
+      },
+      "stitched": {
+        "em": 0.1328125
+      },
+      "stitched-permuted": {
+        "em": 0.109375
+      }
+    },
+    "paired": {
+      "stitched minus bypass": {
+        "em": {
+          "delta": 0.0546875,
+          "ci95": [
+            0.004131384636228154,
+            0.10265127460763857
+          ]
+        }
+      },
+      "stitched minus stitched-permuted": {
+        "em": {
+          "delta": 0.0234375,
+          "ci95": [
+            -0.012502626050420169,
+            0.0625
+          ]
+        }
+      },
+      "stitched-permuted minus bypass": {
+        "em": {
+          "delta": 0.03125,
+          "ci95": [
+            -0.02586769115442279,
+            0.084
+          ]
+        }
+      }
+    },
+    "em_n": 128,
+    "gold_logp_n": 0,
+    "gold_logp_per_token_n": 0
+  },
+  "nq_open": {
+    "n": 64,
+    "arms": {
+      "bypass": {
+        "em": 0.0625
+      },
+      "stitched": {
+        "em": 0.0625
+      },
+      "stitched-permuted": {
+        "em": 0.0703125
+      }
+    },
+    "paired": {
+      "stitched minus bypass": {
+        "em": {
+          "delta": 0.0,
+          "ci95": [
+            -0.0703125,
+            0.0625
+          ]
+        }
+      },
+      "stitched minus stitched-permuted": {
+        "em": {
+          "delta": -0.0078125,
+          "ci95": [
+            -0.0546875,
+            0.046875
+          ]
+        }
+      },
+      "stitched-permuted minus bypass": {
+        "em": {
+          "delta": 0.0078125,
+          "ci95": [
+            -0.0703125,
+            0.0859375
+          ]
+        }
+      }
+    },
+    "em_n": 64,
+    "gold_logp_n": 0,
+    "gold_logp_per_token_n": 0
+  },
+  "squad": {
+    "n": 64,
+    "arms": {
+      "bypass": {
+        "em": 0.09375
+      },
+      "stitched": {
+        "em": 0.203125
+      },
+      "stitched-permuted": {
+        "em": 0.1484375
+      }
+    },
+    "paired": {
+      "stitched minus bypass": {
+        "em": {
+          "delta": 0.109375,
+          "ci95": [
+            0.04838709677419355,
+            0.17649430740037939
+          ]
+        }
+      },
+      "stitched minus stitched-permuted": {
+        "em": {
+          "delta": 0.0546875,
+          "ci95": [
+            0.009079153605015674,
+            0.10319940476190462
+          ]
+        }
+      },
+      "stitched-permuted minus bypass": {
+        "em": {
+          "delta": 0.0546875,
+          "ci95": [
+            -0.008336864406779661,
+            0.1190565031982942
+          ]
+        }
+      }
+    },
+    "em_n": 64,
+    "gold_logp_n": 0,
+    "gold_logp_per_token_n": 0
+  }
+}

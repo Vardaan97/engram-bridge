@@ -1,0 +1,147 @@
+{
+  "hard": {
+    "stitched minus bypass": {
+      "n": 20276,
+      "documents": 102,
+      "delta_nll": -0.987325779172085,
+      "ci95": [
+        -1.0821839336296164,
+        -0.8858690199540469
+      ]
+    },
+    "stitched minus stitched-permuted": {
+      "n": 20276,
+      "documents": 102,
+      "delta_nll": -0.006972990475189839,
+      "ci95": [
+        -0.01559759355728538,
+        0.0007565665793923871
+      ]
+    },
+    "stitched minus address-swap": {
+      "n": 20276,
+      "documents": 102,
+      "delta_nll": -0.07125101640689849,
+      "ci95": [
+        -0.0952163889454309,
+        -0.04519466932504284
+      ]
+    }
+  },
+  "aligned": {
+    "stitched minus bypass": {
+      "n": 101049,
+      "documents": 102,
+      "delta_nll": -0.15502379508446631,
+      "ci95": [
+        -0.17657632923260588,
+        -0.1326321560305895
+      ]
+    },
+    "stitched minus stitched-permuted": {
+      "n": 101049,
+      "documents": 102,
+      "delta_nll": -0.00230317952500433,
+      "ci95": [
+        -0.004220518750647556,
+        -0.00030184894806834287
+      ]
+    },
+    "stitched minus address-swap": {
+      "n": 101049,
+      "documents": 102,
+      "delta_nll": -0.025348091379888114,
+      "ci95": [
+        -0.0312872717438236,
+        -0.019531708009669406
+      ]
+    }
+  },
+  "unaligned": {
+    "stitched minus bypass": {
+      "n": 327,
+      "documents": 26,
+      "delta_nll": -0.13928970636424237,
+      "ci95": [
+        -0.2513880458754245,
+        -0.0333905638838209
+      ]
+    },
+    "stitched minus stitched-permuted": {
+      "n": 327,
+      "documents": 26,
+      "delta_nll": -0.002859062513240933,
+      "ci95": [
+        -0.021066664638821783,
+        0.010462627821158064
+      ]
+    },
+    "stitched minus address-swap": {
+      "n": 327,
+      "documents": 26,
+      "delta_nll": -0.026625152300231728,
+      "ci95": [
+        -0.05349354552935717,
+        -0.008970593443515766
+      ]
+    }
+  },
+  "hard_in_source": {
+    "stitched minus bypass": {
+      "n": 9630,
+      "documents": 31,
+      "delta_nll": -1.1355841808106173,
+      "ci95": [
+        -1.2620128311747851,
+        -1.0029094703139092
+      ]
+    },
+    "stitched minus stitched-permuted": {
+      "n": 9630,
+      "documents": 31,
+      "delta_nll": -0.009010594690256406,
+      "ci95": [
+        -0.02341735396553868,
+        0.003122564526234182
+      ]
+    },
+    "stitched minus address-swap": {
+      "n": 9630,
+      "documents": 31,
+      "delta_nll": -0.1205924387611178,
+      "ci95": [
+        -0.16369043663031146,
+        -0.08068265621861305
+      ]
+    }
+  },
+  "hard_out_of_source": {
+    "stitched minus bypass": {
+      "n": 10646,
+      "documents": 71,
+      "delta_nll": -0.8532164040284567,
+      "ci95": [
+        -0.9756712618032934,
+        -0.7356300022134475
+      ]
+    },
+    "stitched minus stitched-permuted": {
+      "n": 10646,
+      "documents": 71,
+      "delta_nll": -0.005129844825077961,
+      "ci95": [
+        -0.013256282853267012,
+        0.0035240499109064996
+      ]
+    },
+    "stitched minus address-swap": {
+      "n": 10646,
+      "documents": 71,
+      "delta_nll": -0.02661848801396857,
+      "ci95": [
+        -0.0500642327043869,
+        -0.005138979265163421
+      ]
+    }
+  }
+}

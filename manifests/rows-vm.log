@@ -1,0 +1,3 @@
+PASS full compressed map, 63 valid prefixes × 48 hashes, resets and causal extension
+PASS 2050 unique rows, native embedding, BF16 exact, RMS=0.8538208
+PASS block-scaled wkv finite (25600, 6144)

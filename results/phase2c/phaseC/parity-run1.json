@@ -1,0 +1,98 @@
+{
+  "environment": {
+    "packages": {
+      "flash-linear-attention": "0.6.2",
+      "fla-core": "0.6.2",
+      "triton": "3.8.0",
+      "transformers": "5.24.1",
+      "torch": "2.14.0+cu130",
+      "numpy": "2.5.2"
+    },
+    "cuda": "13.0",
+    "device": "NVIDIA H200",
+    "delta": "fla.ops.gated_delta_rule.chunk_gated_delta_rule",
+    "conv": "fla.modules.causal_conv1d.causal_conv1d/triton"
+  },
+  "limits": {
+    "rms": 0.25,
+    "relative_rms": 0.05,
+    "worst_token_rms": 1.5,
+    "mean_kl": 0.02,
+    "disagreement": 0.1
+  },
+  "layer_limits": {
+    "max_rel_l2": 0.02,
+    "min_cos": 0.999
+  },
+  "suffix_limits": {
+    "min_cos": 0.95,
+    "min_norm_ratio": 0.8,
+    "max_norm_ratio": 1.25
+  },
+  "linear_attn": [
+    {
+      "batch": 2,
+      "length": 256,
+      "y": {
+        "rel_l2": 0.007635077083033769,
+        "cos": 0.9999708535974823,
+        "norm_ratio": 1.0000203161208623
+      },
+      "dx": {
+        "rel_l2": 0.008396631550252952,
+        "cos": 0.9999647522342549,
+        "norm_ratio": 0.9998691891392589
+      }
+    },
+    {
+      "batch": 2,
+      "length": 37,
+      "y": {
+        "rel_l2": 0.007337015354189696,
+        "cos": 0.9999730838942538,
+        "norm_ratio": 0.999955554146643
+      },
+      "dx": {
+        "rel_l2": 0.007882613158645418,
+        "cos": 0.9999689335076639,
+        "norm_ratio": 1.0000286885385863
+      }
+    }
+  ],
+  "windows": [
+    {
+      "rms": 0.2564244568347931,
+      "relative_rms": 0.10555089265108109,
+      "worst_token_rms": 0.6329418420791626,
+      "mean_kl": 0.016632413491606712,
+      "disagreement": 0.046875,
+      "max_abs": 4.7421875
+    },
+    {
+      "rms": 0.26473087072372437,
+      "relative_rms": 0.10524583607912064,
+      "worst_token_rms": 0.9585455060005188,
+      "mean_kl": 0.02076534554362297,
+      "disagreement": 0.0703125,
+      "max_abs": 5.68359375
+    },
+    {
+      "rms": 0.30685633420944214,
+      "relative_rms": 0.1485399603843689,
+      "worst_token_rms": 0.9724746346473694,
+      "mean_kl": 0.007768653333187103,
+      "disagreement": 0.02734375,
+      "max_abs": 5.2578125
+    }
+  ],
+  "passed": false,
+  "reference_calls": {
+    "torch_chunk_gated_delta_rule": 90,
+    "causal_conv1d_fn": 90
+  },
+  "fast_calls": {
+    "torch_chunk_gated_delta_rule": 90,
+    "causal_conv1d_fn": 90
+  },
+  "logits_passed": false
+}

@@ -1,0 +1,44 @@
+{
+  "all": {
+    "n": 512,
+    "arms": {
+      "qwen-only": {
+        "em": 0.138671875,
+        "gold_logp": -10.066827516740886,
+        "gold_logp_per_token": -2.582827054007561
+      }
+    },
+    "paired": {},
+    "em_n": 512,
+    "gold_logp_n": 512,
+    "gold_logp_per_token_n": 512
+  },
+  "nq_open": {
+    "n": 256,
+    "arms": {
+      "qwen-only": {
+        "em": 0.11328125,
+        "gold_logp": -8.982316801324487,
+        "gold_logp_per_token": -2.510821112172146
+      }
+    },
+    "paired": {},
+    "em_n": 256,
+    "gold_logp_n": 256,
+    "gold_logp_per_token_n": 256
+  },
+  "squad": {
+    "n": 256,
+    "arms": {
+      "qwen-only": {
+        "em": 0.1640625,
+        "gold_logp": -11.151338232157286,
+        "gold_logp_per_token": -2.654832995842977
+      }
+    },
+    "paired": {},
+    "em_n": 256,
+    "gold_logp_n": 256,
+    "gold_logp_per_token_n": 256
+  }
+}

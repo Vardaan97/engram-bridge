@@ -1,0 +1,20 @@
+{
+  "count": 1,
+  "arms": {
+    "bypass": {
+      "em": 1.0,
+      "gold_logp": -4.215265274047852,
+      "gold_logp_per_token": -4.215265274047852
+    },
+    "real": {
+      "em": 1.0,
+      "gold_logp": -4.335445404052734,
+      "gold_logp_per_token": -4.335445404052734
+    },
+    "permuted": {
+      "em": 1.0,
+      "gold_logp": -4.239664077758789,
+      "gold_logp_per_token": -4.239664077758789
+    }
+  }
+}

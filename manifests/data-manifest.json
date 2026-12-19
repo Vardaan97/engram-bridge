@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "length": 256,
+  "counts": [
+    [
+      "en",
+      5120,
+      160
+    ],
+    [
+      "hi",
+      2048,
+      96
+    ],
+    [
+      "code",
+      1024,
+      64
+    ]
+  ],
+  "qa": 512,
+  "q_sha": "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e",
+  "d_sha": "c90dfa01249db1be4245780a052ede752e1361c612ac6d08e2bdada7d599476b",
+  "files": {
+    "train.ids.npy": "e9215022189cf14a146f80272e798af17f0d525e1df14bd914de3f6aa1dd60f9",
+    "train.win.npy": "630b29f87907dd93ad8afe04048179ae7e343623e0ca0f8e3053998d11e5e991",
+    "train.valid.npy": "e2c03340ab2ef77d69f303b48389aa007492535017e08c99d53f3c0d5ebe28cd",
+    "train.json": "3dcc89dc371259b5bf183d66e9af1c6fa1d22d62d7bf1ed529e7955e4520d4e6",
+    "eval.ids.npy": "512a04db10f4a0ea38942c9b55f242b110a03435ecbec2df3962705b636c5082",
+    "eval.win.npy": "72b7426ee6530470c420b8920b14229b8ea3720d769018d376ea7aa088f74764",
+    "eval.valid.npy": "8d7070debf3bf3ca1c5387adb6599d6760f95bfa6a0824f2e7a4d2bc4b51f500",
+    "eval.json": "d9520e65a9e4364902476c0fb094d82a2f4562a121168e7285a62fad0fd7d692",
+    "qa.json": "91859639f502124061a15aa77618d5fd3d92c7a931a608a025e86250d226a868"
+  },
+  "sources": {
+    "en.parquet": {
+      "url": "https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-103-raw-v1/train-00000-of-00002.parquet",
+      "license": "CC BY-SA 3.0",
+      "attribution": "WikiText-103 / Wikipedia contributors",
+      "sha256": "74da360f23826045b3e6ac6375411fdb15f003030aa74f2596ed08b857cb9212",
+      "bytes": 156987808
+    },
+    "hi.parquet": {
+      "url": "https://huggingface.co/datasets/wikimedia/wikipedia/resolve/b04c8d1ceb2f5cd4588862100d08de323dccfbaa/20231101.hi/train-00000-of-00002.parquet",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Hindi Wikipedia contributors, 2023-11-01",
+      "sha256": "48001d229cb28d1e74c1f6bac76a1d0ccfc2ffa05c8fb9c2201a5b56108e7c58",
+      "bytes": 134883945
+    },
+    "qa.parquet": {
+      "url": "https://huggingface.co/datasets/rajpurkar/squad/resolve/7b6d24c440a36b6815f21b70d25016731768db1f/plain_text/validation-00000-of-00001.parquet",
+      "license": "CC BY-SA 4.0",
+      "attribution": "SQuAD 1.1 validation, Rajpurkar et al.",
+      "sha256": "8c6646d36bd5a95061e076788cf3161d11f6f3e7d625dac7a83bbed0a49f69f7",
+      "bytes": 1819889
+    },
+    "python.tgz": {
+      "url": "https://www.python.org/ftp/python/3.12.8/Python-3.12.8.tgz",
+      "license": "PSF License v2, see included LICENSE",
+      "attribution": "Python Software Foundation, CPython 3.12.8 Lib/*.py",
+      "sha256": "5978435c479a376648cb02854df3b892ace9ed7d32b1fead652712bee9d03a45",
+      "bytes": 27078774
+    }
+  }
+}

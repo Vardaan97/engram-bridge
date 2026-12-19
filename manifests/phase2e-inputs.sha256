@@ -1,0 +1,6 @@
+7d3389bc3bf93febc6ff83cbb4b58b3c2d73258702e44abd4eb2f6f575409c00  ckpt/phaseD/seed-311/qwen-only.pt
+08a8299ffc5df2f63a573cdd14142b0ffff2616141a649cccff6cb2545d1bdef  final/phaseD/spec.json
+0d8696a9dd6affb3690d52c3f549475b1d1931d5ce181f03bc0401b20eb1e586  final/phaseD/seed-311/losses.json
+a44e723cb93be6dd8160abe311fdced39c5283e7c85c09dbfb64f54f91884d88  final/phaseD/seed-457/losses.json
+0654627127035ae6bdcb752022227dae6d894435bbc2b0c50c61bc75832175b8  final/phaseD/seed-311/qa-records.json
+ff054ad2e02455a0b384339ed2c54eff548adeac41bf40e916a4d3342549dfb1  final/phaseD/seed-457/qa-records.json

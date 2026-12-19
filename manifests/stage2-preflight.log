@@ -1,0 +1,3 @@
+Qwen checkpoint index, config, lengths and headers OK 33 shards
+CPU preflight 20000000 train tokens, 925696 eval tokens, additional cache GiB 319.3
+Dry run only. No GPU accessed.

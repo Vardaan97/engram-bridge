@@ -1,0 +1,5014 @@
+{
+  "metadata": [
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/lib2to3/fixes/fix_zip.py",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "Anaconda",
+      "offset": 257
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A4%AC%E0%A4%A1%E0%A5%8D%E0%A4%A1%E0%A5%80",
+      "offset": 257
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/lib2to3/pgen2/driver.py",
+      "offset": 0
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%88%E0%A4%B5%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%8C%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%BF%E0%A4%95%E0%A5%80",
+      "offset": 1799
+    },
+    {
+      "domain": "en",
+      "doc": "Adenylyl cyclase",
+      "offset": 1028
+    },
+    {
+      "domain": "en",
+      "doc": "Foreign relations of Armenia",
+      "offset": 771
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_importlib/import_/test_packages.py",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "April 22",
+      "offset": 514
+    },
+    {
+      "domain": "en",
+      "doc": "Arable land",
+      "offset": 257
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/email/contentmanager.py",
+      "offset": 771
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_gdb/test_cfunction.py",
+      "offset": 257
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/idlelib/parenmatch.py",
+      "offset": 771
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%82%E0%A4%A8%E0%A5%8B",
+      "offset": 0
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%BE%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AC%E0%A4%BE%E0%A4%88%20%E0%A4%AB%E0%A5%81%E0%A4%B2%E0%A5%87%20%E0%A4%AA%E0%A5%81%E0%A4%A3%E0%A5%87%20%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A5%80%E0%A4%A0",
+      "offset": 514
+    },
+    {
+      "domain": "en",
+      "doc": "Adenylyl cyclase",
+      "offset": 1285
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%A4%E0%A4%BF%E0%A4%B2%E0%A4%95%E0%A4%BE%20%E0%A4%AE%E0%A4%BE%E0%A4%81%E0%A4%9D%E0%A5%80",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "Adenylyl cyclase",
+      "offset": 514
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A4%BF%E0%A4%82%E0%A4%97%E0%A4%AB%E0%A4%BF%E0%A4%B6%E0%A4%B0%20%E0%A4%B0%E0%A5%87%E0%A4%A1",
+      "offset": 771
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A4%A5%E0%A5%81%E0%A4%B0%E0%A4%BE",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "Alexander Kerensky",
+      "offset": 257
+    },
+    {
+      "domain": "en",
+      "doc": "American Film Institute",
+      "offset": 1285
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%B6%E0%A5%8B%E0%A4%95%20%E0%A4%9A%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%A7%E0%A4%B0",
+      "offset": 771
+    },
+    {
+      "domain": "en",
+      "doc": "August 17",
+      "offset": 1799
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/encodings/cp864.py",
+      "offset": 1285
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_asyncio/test_runners.py",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "Economy of Alberta",
+      "offset": 1028
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%AA%E0%A4%9F%E0%A4%BE%E0%A4%89%E0%A4%A8",
+      "offset": 1799
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%91%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE",
+      "offset": 0
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/opcode.py",
+      "offset": 1542
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/idlelib/idle_test/test_browser.py",
+      "offset": 514
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/pty.py",
+      "offset": 1285
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_complex.py",
+      "offset": 514
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%AA%E0%A4%9F%E0%A4%BE%E0%A4%89%E0%A4%A8",
+      "offset": 1028
+    },
+    {
+      "domain": "en",
+      "doc": "Anaconda",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "April 22",
+      "offset": 0
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/idlelib/idle_test/test_browser.py",
+      "offset": 257
+    },
+    {
+      "domain": "en",
+      "doc": "Foreign relations of Armenia",
+      "offset": 1542
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%BE%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AC%E0%A4%BE%E0%A4%88%20%E0%A4%AB%E0%A5%81%E0%A4%B2%E0%A5%87%20%E0%A4%AA%E0%A5%81%E0%A4%A3%E0%A5%87%20%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A5%80%E0%A4%A0",
+      "offset": 1028
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A4%A5%E0%A5%81%E0%A4%B0%E0%A4%BE",
+      "offset": 1799
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/email/contentmanager.py",
+      "offset": 257
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A4%A5%E0%A5%81%E0%A4%B0%E0%A4%BE",
+      "offset": 514
+    },
+    {
+      "domain": "en",
+      "doc": "August 17",
+      "offset": 257
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_asyncio/test_runners.py",
+      "offset": 1542
+    },
+    {
+      "domain": "en",
+      "doc": "Arable land",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "Alexander Kerensky",
+      "offset": 1542
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%AA%E0%A4%9F%E0%A4%BE%E0%A4%89%E0%A4%A8",
+      "offset": 1285
+    },
+    {
+      "domain": "en",
+      "doc": "April 22",
+      "offset": 771
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/email/contentmanager.py",
+      "offset": 1799
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%B6%E0%A5%8B%E0%A4%95%20%E0%A4%9A%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%A7%E0%A4%B0",
+      "offset": 514
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/opcode.py",
+      "offset": 514
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/idlelib/parenmatch.py",
+      "offset": 514
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/email/contentmanager.py",
+      "offset": 1542
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/encodings/cp864.py",
+      "offset": 0
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/encodings/cp864.py",
+      "offset": 771
+    },
+    {
+      "domain": "en",
+      "doc": "American Film Institute",
+      "offset": 771
+    },
+    {
+      "domain": "en",
+      "doc": "August 17",
+      "offset": 1028
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/encodings/cp864.py",
+      "offset": 257
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A4%BF%E0%A4%82%E0%A4%97%E0%A4%AB%E0%A4%BF%E0%A4%B6%E0%A4%B0%20%E0%A4%B0%E0%A5%87%E0%A4%A1",
+      "offset": 257
+    },
+    {
+      "domain": "en",
+      "doc": "American Film Institute",
+      "offset": 1799
+    },
+    {
+      "domain": "en",
+      "doc": "Economy of Alberta",
+      "offset": 0
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/idlelib/idle_test/test_browser.py",
+      "offset": 1799
+    },
+    {
+      "domain": "en",
+      "doc": "American Film Institute",
+      "offset": 1028
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%82%E0%A4%A8%E0%A5%8B",
+      "offset": 514
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/idlelib/parenmatch.py",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "April 22",
+      "offset": 1542
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%88%E0%A4%B5%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%8C%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%BF%E0%A4%95%E0%A5%80",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "Adenylyl cyclase",
+      "offset": 771
+    },
+    {
+      "domain": "en",
+      "doc": "April 22",
+      "offset": 1285
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%91%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE",
+      "offset": 1799
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/idlelib/idle_test/test_browser.py",
+      "offset": 1028
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/opcode.py",
+      "offset": 1799
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%AA%E0%A4%9F%E0%A4%BE%E0%A4%89%E0%A4%A8",
+      "offset": 514
+    },
+    {
+      "domain": "en",
+      "doc": "Adenylyl cyclase",
+      "offset": 257
+    },
+    {
+      "domain": "en",
+      "doc": "Economy of Alberta",
+      "offset": 1542
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/idlelib/idle_test/test_browser.py",
+      "offset": 771
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/encodings/cp864.py",
+      "offset": 1542
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A4%A5%E0%A5%81%E0%A4%B0%E0%A4%BE",
+      "offset": 1542
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/pty.py",
+      "offset": 257
+    },
+    {
+      "domain": "en",
+      "doc": "Adenylyl cyclase",
+      "offset": 1799
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%A4%E0%A4%BF%E0%A4%B2%E0%A4%95%E0%A4%BE%20%E0%A4%AE%E0%A4%BE%E0%A4%81%E0%A4%9D%E0%A5%80",
+      "offset": 514
+    },
+    {
+      "domain": "en",
+      "doc": "Economy of Alberta",
+      "offset": 1285
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%BE%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AC%E0%A4%BE%E0%A4%88%20%E0%A4%AB%E0%A5%81%E0%A4%B2%E0%A5%87%20%E0%A4%AA%E0%A5%81%E0%A4%A3%E0%A5%87%20%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A5%80%E0%A4%A0",
+      "offset": 257
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%B6%E0%A5%8B%E0%A4%95%20%E0%A4%9A%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%A7%E0%A4%B0",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "Arable land",
+      "offset": 771
+    },
+    {
+      "domain": "en",
+      "doc": "American Film Institute",
+      "offset": 1542
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A4%BF%E0%A4%82%E0%A4%97%E0%A4%AB%E0%A4%BF%E0%A4%B6%E0%A4%B0%20%E0%A4%B0%E0%A5%87%E0%A4%A1",
+      "offset": 514
+    },
+    {
+      "domain": "en",
+      "doc": "Economy of Alberta",
+      "offset": 771
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_complex.py",
+      "offset": 1799
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/pty.py",
+      "offset": 1028
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%B6%E0%A5%8B%E0%A4%95%20%E0%A4%9A%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%A7%E0%A4%B0",
+      "offset": 1799
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%A4%E0%A4%BF%E0%A4%B2%E0%A4%95%E0%A4%BE%20%E0%A4%AE%E0%A4%BE%E0%A4%81%E0%A4%9D%E0%A5%80",
+      "offset": 771
+    },
+    {
+      "domain": "en",
+      "doc": "Adenylyl cyclase",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "April 22",
+      "offset": 1799
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_asyncio/test_runners.py",
+      "offset": 514
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_gdb/test_cfunction.py",
+      "offset": 0
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A4%A5%E0%A5%81%E0%A4%B0%E0%A4%BE",
+      "offset": 1285
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%82%E0%A4%A8%E0%A5%8B",
+      "offset": 257
+    },
+    {
+      "domain": "en",
+      "doc": "August 17",
+      "offset": 514
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%A4%E0%A4%BF%E0%A4%B2%E0%A4%95%E0%A4%BE%20%E0%A4%AE%E0%A4%BE%E0%A4%81%E0%A4%9D%E0%A5%80",
+      "offset": 1285
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/email/contentmanager.py",
+      "offset": 1285
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A4%A5%E0%A5%81%E0%A4%B0%E0%A4%BE",
+      "offset": 257
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_asyncio/test_runners.py",
+      "offset": 1799
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%B6%E0%A5%8B%E0%A4%95%20%E0%A4%9A%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%A7%E0%A4%B0",
+      "offset": 257
+    },
+    {
+      "domain": "en",
+      "doc": "April 22",
+      "offset": 1028
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_complex.py",
+      "offset": 771
+    },
+    {
+      "domain": "en",
+      "doc": "Alexander Kerensky",
+      "offset": 0
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_importlib/import_/test_packages.py",
+      "offset": 257
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%A4%E0%A4%BF%E0%A4%B2%E0%A4%95%E0%A4%BE%20%E0%A4%AE%E0%A4%BE%E0%A4%81%E0%A4%9D%E0%A5%80",
+      "offset": 1542
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/encodings/cp864.py",
+      "offset": 514
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/pty.py",
+      "offset": 514
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%A4%E0%A4%BF%E0%A4%B2%E0%A4%95%E0%A4%BE%20%E0%A4%AE%E0%A4%BE%E0%A4%81%E0%A4%9D%E0%A5%80",
+      "offset": 1799
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A4%A5%E0%A5%81%E0%A4%B0%E0%A4%BE",
+      "offset": 1028
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/email/contentmanager.py",
+      "offset": 0
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%B6%E0%A5%8B%E0%A4%95%20%E0%A4%9A%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%A7%E0%A4%B0",
+      "offset": 1542
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%91%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE",
+      "offset": 514
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%91%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE",
+      "offset": 1285
+    },
+    {
+      "domain": "en",
+      "doc": "Foreign relations of Armenia",
+      "offset": 1028
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_asyncio/test_runners.py",
+      "offset": 1285
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/idlelib/parenmatch.py",
+      "offset": 1285
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%B6%E0%A5%8B%E0%A4%95%20%E0%A4%9A%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%A7%E0%A4%B0",
+      "offset": 1285
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%AA%E0%A4%9F%E0%A4%BE%E0%A4%89%E0%A4%A8",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "American Film Institute",
+      "offset": 514
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%91%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE",
+      "offset": 1542
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/email/contentmanager.py",
+      "offset": 1028
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%91%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE",
+      "offset": 771
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%88%E0%A4%B5%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%8C%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%BF%E0%A4%95%E0%A5%80",
+      "offset": 771
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_asyncio/test_runners.py",
+      "offset": 257
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A4%BF%E0%A4%82%E0%A4%97%E0%A4%AB%E0%A4%BF%E0%A4%B6%E0%A4%B0%20%E0%A4%B0%E0%A5%87%E0%A4%A1",
+      "offset": 0
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_complex.py",
+      "offset": 1542
+    },
+    {
+      "domain": "en",
+      "doc": "Foreign relations of Armenia",
+      "offset": 1799
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%BE%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AC%E0%A4%BE%E0%A4%88%20%E0%A4%AB%E0%A5%81%E0%A4%B2%E0%A5%87%20%E0%A4%AA%E0%A5%81%E0%A4%A3%E0%A5%87%20%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A5%80%E0%A4%A0",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "Alexander Kerensky",
+      "offset": 1799
+    },
+    {
+      "domain": "en",
+      "doc": "Economy of Alberta",
+      "offset": 1799
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/opcode.py",
+      "offset": 1285
+    },
+    {
+      "domain": "en",
+      "doc": "Arable land",
+      "offset": 1028
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%A4%E0%A4%BF%E0%A4%B2%E0%A4%95%E0%A4%BE%20%E0%A4%AE%E0%A4%BE%E0%A4%81%E0%A4%9D%E0%A5%80",
+      "offset": 257
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/lib2to3/pgen2/driver.py",
+      "offset": 257
+    },
+    {
+      "domain": "en",
+      "doc": "Adenylyl cyclase",
+      "offset": 1542
+    },
+    {
+      "domain": "en",
+      "doc": "Foreign relations of Armenia",
+      "offset": 1285
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/email/contentmanager.py",
+      "offset": 514
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%91%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE",
+      "offset": 1028
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%91%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE",
+      "offset": 257
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/pty.py",
+      "offset": 0
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A4%AC%E0%A4%A1%E0%A5%8D%E0%A4%A1%E0%A5%80",
+      "offset": 514
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/opcode.py",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "Foreign relations of Armenia",
+      "offset": 257
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A4%AC%E0%A4%A1%E0%A5%8D%E0%A4%A1%E0%A5%80",
+      "offset": 1028
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/idlelib/parenmatch.py",
+      "offset": 257
+    },
+    {
+      "domain": "en",
+      "doc": "April 22",
+      "offset": 257
+    },
+    {
+      "domain": "en",
+      "doc": "Alexander Kerensky",
+      "offset": 1285
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%88%E0%A4%B5%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%8C%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%BF%E0%A4%95%E0%A5%80",
+      "offset": 1285
+    },
+    {
+      "domain": "en",
+      "doc": "August 17",
+      "offset": 771
+    },
+    {
+      "domain": "en",
+      "doc": "Alexander Kerensky",
+      "offset": 1028
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%AA%E0%A4%9F%E0%A4%BE%E0%A4%89%E0%A4%A8",
+      "offset": 1542
+    },
+    {
+      "domain": "en",
+      "doc": "American Film Institute",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "Arable land",
+      "offset": 514
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%B6%E0%A5%8B%E0%A4%95%20%E0%A4%9A%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%A7%E0%A4%B0",
+      "offset": 1028
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%BE%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AC%E0%A4%BE%E0%A4%88%20%E0%A4%AB%E0%A5%81%E0%A4%B2%E0%A5%87%20%E0%A4%AA%E0%A5%81%E0%A4%A3%E0%A5%87%20%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A5%80%E0%A4%A0",
+      "offset": 771
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/encodings/cp864.py",
+      "offset": 1028
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%AA%E0%A4%9F%E0%A4%BE%E0%A4%89%E0%A4%A8",
+      "offset": 257
+    },
+    {
+      "domain": "en",
+      "doc": "Alexander Kerensky",
+      "offset": 771
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_asyncio/test_runners.py",
+      "offset": 1028
+    },
+    {
+      "domain": "en",
+      "doc": "August 17",
+      "offset": 0
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/idlelib/idle_test/test_browser.py",
+      "offset": 1542
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/idlelib/parenmatch.py",
+      "offset": 1028
+    },
+    {
+      "domain": "en",
+      "doc": "Foreign relations of Armenia",
+      "offset": 0
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_complex.py",
+      "offset": 257
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_complex.py",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "Foreign relations of Armenia",
+      "offset": 514
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/idlelib/idle_test/test_browser.py",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "August 17",
+      "offset": 1285
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/opcode.py",
+      "offset": 257
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A4%A5%E0%A5%81%E0%A4%B0%E0%A4%BE",
+      "offset": 771
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_complex.py",
+      "offset": 1285
+    },
+    {
+      "domain": "en",
+      "doc": "Anaconda",
+      "offset": 514
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_importlib/import_/test_packages.py",
+      "offset": 514
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/lib2to3/pgen2/driver.py",
+      "offset": 1028
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%88%E0%A4%B5%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%8C%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%BF%E0%A4%95%E0%A5%80",
+      "offset": 1028
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/opcode.py",
+      "offset": 1028
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%88%E0%A4%B5%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%8C%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%BF%E0%A4%95%E0%A5%80",
+      "offset": 257
+    },
+    {
+      "domain": "en",
+      "doc": "American Film Institute",
+      "offset": 257
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A4%AC%E0%A4%A1%E0%A5%8D%E0%A4%A1%E0%A5%80",
+      "offset": 771
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/idlelib/idle_test/test_browser.py",
+      "offset": 1285
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/lib2to3/pgen2/driver.py",
+      "offset": 514
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%A4%E0%A4%BF%E0%A4%B2%E0%A4%95%E0%A4%BE%20%E0%A4%AE%E0%A4%BE%E0%A4%81%E0%A4%9D%E0%A5%80",
+      "offset": 1028
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/encodings/cp864.py",
+      "offset": 1799
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/lib2to3/pgen2/driver.py",
+      "offset": 771
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A4%AC%E0%A4%A1%E0%A5%8D%E0%A4%A1%E0%A5%80",
+      "offset": 0
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%AA%E0%A4%9F%E0%A4%BE%E0%A4%89%E0%A4%A8",
+      "offset": 771
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%88%E0%A4%B5%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%8C%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%BF%E0%A4%95%E0%A5%80",
+      "offset": 514
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_complex.py",
+      "offset": 1028
+    },
+    {
+      "domain": "en",
+      "doc": "Economy of Alberta",
+      "offset": 257
+    },
+    {
+      "domain": "en",
+      "doc": "Economy of Alberta",
+      "offset": 514
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/pty.py",
+      "offset": 771
+    },
+    {
+      "domain": "en",
+      "doc": "Alexander Kerensky",
+      "offset": 514
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A4%AC%E0%A4%A1%E0%A5%8D%E0%A4%A1%E0%A5%80",
+      "offset": 1285
+    },
+    {
+      "domain": "en",
+      "doc": "August 17",
+      "offset": 1542
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%88%E0%A4%B5%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%8C%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%BF%E0%A4%95%E0%A5%80",
+      "offset": 1542
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/opcode.py",
+      "offset": 771
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_asyncio/test_runners.py",
+      "offset": 771
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/05/07/1413/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_05_07_1413_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/05/07/1413/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_05_07_1413_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/05/07/1413/",
+      "offset": 514,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_05_07_1413_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/10/01/99/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_10_01_99_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/10/01/99/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_10_01_99_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/10/01/99/",
+      "offset": 514,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_10_01_99_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/10/01/99/",
+      "offset": 771,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_10_01_99_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/06/05/1476/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_06_05_1476_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/06/05/1476/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_06_05_1476_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/06/05/1476/",
+      "offset": 514,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_06_05_1476_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/06/05/1476/",
+      "offset": 771,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_06_05_1476_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/08/07/4/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_08_07_4_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/08/07/4/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_08_07_4_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/07/29/1521/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_07_29_1521_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/07/29/1521/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_07_29_1521_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/07/29/1521/",
+      "offset": 514,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_07_29_1521_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/07/29/1521/",
+      "offset": 771,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_07_29_1521_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/10/30/106/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_10_30_106_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/10/30/106/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_10_30_106_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/10/30/106/",
+      "offset": 514,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_10_30_106_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/10/30/106/",
+      "offset": 771,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_10_30_106_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/07/17/1508/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_07_17_1508_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/07/17/1508/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_07_17_1508_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/07/17/1508/",
+      "offset": 514,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_07_17_1508_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/07/17/1508/",
+      "offset": 771,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_07_17_1508_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2008/10/14/185/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2008_10_14_185_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2008/10/14/185/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2008_10_14_185_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/09/07/72/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_09_07_72_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/09/07/72/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_09_07_72_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/09/07/72/",
+      "offset": 514,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_09_07_72_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/09/07/72/",
+      "offset": 771,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_09_07_72_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2008/06/18/171/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2008_06_18_171_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2008/06/18/171/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2008_06_18_171_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2008/06/18/171/",
+      "offset": 514,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2008_06_18_171_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2008/06/18/171/",
+      "offset": 771,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2008_06_18_171_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/08/02/1528/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_08_02_1528_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/08/02/1528/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_08_02_1528_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/08/02/1528/",
+      "offset": 514,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_08_02_1528_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/09/05/83/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_09_05_83_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/09/05/83/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_09_05_83_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/09/05/83/",
+      "offset": 514,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_09_05_83_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/09/05/83/",
+      "offset": 771,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_09_05_83_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/04/27/1319/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_04_27_1319_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/04/27/1319/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_04_27_1319_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/04/27/1319/",
+      "offset": 514,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_04_27_1319_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/04/27/1319/",
+      "offset": 771,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_04_27_1319_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/09/22/90/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_09_22_90_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/09/22/90/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_09_22_90_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/09/22/90/",
+      "offset": 514,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_09_22_90_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/09/22/90/",
+      "offset": 771,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_09_22_90_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2018/01/22/1571/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2018_01_22_1571_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2018/01/22/1571/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2018_01_22_1571_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2018/01/22/1571/",
+      "offset": 514,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2018_01_22_1571_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2018/01/22/1571/",
+      "offset": 771,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2018_01_22_1571_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2008/04/07/146/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2008_04_07_146_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2008/04/07/146/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2008_04_07_146_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2008/04/07/146/",
+      "offset": 514,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2008_04_07_146_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2008/04/07/146/",
+      "offset": 771,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2008_04_07_146_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2014/01/23/938/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2014_01_23_938_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2014/01/23/938/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2014_01_23_938_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2014/09/03/1117/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2014_09_03_1117_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2014/09/03/1117/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2014_09_03_1117_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2014/09/03/1117/",
+      "offset": 514,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2014_09_03_1117_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2014/09/03/1117/",
+      "offset": 771,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2014_09_03_1117_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2015/09/08/digital-campaigning-on-election-day-irritates-trinidad-tobago-voters/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2015_09_08_digital-campaigning-on-election-day-irritates-trinidad-tobago-voters_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2015/09/08/digital-campaigning-on-election-day-irritates-trinidad-tobago-voters/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2015_09_08_digital-campaigning-on-election-day-irritates-trinidad-tobago-voters_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2015/09/08/digital-campaigning-on-election-day-irritates-trinidad-tobago-voters/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2015_09_08_digital-campaigning-on-election-day-irritates-trinidad-tobago-voters_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2015/03/27/omani-blogger-muawiyah-alrawahi-disappeared-at-uae-border/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2015_03_27_omani-blogger-muawiyah-alrawahi-disappeared-at-uae-border_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2015/03/27/omani-blogger-muawiyah-alrawahi-disappeared-at-uae-border/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2015_03_27_omani-blogger-muawiyah-alrawahi-disappeared-at-uae-border_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2008/05/27/venezuela-the-poet-who-enjoyed-the-simple-things-in-life/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2008_05_27_venezuela-the-poet-who-enjoyed-the-simple-things-in-life_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2014/06/21/russians-amused-by-national-team-world-cup-performance/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2014_06_21_russians-amused-by-national-team-world-cup-performance_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2014/06/21/russians-amused-by-national-team-world-cup-performance/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2014_06_21_russians-amused-by-national-team-world-cup-performance_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2012/11/07/barack-obama-reelected-and-favored-among-latino-voters/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2012_11_07_barack-obama-reelected-and-favored-among-latino-voters_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2012/11/07/barack-obama-reelected-and-favored-among-latino-voters/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2012_11_07_barack-obama-reelected-and-favored-among-latino-voters_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2012/11/07/barack-obama-reelected-and-favored-among-latino-voters/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2012_11_07_barack-obama-reelected-and-favored-among-latino-voters_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2015/12/07/iranians-photograph-the-first-snow-of-the-season/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2015_12_07_iranians-photograph-the-first-snow-of-the-season_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2010/05/28/iran-two-bloggers-and-student-leader-on-hunger-strike-in-prison/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2010_05_28_iran-two-bloggers-and-student-leader-on-hunger-strike-in-prison_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2010/05/28/iran-two-bloggers-and-student-leader-on-hunger-strike-in-prison/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2010_05_28_iran-two-bloggers-and-student-leader-on-hunger-strike-in-prison_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2013/04/13/south-korean-anti-discrimination-law-faces-conservative-pushback/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2013_04_13_south-korean-anti-discrimination-law-faces-conservative-pushback_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2013/04/13/south-korean-anti-discrimination-law-faces-conservative-pushback/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2013_04_13_south-korean-anti-discrimination-law-faces-conservative-pushback_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2013/04/13/south-korean-anti-discrimination-law-faces-conservative-pushback/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2013_04_13_south-korean-anti-discrimination-law-faces-conservative-pushback_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2014/03/24/5-small-businesses-run-by-rural-uruguan-women/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2014_03_24_5-small-businesses-run-by-rural-uruguan-women_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2014/03/24/5-small-businesses-run-by-rural-uruguan-women/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2014_03_24_5-small-businesses-run-by-rural-uruguan-women_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2014/03/24/5-small-businesses-run-by-rural-uruguan-women/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2014_03_24_5-small-businesses-run-by-rural-uruguan-women_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2014/03/24/5-small-businesses-run-by-rural-uruguan-women/",
+      "offset": 771,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2014_03_24_5-small-businesses-run-by-rural-uruguan-women_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2013/08/06/bangladesh-court-disqualifies-jamaat-e-islami-party-from-elections/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2013_08_06_bangladesh-court-disqualifies-jamaat-e-islami-party-from-elections_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2013/08/06/bangladesh-court-disqualifies-jamaat-e-islami-party-from-elections/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2013_08_06_bangladesh-court-disqualifies-jamaat-e-islami-party-from-elections_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2013/08/06/bangladesh-court-disqualifies-jamaat-e-islami-party-from-elections/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2013_08_06_bangladesh-court-disqualifies-jamaat-e-islami-party-from-elections_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2013/08/06/bangladesh-court-disqualifies-jamaat-e-islami-party-from-elections/",
+      "offset": 771,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2013_08_06_bangladesh-court-disqualifies-jamaat-e-islami-party-from-elections_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2016/01/15/an-indian-student-blogs-about-being-ostracised-and-bullied-after-reporting-sexual-abuse/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2016_01_15_an-indian-student-blogs-about-being-ostracised-and-bullied-after-reporting-sexual-abuse_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2016/01/15/an-indian-student-blogs-about-being-ostracised-and-bullied-after-reporting-sexual-abuse/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2016_01_15_an-indian-student-blogs-about-being-ostracised-and-bullied-after-reporting-sexual-abuse_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2016/01/15/an-indian-student-blogs-about-being-ostracised-and-bullied-after-reporting-sexual-abuse/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2016_01_15_an-indian-student-blogs-about-being-ostracised-and-bullied-after-reporting-sexual-abuse_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2016/01/15/an-indian-student-blogs-about-being-ostracised-and-bullied-after-reporting-sexual-abuse/",
+      "offset": 771,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2016_01_15_an-indian-student-blogs-about-being-ostracised-and-bullied-after-reporting-sexual-abuse_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2014/05/17/being-gay-in-a-homophobic-caribbean/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2014_05_17_being-gay-in-a-homophobic-caribbean_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2014/05/17/being-gay-in-a-homophobic-caribbean/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2014_05_17_being-gay-in-a-homophobic-caribbean_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2014/05/17/being-gay-in-a-homophobic-caribbean/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2014_05_17_being-gay-in-a-homophobic-caribbean_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2005/08/03/mauritanians-report-on-todays-coup/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2005_08_03_mauritanians-report-on-todays-coup_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2014/03/06/son-of-dead-nigerian-dictator-sani-abacha-defends-fathers-legacy/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2014_03_06_son-of-dead-nigerian-dictator-sani-abacha-defends-fathers-legacy_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2014/03/06/son-of-dead-nigerian-dictator-sani-abacha-defends-fathers-legacy/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2014_03_06_son-of-dead-nigerian-dictator-sani-abacha-defends-fathers-legacy_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2014/03/06/son-of-dead-nigerian-dictator-sani-abacha-defends-fathers-legacy/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2014_03_06_son-of-dead-nigerian-dictator-sani-abacha-defends-fathers-legacy_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2014/03/06/son-of-dead-nigerian-dictator-sani-abacha-defends-fathers-legacy/",
+      "offset": 771,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2014_03_06_son-of-dead-nigerian-dictator-sani-abacha-defends-fathers-legacy_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2016/02/06/calls-for-civil-disobedience-in-australia-over-childrens-offshore-detention/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2016_02_06_calls-for-civil-disobedience-in-australia-over-childrens-offshore-detention_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2016/02/06/calls-for-civil-disobedience-in-australia-over-childrens-offshore-detention/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2016_02_06_calls-for-civil-disobedience-in-australia-over-childrens-offshore-detention_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2016/02/06/calls-for-civil-disobedience-in-australia-over-childrens-offshore-detention/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2016_02_06_calls-for-civil-disobedience-in-australia-over-childrens-offshore-detention_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2016/02/06/calls-for-civil-disobedience-in-australia-over-childrens-offshore-detention/",
+      "offset": 771,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2016_02_06_calls-for-civil-disobedience-in-australia-over-childrens-offshore-detention_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2016/01/26/how-netizens-are-pushing-back-against-isis-social-media-propaganda-machine/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2016_01_26_how-netizens-are-pushing-back-against-isis-social-media-propaganda-machine_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2016/01/26/how-netizens-are-pushing-back-against-isis-social-media-propaganda-machine/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2016_01_26_how-netizens-are-pushing-back-against-isis-social-media-propaganda-machine_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2016/01/26/how-netizens-are-pushing-back-against-isis-social-media-propaganda-machine/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2016_01_26_how-netizens-are-pushing-back-against-isis-social-media-propaganda-machine_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2016/01/26/how-netizens-are-pushing-back-against-isis-social-media-propaganda-machine/",
+      "offset": 771,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2016_01_26_how-netizens-are-pushing-back-against-isis-social-media-propaganda-machine_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2008/11/20/egypt-no-more-natural-gas-to-israel/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2008_11_20_egypt-no-more-natural-gas-to-israel_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2008/11/20/egypt-no-more-natural-gas-to-israel/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2008_11_20_egypt-no-more-natural-gas-to-israel_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2008/11/20/egypt-no-more-natural-gas-to-israel/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2008_11_20_egypt-no-more-natural-gas-to-israel_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2011/12/11/egypt-a-baha%e2%80%99i-bloggers-take-on-the-elections/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2011_12_11_egypt-a-baha_e2_80_99i-bloggers-take-on-the-elections_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2011/12/11/egypt-a-baha%e2%80%99i-bloggers-take-on-the-elections/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2011_12_11_egypt-a-baha_e2_80_99i-bloggers-take-on-the-elections_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2011/12/11/egypt-a-baha%e2%80%99i-bloggers-take-on-the-elections/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2011_12_11_egypt-a-baha_e2_80_99i-bloggers-take-on-the-elections_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2011/12/11/egypt-a-baha%e2%80%99i-bloggers-take-on-the-elections/",
+      "offset": 771,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2011_12_11_egypt-a-baha_e2_80_99i-bloggers-take-on-the-elections_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2015/11/03/meet-the-flourishing-muslim-community-in-buenaventura-colombia/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2015_11_03_meet-the-flourishing-muslim-community-in-buenaventura-colombia_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2015/11/03/meet-the-flourishing-muslim-community-in-buenaventura-colombia/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2015_11_03_meet-the-flourishing-muslim-community-in-buenaventura-colombia_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2015/11/03/meet-the-flourishing-muslim-community-in-buenaventura-colombia/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2015_11_03_meet-the-flourishing-muslim-community-in-buenaventura-colombia_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2015/11/03/meet-the-flourishing-muslim-community-in-buenaventura-colombia/",
+      "offset": 771,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2015_11_03_meet-the-flourishing-muslim-community-in-buenaventura-colombia_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2013/04/05/anonymous-hacks-north-korean-sites-reveals-south-korean-users/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2013_04_05_anonymous-hacks-north-korean-sites-reveals-south-korean-users_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2013/04/05/anonymous-hacks-north-korean-sites-reveals-south-korean-users/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2013_04_05_anonymous-hacks-north-korean-sites-reveals-south-korean-users_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2013/04/05/anonymous-hacks-north-korean-sites-reveals-south-korean-users/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2013_04_05_anonymous-hacks-north-korean-sites-reveals-south-korean-users_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2009/03/04/a-brazilian-journalist-in-search-of-iranian-bloggers/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2009_03_04_a-brazilian-journalist-in-search-of-iranian-bloggers_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2009/03/04/a-brazilian-journalist-in-search-of-iranian-bloggers/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2009_03_04_a-brazilian-journalist-in-search-of-iranian-bloggers_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2009/03/04/a-brazilian-journalist-in-search-of-iranian-bloggers/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2009_03_04_a-brazilian-journalist-in-search-of-iranian-bloggers_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2015/08/24/the-story-of-salim-alaradi-a-canadian-national-of-libyan-origin-detained-in-the-uae/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2015_08_24_the-story-of-salim-alaradi-a-canadian-national-of-libyan-origin-detained-in-the-uae_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2015/08/24/the-story-of-salim-alaradi-a-canadian-national-of-libyan-origin-detained-in-the-uae/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2015_08_24_the-story-of-salim-alaradi-a-canadian-national-of-libyan-origin-detained-in-the-uae_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2015/08/24/the-story-of-salim-alaradi-a-canadian-national-of-libyan-origin-detained-in-the-uae/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2015_08_24_the-story-of-salim-alaradi-a-canadian-national-of-libyan-origin-detained-in-the-uae_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2015/08/24/the-story-of-salim-alaradi-a-canadian-national-of-libyan-origin-detained-in-the-uae/",
+      "offset": 771,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2015_08_24_the-story-of-salim-alaradi-a-canadian-national-of-libyan-origin-detained-in-the-uae_.xml"
+    },
+    {
+      "doc": "Django-5.1.5/django/apps/config.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/apps/config.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/apps/config.py",
+      "offset": 514,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/apps/config.py",
+      "offset": 771,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/apps/registry.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/apps/registry.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/apps/registry.py",
+      "offset": 514,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/apps/registry.py",
+      "offset": 771,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/__init__.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/__init__.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/__init__.py",
+      "offset": 514,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/__init__.py",
+      "offset": 771,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/global_settings.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/global_settings.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/global_settings.py",
+      "offset": 514,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/global_settings.py",
+      "offset": 771,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/__init__.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/__init__.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/__init__.py",
+      "offset": 514,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/__init__.py",
+      "offset": 771,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/ar_DZ/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/az/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/bn/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/ca/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/cs/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/cs/formats.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/cs/formats.py",
+      "offset": 514,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/cy/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/cy/formats.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/da/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/de/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/de_CH/formats.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/el/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/el/formats.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/en/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/en/formats.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/en/formats.py",
+      "offset": 514,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/en/formats.py",
+      "offset": 771,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/en_AU/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/en_AU/formats.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/en_AU/formats.py",
+      "offset": 514,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/en_CA/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/en_CA/formats.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/en_GB/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/en_IE/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/en_IE/formats.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/en_IE/formats.py",
+      "offset": 514,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/eo/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/eo/formats.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/eo/formats.py",
+      "offset": 514,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/es/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/es_AR/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/es_CO/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/es_MX/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/es_PR/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/fi/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/fi/formats.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/fr/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/fr_BE/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/fr_BE/formats.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/fr_CA/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/fr_CA/formats.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/hr/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/hr/formats.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/hr/formats.py",
+      "offset": 514,
+      "domain": "external_code"
+    }
+  ],
+  "losses": {
+    "bypass": [
+      1.2764486919293416,
+      2.6390583305543305,
+      1.9556994563407102,
+      1.1494931451692973,
+      2.290080953593291,
+      2.1411553716890417,
+      1.9386096963411426,
+      1.076533499176452,
+      1.4002804985062,
+      2.642252237496157,
+      2.2060571942880713,
+      2.0125294247067336,
+      2.29754622431426,
+      2.1118448691620273,
+      1.699809910439022,
+      2.313094073642702,
+      1.788989983743003,
+      2.522593130315869,
+      2.1199419579219487,
+      2.156123951771505,
+      2.0379379505846993,
+      1.9670406185436171,
+      2.035006600470581,
+      1.3174096858141162,
+      0.5669770827558178,
+      1.2465682437733965,
+      2.302829219239925,
+      2.1261251579320617,
+      1.6530885911782462,
+      0.9194903975673641,
+      1.725826351758954,
+      1.1494154307745341,
+      0.982970185936567,
+      1.573672010115157,
+      2.388515012306378,
+      1.3374371204183704,
+      1.8887848923700545,
+      1.569953423296889,
+      1.6456627207829833,
+      2.5572315454335097,
+      1.1536312576754169,
+      2.204066959184871,
+      1.9705995514717136,
+      0.9620381417414183,
+      1.5992835159745198,
+      2.22904074551219,
+      2.4082710322374314,
+      1.889122074913363,
+      1.6570488096323706,
+      2.182534074475111,
+      1.5160519108332013,
+      1.9140298988851825,
+      1.5037039450066971,
+      0.3078686055207811,
+      0.9058978024983411,
+      1.3875924919568285,
+      1.4493824393558075,
+      0.7394165406231306,
+      2.6206547070382555,
+      2.1549079587417026,
+      2.2397257084025632,
+      1.768676944008206,
+      1.7295829694224087,
+      2.6912794542491483,
+      2.053536687533331,
+      1.367060175429609,
+      1.9150019221347847,
+      1.7009095758197077,
+      1.2865702260631942,
+      1.8098199270594755,
+      1.8234411942534763,
+      1.0731722467547962,
+      1.3353096401176572,
+      2.3945428923075625,
+      2.188202216367003,
+      1.6965221631949605,
+      0.3390206147252587,
+      2.6278716008668255,
+      1.1855332726877075,
+      2.135403598328672,
+      2.4814552237934464,
+      2.167186759878831,
+      1.694370336019725,
+      1.7764194752840368,
+      3.3208770985499427,
+      1.9932681239848264,
+      2.365602009084526,
+      2.1207499001541876,
+      1.488177342607571,
+      1.0278983600681395,
+      3.3802016395098917,
+      2.4415587488642387,
+      1.5204464330449046,
+      1.046884555066085,
+      0.9891607281752584,
+      1.9215646815731589,
+      2.368302784188991,
+      2.9511583182085914,
+      1.3994535561821486,
+      2.2087847189449974,
+      1.5057940303888717,
+      2.40692563566256,
+      0.6628912195498247,
+      2.0788493139442963,
+      1.1536631961626043,
+      1.2005465512066817,
+      1.5762376571604442,
+      1.252143454396215,
+      3.000091655034481,
+      0.46589134546441624,
+      1.4156099551059746,
+      2.7543430618207907,
+      2.097586398201102,
+      0.7434363338692576,
+      3.234180674505332,
+      1.905578150674728,
+      1.975600556468887,
+      1.7935488640403925,
+      0.7945534634029805,
+      2.2430981614789083,
+      3.2698058203875604,
+      1.4735612947746417,
+      2.3402747780190722,
+      2.0586561789998754,
+      1.272750316216385,
+      2.062318976359734,
+      2.9824236174030005,
+      0.9926869562572795,
+      2.1769524199636656,
+      0.6557499332149481,
+      0.3170123083112131,
+      1.2734472373376384,
+      2.9217583019471416,
+      2.135414218529366,
+      0.7805358977890364,
+      2.4700930507057706,
+      2.7792226992183373,
+      1.0470719622561262,
+      1.9251882932016269,
+      1.9697938582125403,
+      1.4307668552250643,
+      2.2960703525609745,
+      2.6366594900089524,
+      1.5704593088867354,
+      1.8404888288507664,
+      1.625706426418988,
+      1.6164236187699998,
+      1.852287557393005,
+      2.2046475497937053,
+      1.2631165816701433,
+      2.6404934647124225,
+      2.43281938382445,
+      1.3884703135884457,
+      2.741584491526769,
+      1.5702673584647093,
+      1.1036868134677214,
+      2.5188159021894796,
+      2.3620063343233717,
+      1.346092229985132,
+      0.7987931119328548,
+      2.1527733912527376,
+      2.609239386584264,
+      1.4117149920602352,
+      2.1419428802037572,
+      0.9402629924439978,
+      1.5601647670928003,
+      1.9684679376943315,
+      0.9380537741824959,
+      0.9261119288771091,
+      1.7282160626577054,
+      1.2819111977446607,
+      0.9629705101548511,
+      1.4768819444601924,
+      1.8630761984135233,
+      0.49429908444503745,
+      2.1523720844795022,
+      1.470126335398092,
+      1.5212350323649844,
+      2.3178823410002547,
+      0.6977051650818353,
+      2.282592919037434,
+      2.503332403571582,
+      2.003092863563758,
+      1.5892814891938691,
+      1.1955124931236867,
+      2.565358903930516,
+      0.7193791746926771,
+      1.0932144949750349,
+      1.929412722214277,
+      1.6728415834174863,
+      2.6579924830755814,
+      0.7872823481019964,
+      1.5172775708642803,
+      1.8682486093892585,
+      1.5013583725213806,
+      2.0412751572059484,
+      1.4471788234206926,
+      2.29493066492941,
+      2.4944173578514324,
+      0.6045409548382343,
+      1.0465400627813906,
+      2.028490930181995,
+      2.2236831932123025,
+      2.4282929804256526,
+      2.461590056777723,
+      2.2426435026512124,
+      2.85815085301752,
+      2.440210776359293,
+      2.6300983222148107,
+      2.5591837240866866,
+      2.193222560848959,
+      2.0077847633946497,
+      1.8937855131643606,
+      2.413371998800793,
+      2.531878345075029,
+      2.6843108088033034,
+      2.413639192324922,
+      2.4198148321476083,
+      2.575827762998813,
+      2.4325291024181652,
+      2.979240601620603,
+      3.496256260970032,
+      2.426814373087379,
+      2.888677749995182,
+      2.5520389653965836,
+      2.9832809543194116,
+      2.1784328681338714,
+      2.2948000658403487,
+      1.9755532536897817,
+      2.6636053589551167,
+      2.857201136269351,
+      3.0342346284312924,
+      2.397287591353603,
+      2.6000387998178454,
+      2.0630156992579955,
+      2.174774294486525,
+      2.350467809311972,
+      2.410639793335548,
+      2.294293674556755,
+      2.341861939805291,
+      2.374186533284103,
+      2.7816421872124977,
+      2.469347882237529,
+      2.4777457824828986,
+      2.7687864608013193,
+      2.5235001412760845,
+      2.004307430579445,
+      2.7691838448788104,
+      2.6088346390795287,
+      2.5503754336352813,
+      2.525845964442567,
+      2.267167056694234,
+      2.797196394069914,
+      2.797724397336225,
+      1.8723132859615206,
+      1.9507910943644475,
+      2.4769244420766925,
+      2.1111596011166185,
+      2.3868694759541285,
+      2.4479151204971714,
+      2.836276288721308,
+      2.56540697826836,
+      2.407954131701132,
+      2.8370902566945517,
+      2.399829529524027,
+      2.4028668191128304,
+      3.1609628939983168,
+      3.507666738118573,
+      2.029770388394279,
+      2.5139707319717957,
+      3.1796765661608433,
+      3.1248840211228526,
+      3.5305515923714665,
+      2.3763770116714458,
+      3.194292666433455,
+      3.2876185715126667,
+      2.4800717072504597,
+      2.9009975833840826,
+      2.770229738225453,
+      2.8033913690074215,
+      3.2636864424538032,
+      3.714686400795472,
+      2.4132693504874965,
+      2.658335355085512,
+      2.361620058925695,
+      2.923398506213502,
+      2.0920109410172074,
+      2.7286399007929134,
+      3.079322495832315,
+      2.662307514253925,
+      2.4057861657359325,
+      2.793298110362059,
+      2.95925380038814,
+      3.280369718629572,
+      2.6433353013849086,
+      2.9557642539948574,
+      2.8749459433929587,
+      2.0869739488616688,
+      2.675618720610146,
+      3.301383165217999,
+      3.5879635178080207,
+      3.3671361912862494,
+      2.6890856476870404,
+      2.8657726251047606,
+      3.0157784428152894,
+      3.1086344922993963,
+      2.7120895623011716,
+      3.2175735462148793,
+      3.542615555021854,
+      3.4400852103999853,
+      2.830608400727641,
+      3.178854204559059,
+      3.153068357884763,
+      2.108014158766643,
+      2.3312266762454783,
+      2.140635646313825,
+      2.4365367276660166,
+      2.4829465294671706,
+      2.815024358506207,
+      2.7807088686635524,
+      3.0237868041878357,
+      2.6213834163023364,
+      3.20132941489328,
+      3.322022502946595,
+      2.623404949996342,
+      2.8741932881493995,
+      3.1072678175864894,
+      2.23811523565918,
+      2.859785513194236,
+      3.1048639542425427,
+      3.0399384006218497,
+      0.8739942203225093,
+      1.0683286890617745,
+      1.2104162286634392,
+      1.1838984026118364,
+      1.6516793988561718,
+      1.8206804284627642,
+      1.3587982828181442,
+      0.8476378884205289,
+      0.8931720317147669,
+      0.2420521201057692,
+      0.5650883926614154,
+      0.7126201023620533,
+      0.2966262897178287,
+      0.42933273057465915,
+      0.2256563599341417,
+      0.3537746634415553,
+      1.1107937617960566,
+      0.35575218679221843,
+      0.36594983701485084,
+      0.31868158551758974,
+      0.33083531977300473,
+      0.21393302792499225,
+      0.3633598654545036,
+      0.4689109951371806,
+      0.2671501401779086,
+      0.9343733872825482,
+      0.6338951997215343,
+      0.4008490553768833,
+      0.25873709302668324,
+      0.22608098144146382,
+      0.26407446378630783,
+      1.1530179466861288,
+      0.25317253943629936,
+      0.42237474686361587,
+      0.5696061790404157,
+      0.4910695349055485,
+      0.33939933725997606,
+      0.6432833001659928,
+      0.335757846878467,
+      0.37509916267897303,
+      0.27094037258769,
+      0.42265151951342683,
+      0.39888776385095914,
+      0.33220068803924496,
+      0.34323847113441364,
+      0.33880954084565396,
+      0.49998372186341555,
+      0.7109098137894652,
+      0.7924950250920262,
+      0.37690930963577074,
+      0.24394317009498573,
+      0.35013179598012933,
+      0.3907964149921036,
+      0.46507510988361067,
+      0.3442074795644169,
+      0.548798347685431,
+      0.5095462076422912,
+      0.2277415186646099,
+      0.2255422250135215,
+      0.2299570457826462,
+      0.5676277881288911,
+      0.3972110525530175,
+      0.4635028730302786,
+      0.3890842629049511,
+      0.4880688878519521
+    ],
+    "stitched": [
+      1.2870202124110763,
+      2.454201790259013,
+      1.7851511388960262,
+      1.0634586497604923,
+      2.1038526516321525,
+      1.9961704462043741,
+      1.7385930095379933,
+      1.008219155401168,
+      1.1995496517379713,
+      2.454736854855156,
+      1.9814154139644131,
+      1.8721782215948188,
+      2.176669010630576,
+      1.783266142565708,
+      1.3373162159529102,
+      2.126476488709251,
+      1.4113434283208646,
+      2.3322820658162016,
+      1.7315893764615566,
+      1.844444902256555,
+      1.7566374962307378,
+      1.8471636101281206,
+      1.8202150178979082,
+      1.0686862757511224,
+      0.43396255296564545,
+      1.1598953601533566,
+      2.2161073857072893,
+      1.7289627204258644,
+      1.4167237669205406,
+      0.8154945002738465,
+      1.6616967471288149,
+      1.0174181779488087,
+      0.9017255305779273,
+      1.2951745946629467,
+      2.1274336883101412,
+      1.0576275912860584,
+      1.7318796153351883,
+      1.3418561410294956,
+      1.5382125152374329,
+      2.146064137392841,
+      1.133488159520681,
+      1.924601210870776,
+      1.6597215344462342,
+      0.9001405774290561,
+      1.418693470062093,
+      2.1411666104801412,
+      2.0233029582001087,
+      1.6172851400725037,
+      1.5183650953649206,
+      1.8120439813124563,
+      1.3058994944033149,
+      1.799238766881679,
+      1.4040595707679913,
+      0.2106691862709805,
+      0.5518940898052964,
+      1.176834825975948,
+      1.2162776875576284,
+      0.538384581141031,
+      2.223539699151388,
+      2.02299196925901,
+      2.077644165466637,
+      1.7013494588568392,
+      1.5425693144481585,
+      2.34771533802018,
+      1.9692747961212902,
+      1.1219526603654124,
+      1.5796807196300335,
+      1.6342193691166642,
+      1.1361905121377163,
+      1.4965016827421778,
+      1.7244552878757275,
+      0.9663829930637982,
+      1.0898611789628463,
+      2.194444406293144,
+      2.1050280026270975,
+      1.6812058066571183,
+      0.18941051536561337,
+      2.1152590932315434,
+      1.0120275308998021,
+      2.0090102678001074,
+      2.100768532006441,
+      1.9905485976067894,
+      1.4568167977515714,
+      1.445717036959195,
+      3.2007260131986186,
+      1.8277959777511228,
+      1.9973678734554596,
+      1.9670526999944116,
+      1.429748112010941,
+      0.9733031532591814,
+      2.746200626365521,
+      2.0892187394757755,
+      1.3366284506046142,
+      0.9270230537102577,
+      0.8514802993854556,
+      1.8121303822276076,
+      1.9578210752003997,
+      2.508836233292186,
+      1.122189834242711,
+      1.9754418686161443,
+      1.35051504799163,
+      2.1189527822473337,
+      0.6255381695394728,
+      1.8160755434427074,
+      1.0157549807251023,
+      1.1552154761618016,
+      1.3773793713149,
+      1.1875125230479284,
+      2.6533738813770924,
+      0.3453824518297033,
+      1.1013676338574854,
+      2.4379457570763634,
+      1.7934469453851705,
+      0.6418186688321565,
+      2.7984618354764734,
+      1.657898251011602,
+      1.7030235171985737,
+      1.68918327001039,
+      0.7108824851435287,
+      2.100155090380703,
+      2.7724587270140546,
+      1.183494022562412,
+      2.1093992089964786,
+      1.8184235606289576,
+      1.1470241292177832,
+      1.784531790233018,
+      2.6398434539139544,
+      0.9792034281651594,
+      1.8796359280078718,
+      0.5989781908869451,
+      0.2589004803078385,
+      1.1231184001844667,
+      2.7350886942560386,
+      2.007916132377865,
+      0.6532198526213762,
+      2.287650203576277,
+      2.348503416604217,
+      1.0183249186172958,
+      1.8607016300635948,
+      1.882143976334845,
+      1.3718856093363065,
+      1.9560182853300034,
+      2.158678525625305,
+      1.4410255218057406,
+      1.6463505531899045,
+      1.4559476846526405,
+      1.4418890465914416,
+      1.5895326358035504,
+      2.0897810438042796,
+      1.0685636973304753,
+      2.336473952055499,
+      2.189771522179342,
+      1.172129573559205,
+      2.4869672658150392,
+      1.3166504855397605,
+      0.8728249881075985,
+      2.343542299289922,
+      2.122154143430862,
+      1.1344899462506532,
+      0.56752007209725,
+      1.8040633352072184,
+      2.432086592637148,
+      1.3291494866615494,
+      1.825034052451855,
+      0.9108455994826485,
+      1.5069784072346692,
+      1.7575188129905541,
+      0.8538221623281288,
+      0.8864624202739879,
+      1.5447401973132742,
+      1.2027310591071654,
+      0.8267507701205572,
+      1.261865423688036,
+      1.594027895737554,
+      0.49666099116379314,
+      1.9340595747437712,
+      1.4102842272951364,
+      1.4988302587045434,
+      2.0835770435219274,
+      0.6778244340973387,
+      2.0705990402123575,
+      2.3366810843422385,
+      1.714575428632429,
+      1.4491134052768473,
+      1.1715159106667272,
+      2.2211437690996263,
+      0.5452881450689624,
+      1.0236142758025935,
+      1.7058831016270233,
+      1.3887991691032129,
+      2.3845652074315353,
+      0.7147639025575501,
+      1.5128056206921627,
+      1.7446933196210637,
+      1.3490214091089001,
+      1.8341971409906819,
+      1.241173642849958,
+      1.9636363630764038,
+      2.1773727099210305,
+      0.5188906565309601,
+      0.9739216965323383,
+      1.7520000174609223,
+      1.9875840780424596,
+      2.144721469046317,
+      2.1304755612702593,
+      1.997943015717965,
+      2.513353021099988,
+      2.2439988263335913,
+      2.2415662788298505,
+      2.292975902832408,
+      2.011214856242873,
+      1.8041052691421555,
+      1.6921831884496257,
+      2.111390285114112,
+      2.207232518290084,
+      2.338819568075678,
+      2.111546133932393,
+      2.2834262837882306,
+      2.3148889361263514,
+      2.150774487900918,
+      2.6139013650248444,
+      3.0998905595499764,
+      2.134767677779678,
+      2.708263892894138,
+      2.370849626047402,
+      2.7005522935037334,
+      1.9334990525000535,
+      2.10543020072123,
+      1.7294218026124213,
+      2.3535300229149954,
+      2.679031678288169,
+      2.7544793451754686,
+      2.1420760019150293,
+      2.2749121421368272,
+      1.8618919855827016,
+      2.0174434239065704,
+      1.990827517231537,
+      2.1258053932710936,
+      1.9268111748091314,
+      2.0270031516344034,
+      2.0324265625088174,
+      2.490660880645464,
+      2.2066731679412968,
+      2.2297647386731114,
+      2.428841684139911,
+      2.16117605989686,
+      1.751420424255457,
+      2.5523553697639727,
+      2.386385150466822,
+      2.3997169171753967,
+      2.2792043975218803,
+      2.045497199149395,
+      2.425583589269536,
+      2.5023275720861875,
+      1.58655574631495,
+      1.798980859987637,
+      2.162049320205714,
+      1.8778834434602913,
+      2.217655485220284,
+      2.1741055041687787,
+      2.570183918703151,
+      2.219139482328046,
+      2.2633299235203594,
+      2.5293015924451083,
+      2.128643442381133,
+      2.3842185788779773,
+      3.0571599744059768,
+      3.4551297671707317,
+      1.9683484914654485,
+      2.357124415091789,
+      3.197625047916631,
+      3.0477162604338446,
+      3.425803911039111,
+      2.404155055776254,
+      3.136747235798339,
+      3.1664731654755087,
+      2.420194623699956,
+      2.7858628691756735,
+      2.5975940032528797,
+      2.7664827376816845,
+      3.165747510942424,
+      3.628128834803192,
+      2.4549916574077884,
+      2.522079044955319,
+      2.250213399713516,
+      2.804478092189129,
+      2.0053303759833625,
+      2.6240367769737247,
+      2.9689970430103187,
+      2.445879353061855,
+      2.375301339957332,
+      2.661942732649379,
+      2.8884602808742557,
+      3.164823892160598,
+      2.656836022731227,
+      2.975854031381914,
+      2.8255657668341883,
+      2.024874860421619,
+      2.5492977672254256,
+      3.287854230416059,
+      3.4754090396579613,
+      3.2586008478950816,
+      2.651772387450251,
+      2.7527398352847285,
+      2.9213818874329682,
+      3.0057260177681435,
+      2.607350091267307,
+      3.0924414868961776,
+      3.3749267339299536,
+      3.3500577252333414,
+      2.7542747165851154,
+      3.0533494372627956,
+      3.0364749113800826,
+      1.9938132675543443,
+      2.3014340911456657,
+      2.201415127576979,
+      2.447100715924023,
+      2.4539080339961856,
+      2.642107541000314,
+      2.766752358411054,
+      2.98985794675491,
+      2.5218070608026437,
+      3.093752260931069,
+      3.2646504038393687,
+      2.660462725490106,
+      2.8878423690621275,
+      3.0531737608862386,
+      2.219410114795892,
+      2.7099595794254583,
+      3.0089703054177903,
+      2.954912710674307,
+      0.6852178399526636,
+      0.8888960492888351,
+      0.8676058218632878,
+      1.1243412662532197,
+      1.1975925290312732,
+      1.531626682634375,
+      1.2608459821157396,
+      0.7238272859956396,
+      0.7551804944366536,
+      0.2205521349796616,
+      0.4942343894497099,
+      0.7161903790342556,
+      0.27826009928155593,
+      0.4348905139538761,
+      0.21026496648869564,
+      0.2878831906111117,
+      1.0414311850022813,
+      0.28096984036915984,
+      0.2824875476189135,
+      0.2851829075731942,
+      0.2740582097206845,
+      0.1920415947630767,
+      0.3456108314398989,
+      0.3859674221808689,
+      0.24212029766003382,
+      0.8513319254501681,
+      0.5576142847932921,
+      0.376100332116425,
+      0.2433825725290948,
+      0.20724521961154485,
+      0.22980536287607833,
+      1.0333202067152385,
+      0.22302279177622042,
+      0.3644176155093106,
+      0.5412006914958702,
+      0.503686216710439,
+      0.3053353474809173,
+      0.578560099768314,
+      0.27747565952221176,
+      0.3704940175027893,
+      0.22616678444484606,
+      0.3743518026332593,
+      0.38304529421384714,
+      0.27655426722849163,
+      0.27924023661473285,
+      0.3350464947053151,
+      0.4473027335680726,
+      0.6440885933525119,
+      0.737558504126274,
+      0.3971123483085499,
+      0.2425225086262763,
+      0.327201845283581,
+      0.39083519100495046,
+      0.44762741256573146,
+      0.3514174427906481,
+      0.4638263205737352,
+      0.47279199975913855,
+      0.20098717396236318,
+      0.19091421185168042,
+      0.2280530201840012,
+      0.49723104611144286,
+      0.35480588994227347,
+      0.4592452857757827,
+      0.36276784072073287,
+      0.43793918825650735
+    ],
+    "stitched-permuted": [
+      1.2912011002433377,
+      2.4606209483445127,
+      1.8094097818803903,
+      1.0648259521650645,
+      2.0908749206249553,
+      1.9838692588494666,
+      1.7195648908323165,
+      1.0202066748356309,
+      1.1337603694095115,
+      2.4639251582016257,
+      1.9416501915486464,
+      1.861023464179162,
+      2.1895968350934254,
+      1.8330726626087426,
+      1.347703059423452,
+      2.146780400898706,
+      1.3993938743423753,
+      2.3303555310901345,
+      1.7416091278514614,
+      1.8451530851368716,
+      1.78171335180172,
+      1.8589894545632148,
+      1.7788541734188357,
+      1.0697105178916377,
+      0.3943351960272383,
+      1.17024459496779,
+      2.229474395877986,
+      1.7580524400859738,
+      1.3844749679138886,
+      0.8017047514539399,
+      1.6674020800551261,
+      1.0000431534063363,
+      0.8954188940707679,
+      1.3087928398876176,
+      2.1369031442765163,
+      1.048589461964978,
+      1.7307738413104232,
+      1.359160809510911,
+      1.5365348051780074,
+      2.1188901822915795,
+      1.1298342193389566,
+      1.954648200499605,
+      1.652075768984929,
+      0.9007706060551541,
+      1.3977699505290087,
+      2.1643891633964074,
+      1.9931294782300135,
+      1.5771556436420902,
+      1.5237176274996678,
+      1.8263121482711426,
+      1.3270455419756324,
+      1.7869215204640962,
+      1.420047551648505,
+      0.20376402062250648,
+      0.5386850262954637,
+      1.1650860378669068,
+      1.1825465851211256,
+      0.5408613156302664,
+      2.1902834370059736,
+      2.004821163491613,
+      2.0839808737171097,
+      1.7080569353950636,
+      1.5388608838114308,
+      2.3467675685583345,
+      1.979066677870577,
+      1.0936845404416022,
+      1.559683562004409,
+      1.6156876473408097,
+      1.109077800791212,
+      1.519039121580363,
+      1.715689819843547,
+      0.9742574966543027,
+      1.1050362165871634,
+      2.1733858807387207,
+      2.1143594761166042,
+      1.672089359204186,
+      0.1572501878840648,
+      2.1039959222572406,
+      1.0069326267934606,
+      1.9988233539235125,
+      2.1049694051685037,
+      1.9860946773836758,
+      1.47000155002695,
+      1.4458185762695166,
+      3.2099114699597067,
+      1.8257422574243378,
+      2.007595211925036,
+      1.9611559266807035,
+      1.4149509602316641,
+      0.9674729877410897,
+      2.7554489955358576,
+      2.067969606577644,
+      1.32736921207497,
+      0.9046444243626155,
+      0.8665675690380095,
+      1.8241232406264274,
+      1.9436444942293747,
+      2.5085014746025536,
+      1.105861869703162,
+      1.9530679048752404,
+      1.363954715929164,
+      2.1250280363829006,
+      0.6192793714285934,
+      1.8149951159196291,
+      0.97415404104472,
+      1.1489660826289017,
+      1.330589256242673,
+      1.172341791393201,
+      2.665480493202267,
+      0.3505255267809222,
+      1.0883256539115536,
+      2.4263686606569763,
+      1.7762952782072148,
+      0.6440880859862617,
+      2.7921212776515176,
+      1.6612542442710492,
+      1.724568818673788,
+      1.6913307234090933,
+      0.6951842118096891,
+      2.1394863848868226,
+      2.7869959754539195,
+      1.2111009768840821,
+      2.1050323136010434,
+      1.8165645286414929,
+      1.1613525124533304,
+      1.798098984421415,
+      2.6421255520001523,
+      0.9883899300147156,
+      1.908904338352329,
+      0.592820406541597,
+      0.2625973074813146,
+      1.1250977848011416,
+      2.721147481020779,
+      2.013888323543398,
+      0.6628151461963618,
+      2.290534478833848,
+      2.3548885998530977,
+      1.0065768519054359,
+      1.850884695327494,
+      1.9010391049380644,
+      1.3732625059309331,
+      1.9596143736665113,
+      2.179147194310076,
+      1.4406766477912605,
+      1.6404220561607872,
+      1.4505449295592268,
+      1.4317164104980833,
+      1.577947577367297,
+      2.1016651836037568,
+      1.070539430745825,
+      2.321597995391528,
+      2.192126636121259,
+      1.180045772298086,
+      2.47499969893542,
+      1.301870047476351,
+      0.8933792205166768,
+      2.337574523648204,
+      2.109249235921311,
+      1.127526061562321,
+      0.5498993497310432,
+      1.798131596468536,
+      2.414390688419587,
+      1.3304543552375563,
+      1.8029710053086205,
+      0.9041053655370561,
+      1.494739429635331,
+      1.7462389238812648,
+      0.8400041632051654,
+      0.9032535248682567,
+      1.5348740704970112,
+      1.2199248723858602,
+      0.8486774149278675,
+      1.2453724343946,
+      1.6071575058758754,
+      0.4979166108977182,
+      1.911072158732118,
+      1.397661874130705,
+      1.5005449605908598,
+      2.0907109506889583,
+      0.6964939068078735,
+      2.0625254845051586,
+      2.3555946807631685,
+      1.7073562246239362,
+      1.4283266535840653,
+      1.1665339810723765,
+      2.2138712227309725,
+      0.4937956960612442,
+      1.0223527182395387,
+      1.6981131732846961,
+      1.405972411134785,
+      2.3625544485275896,
+      0.6875257173981595,
+      1.5123142142058725,
+      1.7478264876991716,
+      1.3610349055675357,
+      1.8138529652805175,
+      1.22287143961276,
+      1.9811165076236819,
+      2.2066453722874257,
+      0.5228393451269415,
+      0.969522876979493,
+      1.740112139088147,
+      2.011483621944592,
+      2.1337231385656423,
+      2.163062038110752,
+      2.0368687593128953,
+      2.5027334422563854,
+      2.237952290571677,
+      2.254688789760962,
+      2.2984588040038787,
+      1.9946308631914462,
+      1.8010200671662915,
+      1.6970525102509129,
+      2.1192649081345962,
+      2.210856761469927,
+      2.389371779912608,
+      2.093035748366958,
+      2.270436039728338,
+      2.307501218668392,
+      2.160765844802455,
+      2.635635904548735,
+      3.110751179420049,
+      2.1275975706081596,
+      2.704063904075838,
+      2.3476155788457618,
+      2.7168349445109925,
+      1.9290725415650343,
+      2.069299430412343,
+      1.7411949313899981,
+      2.3578336281605914,
+      2.6836692428818045,
+      2.7448613864656863,
+      2.107935616209261,
+      2.291928025198956,
+      1.8351772292320447,
+      2.0345540116029497,
+      2.005519427063291,
+      2.114515030120856,
+      1.914922798884163,
+      2.030568699562366,
+      2.0362668662638157,
+      2.4879391091667458,
+      2.1914736689156697,
+      2.2147412921549403,
+      2.3990585875893657,
+      2.167483847231182,
+      1.739641019024532,
+      2.587992191374724,
+      2.3489058689662556,
+      2.394153270793975,
+      2.2841659706880364,
+      2.0571967109374327,
+      2.436392845182354,
+      2.5129723858268562,
+      1.5808616017961512,
+      1.7667135321047454,
+      2.166134681942772,
+      1.8462792533935612,
+      2.215166170701721,
+      2.184228570540199,
+      2.570137146239176,
+      2.226845313088347,
+      2.25424089398507,
+      2.500216009202404,
+      2.134419206785026,
+      2.3872789949396065,
+      3.052710784093506,
+      3.465769224588655,
+      1.975834957666791,
+      2.3481607952164154,
+      3.1840530572422665,
+      3.0182837252614263,
+      3.4242203794401576,
+      2.377407428357822,
+      3.1100924660590863,
+      3.184474044895069,
+      2.4232251955103834,
+      2.75874377444876,
+      2.5808740017093896,
+      2.759275659163052,
+      3.149955033396054,
+      3.6333411486266414,
+      2.4534480811263393,
+      2.5409371721110574,
+      2.231687275196947,
+      2.7681733416185352,
+      2.022445272326536,
+      2.6405348912732336,
+      2.9748277042994005,
+      2.422092825158785,
+      2.359431530670122,
+      2.6592772328624505,
+      2.890336283850729,
+      3.1916197284554073,
+      2.6558364804680537,
+      2.941129071676187,
+      2.8209126931251376,
+      2.0177953092718326,
+      2.5535317517566227,
+      3.2963792163653807,
+      3.4795680472798267,
+      3.2516582599411095,
+      2.6428407425941884,
+      2.7291089321392974,
+      2.9124518961293404,
+      3.0055657033378367,
+      2.604167519337693,
+      3.1012708775201645,
+      3.357585119011759,
+      3.3217462239661018,
+      2.742651147070518,
+      3.0500665877118536,
+      3.0152449488709863,
+      1.9782987644410923,
+      2.289288342951181,
+      2.1904560551519126,
+      2.426627555837797,
+      2.425170862725736,
+      2.637747085563433,
+      2.748496102402953,
+      2.9976089467450038,
+      2.5061926052590593,
+      3.09741915347513,
+      3.261948558648328,
+      2.6383565599969643,
+      2.8449165037295643,
+      3.064635915871804,
+      2.1994793343245647,
+      2.6857253504274468,
+      3.0454166142498877,
+      2.9422610822434763,
+      0.6772866353520861,
+      0.8894425240454744,
+      0.8991738859620639,
+      1.1086602488587545,
+      1.156178872029515,
+      1.4973523641561854,
+      1.2449920030356214,
+      0.7408909382535498,
+      0.7785561501560838,
+      0.22444791786581914,
+      0.5020464962712285,
+      0.7240601719047177,
+      0.29142241789817946,
+      0.36143823523843865,
+      0.21583345039983215,
+      0.28227281832562046,
+      1.0440873777279904,
+      0.28994941016618725,
+      0.2914808669758244,
+      0.29636815606466627,
+      0.2749051985336588,
+      0.20302302310867307,
+      0.3555814215446027,
+      0.37982448750166,
+      0.2516182083164784,
+      0.8450235985062164,
+      0.5586890918084606,
+      0.3937196875177642,
+      0.21880575772711275,
+      0.2204378043031102,
+      0.2417326172105447,
+      1.050402165638964,
+      0.23016322826550167,
+      0.3560970832727648,
+      0.5401942139366867,
+      0.5116702508034137,
+      0.30900143463386787,
+      0.5842079882110305,
+      0.2824591461035939,
+      0.3636945835109273,
+      0.25691486121678864,
+      0.38025030129570414,
+      0.36965956316197435,
+      0.281071392137918,
+      0.2780640766654834,
+      0.3291946028364334,
+      0.4392041454523792,
+      0.6321307184325913,
+      0.7316056617287643,
+      0.3907895876387819,
+      0.24727871958660858,
+      0.3211083602545574,
+      0.4029782985725623,
+      0.45226443402124783,
+      0.35316530983046146,
+      0.4623685216674196,
+      0.5030451917571099,
+      0.2076128759416668,
+      0.20071180609594913,
+      0.21407101038389342,
+      0.5086723022096402,
+      0.34841806540922704,
+      0.459239838627178,
+      0.35983704380279846,
+      0.4577571048106961
+    ]
+  },
+  "diagnostics": {
+    "bypass": {
+      "all": {
+        "top1_agreement": 1.0,
+        "stock_top1_retained": 1.0,
+        "kl_bridged_to_stock": 0.0,
+        "one_minus_tv": 1.0,
+        "drift": {
+          "19": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "23": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "27": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "31": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "35": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "39": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          }
+        }
+      },
+      "code": {
+        "top1_agreement": 1.0,
+        "stock_top1_retained": 1.0,
+        "kl_bridged_to_stock": 0.0,
+        "one_minus_tv": 1.0,
+        "drift": {
+          "19": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "23": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "27": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "31": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "35": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "39": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          }
+        }
+      },
+      "en": {
+        "top1_agreement": 1.0,
+        "stock_top1_retained": 1.0,
+        "kl_bridged_to_stock": 0.0,
+        "one_minus_tv": 1.0,
+        "drift": {
+          "19": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "23": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "27": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "31": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "35": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "39": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          }
+        }
+      },
+      "external_code": {
+        "top1_agreement": 1.0,
+        "stock_top1_retained": 1.0,
+        "kl_bridged_to_stock": 0.0,
+        "one_minus_tv": 1.0,
+        "drift": {
+          "19": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "23": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "27": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "31": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "35": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "39": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          }
+        }
+      },
+      "external_en": {
+        "top1_agreement": 1.0,
+        "stock_top1_retained": 1.0,
+        "kl_bridged_to_stock": 0.0,
+        "one_minus_tv": 1.0,
+        "drift": {
+          "19": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "23": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "27": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "31": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "35": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "39": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          }
+        }
+      },
+      "external_hi": {
+        "top1_agreement": 1.0,
+        "stock_top1_retained": 1.0,
+        "kl_bridged_to_stock": 0.0,
+        "one_minus_tv": 1.0,
+        "drift": {
+          "19": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "23": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "27": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "31": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "35": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "39": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          }
+        }
+      },
+      "hi": {
+        "top1_agreement": 1.0,
+        "stock_top1_retained": 1.0,
+        "kl_bridged_to_stock": 0.0,
+        "one_minus_tv": 1.0,
+        "drift": {
+          "19": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "23": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "27": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "31": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "35": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "39": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          }
+        }
+      },
+      "in_source": {
+        "top1_agreement": 1.0,
+        "stock_top1_retained": 1.0,
+        "kl_bridged_to_stock": 0.0,
+        "one_minus_tv": 1.0,
+        "drift": {
+          "19": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "23": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "27": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "31": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "35": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "39": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          }
+        }
+      },
+      "out_of_source": {
+        "top1_agreement": 1.0,
+        "stock_top1_retained": 1.0,
+        "kl_bridged_to_stock": 0.0,
+        "one_minus_tv": 1.0,
+        "drift": {
+          "19": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "23": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "27": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "31": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "35": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          },
+          "39": {
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "upstream": false
+          }
+        }
+      }
+    },
+    "stitched": {
+      "all": {
+        "top1_agreement": 0.8394985006313131,
+        "stock_top1_retained": 0.8394985006313131,
+        "kl_bridged_to_stock": 0.23552531365463047,
+        "one_minus_tv": 0.8440966489336764,
+        "drift": {
+          "19": {
+            "relative_l2": 0.32825966235814674,
+            "cosine": 0.9401085844846687,
+            "upstream": false
+          },
+          "23": {
+            "relative_l2": 0.42309270562096074,
+            "cosine": 0.9055236839886868,
+            "upstream": false
+          },
+          "27": {
+            "relative_l2": 0.4159533576757619,
+            "cosine": 0.9150556452346571,
+            "upstream": false
+          },
+          "31": {
+            "relative_l2": 0.4387581931671711,
+            "cosine": 0.915773418214586,
+            "upstream": false
+          },
+          "35": {
+            "relative_l2": 0.4338871150305777,
+            "cosine": 0.9201836119396518,
+            "upstream": false
+          },
+          "39": {
+            "relative_l2": 0.4561468263843445,
+            "cosine": 0.9182663999422632,
+            "upstream": false
+          }
+        },
+        "gate": {
+          "mean": [
+            0.02761092782020569,
+            0.064513199031353,
+            0.005054231733083725,
+            0.06687135994434357
+          ],
+          "p50": [
+            0.007466559763997793,
+            0.026126746088266373,
+            0.0010506372200325131,
+            0.0531698614358902
+          ],
+          "p95": [
+            0.06828014552593231,
+            0.3329366147518158,
+            0.004686887841671705,
+            0.17125633358955383
+          ],
+          "above_point2": [
+            0.034820864898989896,
+            0.09002130681818182,
+            0.006480823863636364,
+            0.024443655303030304
+          ]
+        },
+        "kl_by_gate": {
+          "active": 0.4550244212150574,
+          "other": 0.20825497806072235
+        }
+      },
+      "code": {
+        "top1_agreement": 0.9056448063380281,
+        "stock_top1_retained": 0.9056448063380281,
+        "kl_bridged_to_stock": 0.12435368095326492,
+        "one_minus_tv": 0.9025787636145792,
+        "drift": {
+          "19": {
+            "relative_l2": 0.29273675235224444,
+            "cosine": 0.9529330604512927,
+            "upstream": false
+          },
+          "23": {
+            "relative_l2": 0.38330100119953425,
+            "cosine": 0.924636742598574,
+            "upstream": false
+          },
+          "27": {
+            "relative_l2": 0.37177800124799704,
+            "cosine": 0.9304013512503932,
+            "upstream": false
+          },
+          "31": {
+            "relative_l2": 0.4175643335345765,
+            "cosine": 0.9316468188460444,
+            "upstream": false
+          },
+          "35": {
+            "relative_l2": 0.4017391242611576,
+            "cosine": 0.937349303507469,
+            "upstream": false
+          },
+          "39": {
+            "relative_l2": 0.4258985166818323,
+            "cosine": 0.9307127662107978,
+            "upstream": false
+          }
+        },
+        "gate": {
+          "mean": [
+            0.024315429851412773,
+            0.05664161220192909,
+            0.008429470472037792,
+            0.06453370302915573
+          ],
+          "p50": [
+            0.008192302659153938,
+            0.02355242148041725,
+            0.001638994668610394,
+            0.05365367233753204
+          ],
+          "p95": [
+            0.05936158075928688,
+            0.29747289419174194,
+            0.007586360909044743,
+            0.1616915613412857
+          ],
+          "above_point2": [
+            0.025088028169014086,
+            0.07086267605633803,
+            0.011663732394366197,
+            0.012819102112676057
+          ]
+        },
+        "kl_by_gate": {
+          "active": 0.3515845537185669,
+          "other": 0.10334867984056473
+        }
+      },
+      "en": {
+        "top1_agreement": 0.84832763671875,
+        "stock_top1_retained": 0.84832763671875,
+        "kl_bridged_to_stock": 0.19526145360891095,
+        "one_minus_tv": 0.8527816472160339,
+        "drift": {
+          "19": {
+            "relative_l2": 0.31853284779936075,
+            "cosine": 0.9421387873589993,
+            "upstream": false
+          },
+          "23": {
+            "relative_l2": 0.41874619852751493,
+            "cosine": 0.9080307381227612,
+            "upstream": false
+          },
+          "27": {
+            "relative_l2": 0.41804089210927486,
+            "cosine": 0.9153665583580732,
+            "upstream": false
+          },
+          "31": {
+            "relative_l2": 0.4469717899337411,
+            "cosine": 0.9138609748333693,
+            "upstream": false
+          },
+          "35": {
+            "relative_l2": 0.4485141565091908,
+            "cosine": 0.9162689559161663,
+            "upstream": false
+          },
+          "39": {
+            "relative_l2": 0.460836882237345,
+            "cosine": 0.9150966880843043,
+            "upstream": false
+          }
+        },
+        "gate": {
+          "mean": [
+            0.03160536289215088,
+            0.05621539428830147,
+            0.00354596390388906,
+            0.06612467765808105
+          ],
+          "p50": [
+            0.0076754712499678135,
+            0.02523024193942547,
+            0.0008830433944240212,
+            0.04927362501621246
+          ],
+          "p95": [
+            0.18046213686466217,
+            0.28384700417518616,
+            0.003211063565686345,
+            0.18615254759788513
+          ],
+          "above_point2": [
+            0.0474853515625,
+            0.07061767578125,
+            0.00390625,
+            0.03875732421875
+          ]
+        },
+        "kl_by_gate": {
+          "active": 0.37647345662117004,
+          "other": 0.17440596222877502
+        }
+      },
+      "external_code": {
+        "top1_agreement": 0.9365985576923077,
+        "stock_top1_retained": 0.9365985576923077,
+        "kl_bridged_to_stock": 0.12285463825110109,
+        "one_minus_tv": 0.9309707713456681,
+        "drift": {
+          "19": {
+            "relative_l2": 0.29906371854818786,
+            "cosine": 0.9474418355868413,
+            "upstream": false
+          },
+          "23": {
+            "relative_l2": 0.37524319543288304,
+            "cosine": 0.9187587114480825,
+            "upstream": false
+          },
+          "27": {
+            "relative_l2": 0.3651379876411878,
+            "cosine": 0.92623897424111,
+            "upstream": false
+          },
+          "31": {
+            "relative_l2": 0.3692975803063466,
+            "cosine": 0.9285973328810472,
+            "upstream": false
+          },
+          "35": {
+            "relative_l2": 0.37472401903225827,
+            "cosine": 0.930719086757073,
+            "upstream": false
+          },
+          "39": {
+            "relative_l2": 0.3951647490262985,
+            "cosine": 0.9248220003568209,
+            "upstream": false
+          }
+        },
+        "gate": {
+          "mean": [
+            0.02832905389368534,
+            0.05887472629547119,
+            0.0077352202497422695,
+            0.07508464902639389
+          ],
+          "p50": [
+            0.010763265192508698,
+            0.022550687193870544,
+            0.001478223130106926,
+            0.06000823527574539
+          ],
+          "p95": [
+            0.07611457258462906,
+            0.3392696678638458,
+            0.006925530266016722,
+            0.16952641308307648
+          ],
+          "above_point2": [
+            0.02842548076923077,
+            0.07830528846153846,
+            0.01123798076923077,
+            0.014182692307692308
+          ]
+        },
+        "kl_by_gate": {
+          "active": 0.2733471393585205,
+          "other": 0.10766000300645828
+        }
+      },
+      "external_en": {
+        "top1_agreement": 0.7994199810606061,
+        "stock_top1_retained": 0.7994199810606061,
+        "kl_bridged_to_stock": 0.23302995248670447,
+        "one_minus_tv": 0.8137013733838544,
+        "drift": {
+          "19": {
+            "relative_l2": 0.35066257642977167,
+            "cosine": 0.9320984229897008,
+            "upstream": false
+          },
+          "23": {
+            "relative_l2": 0.45668241833195544,
+            "cosine": 0.8929100397861365,
+            "upstream": false
+          },
+          "27": {
+            "relative_l2": 0.43110754815014923,
+            "cosine": 0.9115344593019197,
+            "upstream": false
+          },
+          "31": {
+            "relative_l2": 0.4498028719063961,
+            "cosine": 0.915083003766609,
+            "upstream": false
+          },
+          "35": {
+            "relative_l2": 0.4306333114703496,
+            "cosine": 0.9237263464566433,
+            "upstream": false
+          },
+          "39": {
+            "relative_l2": 0.44488968948523205,
+            "cosine": 0.923888396133076,
+            "upstream": false
+          }
+        },
+        "gate": {
+          "mean": [
+            0.026822566986083984,
+            0.07528862357139587,
+            0.003684021532535553,
+            0.061205003410577774
+          ],
+          "p50": [
+            0.007672072388231754,
+            0.031131284311413765,
+            0.0009667038102634251,
+            0.04701671749353409
+          ],
+          "p95": [
+            0.07390914112329483,
+            0.35116487741470337,
+            0.0037521165795624256,
+            0.18080806732177734
+          ],
+          "above_point2": [
+            0.03486032196969697,
+            0.11482007575757576,
+            0.00390625,
+            0.033321496212121215
+          ]
+        },
+        "kl_by_gate": {
+          "active": 0.45777127146720886,
+          "other": 0.19616402685642242
+        }
+      },
+      "external_hi": {
+        "top1_agreement": 0.74755859375,
+        "stock_top1_retained": 0.74755859375,
+        "kl_bridged_to_stock": 0.41249859555921337,
+        "one_minus_tv": 0.7633812339518045,
+        "drift": {
+          "19": {
+            "relative_l2": 0.37168847024440765,
+            "cosine": 0.9259475069120526,
+            "upstream": false
+          },
+          "23": {
+            "relative_l2": 0.4798103584907949,
+            "cosine": 0.8794385399669409,
+            "upstream": false
+          },
+          "27": {
+            "relative_l2": 0.47812443133443594,
+            "cosine": 0.8920349655672908,
+            "upstream": false
+          },
+          "31": {
+            "relative_l2": 0.4790974366478622,
+            "cosine": 0.8925535716116428,
+            "upstream": false
+          },
+          "35": {
+            "relative_l2": 0.4708133968524635,
+            "cosine": 0.9010503198951483,
+            "upstream": false
+          },
+          "39": {
+            "relative_l2": 0.5004161200486124,
+            "cosine": 0.9050904577597976,
+            "upstream": false
+          }
+        },
+        "gate": {
+          "mean": [
+            0.027722273021936417,
+            0.07438495755195618,
+            0.003396939253434539,
+            0.0678720697760582
+          ],
+          "p50": [
+            0.006042015738785267,
+            0.028114963322877884,
+            0.0008387778652831912,
+            0.05511629208922386
+          ],
+          "p95": [
+            0.0577014684677124,
+            0.372344046831131,
+            0.003186263144016266,
+            0.16773317754268646
+          ],
+          "above_point2": [
+            0.0386962890625,
+            0.11346435546875,
+            0.00384521484375,
+            0.0260009765625
+          ]
+        },
+        "kl_by_gate": {
+          "active": 0.6502741575241089,
+          "other": 0.37669870257377625
+        }
+      },
+      "hi": {
+        "top1_agreement": 0.7933830492424242,
+        "stock_top1_retained": 0.7933830492424242,
+        "kl_bridged_to_stock": 0.3360112327628481,
+        "one_minus_tv": 0.7958691755387312,
+        "drift": {
+          "19": {
+            "relative_l2": 0.3401436480608853,
+            "cosine": 0.9388638500011328,
+            "upstream": false
+          },
+          "23": {
+            "relative_l2": 0.42864959664417035,
+            "cosine": 0.907405416170756,
+            "upstream": false
+          },
+          "27": {
+            "relative_l2": 0.43605520418196014,
+            "cosine": 0.9130762788382444,
+            "upstream": false
+          },
+          "31": {
+            "relative_l2": 0.4718396067619324,
+            "cosine": 0.9111289941903317,
+            "upstream": false
+          },
+          "35": {
+            "relative_l2": 0.4799999472769824,
+            "cosine": 0.9101484336636283,
+            "upstream": false
+          },
+          "39": {
+            "relative_l2": 0.5125261852235505,
+            "cosine": 0.9086491890025862,
+            "upstream": false
+          }
+        },
+        "gate": {
+          "mean": [
+            0.02725575864315033,
+            0.06622836738824844,
+            0.0032225342001765966,
+            0.06671921908855438
+          ],
+          "p50": [
+            0.0060468572191894054,
+            0.02647128328680992,
+            0.0007524951361119747,
+            0.05496564507484436
+          ],
+          "p95": [
+            0.04615933075547218,
+            0.33486461639404297,
+            0.0028275165241211653,
+            0.16641958057880402
+          ],
+          "above_point2": [
+            0.03551136363636364,
+            0.09345407196969698,
+            0.003847064393939394,
+            0.022786458333333332
+          ]
+        },
+        "kl_by_gate": {
+          "active": 0.529909610748291,
+          "other": 0.31110861897468567
+        }
+      },
+      "in_source": {
+        "top1_agreement": 0.8505324937810945,
+        "stock_top1_retained": 0.8505324937810945,
+        "kl_bridged_to_stock": 0.21643077483084622,
+        "one_minus_tv": 0.8516839961393907,
+        "drift": {
+          "19": {
+            "relative_l2": 0.316516877851676,
+            "cosine": 0.944876337229316,
+            "upstream": false
+          },
+          "23": {
+            "relative_l2": 0.40947761775842356,
+            "cosine": 0.9136912111026138,
+            "upstream": false
+          },
+          "27": {
+            "relative_l2": 0.4076144211920933,
+            "cosine": 0.9199253237662623,
+            "upstream": false
+          },
+          "31": {
+            "relative_l2": 0.44474963324876565,
+            "cosine": 0.9192464683779437,
+            "upstream": false
+          },
+          "35": {
+            "relative_l2": 0.4423302505443345,
+            "cosine": 0.9217055241266886,
+            "upstream": false
+          },
+          "39": {
+            "relative_l2": 0.46546807647937566,
+            "cosine": 0.918495725932999,
+            "upstream": false
+          }
+        },
+        "gate": {
+          "mean": [
+            0.027602028101682663,
+            0.0596538782119751,
+            0.005164777860045433,
+            0.0657576397061348
+          ],
+          "p50": [
+            0.007178661413490772,
+            0.025030190125107765,
+            0.0010365969501435757,
+            0.05284111201763153
+          ],
+          "p95": [
+            0.06545627862215042,
+            0.30395305156707764,
+            0.004821994341909885,
+            0.1710691750049591
+          ],
+          "above_point2": [
+            0.03564210199004975,
+            0.07820273631840796,
+            0.006627021144278607,
+            0.02435090174129353
+          ]
+        },
+        "kl_by_gate": {
+          "active": 0.42631396651268005,
+          "other": 0.1930782049894333
+        }
+      },
+      "out_of_source": {
+        "top1_agreement": 0.828125,
+        "stock_top1_retained": 0.828125,
+        "kl_bridged_to_stock": 0.25520737674991634,
+        "one_minus_tv": 0.836275844890863,
+        "drift": {
+          "19": {
+            "relative_l2": 0.3403637633109704,
+            "cosine": 0.9351941316555707,
+            "upstream": false
+          },
+          "23": {
+            "relative_l2": 0.43712671926388375,
+            "cosine": 0.8971048483481774,
+            "upstream": false
+          },
+          "27": {
+            "relative_l2": 0.42454887682046644,
+            "cosine": 0.9100361304405408,
+            "upstream": false
+          },
+          "31": {
+            "relative_l2": 0.4325824010830659,
+            "cosine": 0.912193504969279,
+            "upstream": false
+          },
+          "35": {
+            "relative_l2": 0.42518419073178215,
+            "cosine": 0.9186148716853215,
+            "upstream": false
+          },
+          "39": {
+            "relative_l2": 0.4465387685940816,
+            "cosine": 0.9180300177671971,
+            "upstream": false
+          }
+        },
+        "gate": {
+          "mean": [
+            0.027619890868663788,
+            0.06952035427093506,
+            0.0049402168951928616,
+            0.06801959872245789
+          ],
+          "p50": [
+            0.007819387130439281,
+            0.027332738041877747,
+            0.0010645927395671606,
+            0.053609125316143036
+          ],
+          "p95": [
+            0.07201944291591644,
+            0.3545044958591461,
+            0.00455489382147789,
+            0.17147940397262573
+          ],
+          "above_point2": [
+            0.03397435897435897,
+            0.10220352564102564,
+            0.006330128205128205,
+            0.02453926282051282
+          ]
+        },
+        "kl_by_gate": {
+          "active": 0.47946929931640625,
+          "other": 0.2242741733789444
+        }
+      }
+    },
+    "stitched-permuted": {
+      "all": {
+        "top1_agreement": 0.8417475536616161,
+        "stock_top1_retained": 0.8417475536616161,
+        "kl_bridged_to_stock": 0.23107442726583977,
+        "one_minus_tv": 0.8452729650924801,
+        "drift": {
+          "19": {
+            "relative_l2": 0.3295200474259227,
+            "cosine": 0.9393477339034129,
+            "upstream": false
+          },
+          "23": {
+            "relative_l2": 0.4222929879571452,
+            "cosine": 0.9039757190027622,
+            "upstream": false
+          },
+          "27": {
+            "relative_l2": 0.41762046993832397,
+            "cosine": 0.9129651751783159,
+            "upstream": false
+          },
+          "31": {
+            "relative_l2": 0.41795493451633836,
+            "cosine": 0.9144323885139792,
+            "upstream": false
+          },
+          "35": {
+            "relative_l2": 0.41746333862344426,
+            "cosine": 0.9189747860937407,
+            "upstream": false
+          },
+          "39": {
+            "relative_l2": 0.4432343266377545,
+            "cosine": 0.917222506771184,
+            "upstream": false
+          }
+        },
+        "gate": {
+          "mean": [
+            0.026689261198043823,
+            0.054925139993429184,
+            0.0017283885972574353,
+            0.053817037492990494
+          ],
+          "p50": [
+            0.010539356619119644,
+            0.02399563044309616,
+            0.00027374905766919255,
+            0.045241206884384155
+          ],
+          "p95": [
+            0.05705948919057846,
+            0.293172687292099,
+            0.0012454255484044552,
+            0.14034558832645416
+          ],
+          "above_point2": [
+            0.032769097222222224,
+            0.06968118686868686,
+            0.0025449810606060605,
+            0.009647253787878788
+          ]
+        },
+        "kl_by_gate": {
+          "active": 0.44867488741874695,
+          "other": 0.21119801700115204
+        }
+      },
+      "code": {
+        "top1_agreement": 0.9034991197183099,
+        "stock_top1_retained": 0.9034991197183099,
+        "kl_bridged_to_stock": 0.13242047009054694,
+        "one_minus_tv": 0.8999005273364904,
+        "drift": {
+          "19": {
+            "relative_l2": 0.29343821905868156,
+            "cosine": 0.9495213048558839,
+            "upstream": false
+          },
+          "23": {
+            "relative_l2": 0.37817272501932064,
+            "cosine": 0.919935191181344,
+            "upstream": false
+          },
+          "27": {
+            "relative_l2": 0.37410853530319643,
+            "cosine": 0.9253168551015182,
+            "upstream": false
+          },
+          "31": {
+            "relative_l2": 0.3775015028429703,
+            "cosine": 0.9268483536344179,
+            "upstream": false
+          },
+          "35": {
+            "relative_l2": 0.37147756193725157,
+            "cosine": 0.9335085296295058,
+            "upstream": false
+          },
+          "39": {
+            "relative_l2": 0.4057024679553341,
+            "cosine": 0.9270796020266036,
+            "upstream": false
+          }
+        },
+        "gate": {
+          "mean": [
+            0.02754412591457367,
+            0.047777239233255386,
+            0.002590152435004711,
+            0.05045825615525246
+          ],
+          "p50": [
+            0.009964564815163612,
+            0.020785894244909286,
+            0.000424397672759369,
+            0.04469021409749985
+          ],
+          "p95": [
+            0.0649147480726242,
+            0.2530639171600342,
+            0.0023627819027751684,
+            0.08848527073860168
+          ],
+          "above_point2": [
+            0.03664172535211268,
+            0.059088908450704226,
+            0.0037962147887323945,
+            0.005116637323943662
+          ]
+        },
+        "kl_by_gate": {
+          "active": 0.3784565329551697,
+          "other": 0.11245894432067871
+        }
+      },
+      "en": {
+        "top1_agreement": 0.8514404296875,
+        "stock_top1_retained": 0.8514404296875,
+        "kl_bridged_to_stock": 0.1991156148913279,
+        "one_minus_tv": 0.8518474743759725,
+        "drift": {
+          "19": {
+            "relative_l2": 0.3334460654295981,
+            "cosine": 0.93817556835711,
+            "upstream": false
+          },
+          "23": {
+            "relative_l2": 0.42828076519072056,
+            "cosine": 0.9028760762885213,
+            "upstream": false
+          },
+          "27": {
+            "relative_l2": 0.4273473368957639,
+            "cosine": 0.9103909423574805,
+            "upstream": false
+          },
+          "31": {
+            "relative_l2": 0.43210752215236425,
+            "cosine": 0.9098427770659328,
+            "upstream": false
+          },
+          "35": {
+            "relative_l2": 0.4381810985505581,
+            "cosine": 0.9124046145007014,
+            "upstream": false
+          },
+          "39": {
+            "relative_l2": 0.4539247811771929,
+            "cosine": 0.911918212659657,
+            "upstream": false
+          }
+        },
+        "gate": {
+          "mean": [
+            0.02716655284166336,
+            0.048028260469436646,
+            0.0019506659591570497,
+            0.054460231214761734
+          ],
+          "p50": [
+            0.010118570178747177,
+            0.023214085027575493,
+            0.00023703763145022094,
+            0.04230441898107529
+          ],
+          "p95": [
+            0.06222493574023247,
+            0.2257130891084671,
+            0.0008777729817666113,
+            0.1598745435476303
+          ],
+          "above_point2": [
+            0.03533935546875,
+            0.05474853515625,
+            0.00347900390625,
+            0.0157470703125
+          ]
+        },
+        "kl_by_gate": {
+          "active": 0.3807489573955536,
+          "other": 0.1838403046131134
+        }
+      },
+      "external_code": {
+        "top1_agreement": 0.9362379807692308,
+        "stock_top1_retained": 0.9362379807692308,
+        "kl_bridged_to_stock": 0.12899113604546295,
+        "one_minus_tv": 0.9284882223699242,
+        "drift": {
+          "19": {
+            "relative_l2": 0.32363015229885395,
+            "cosine": 0.9390297449552096,
+            "upstream": false
+          },
+          "23": {
+            "relative_l2": 0.40066201457610495,
+            "cosine": 0.907227451984699,
+            "upstream": false
+          },
+          "27": {
+            "relative_l2": 0.39175910743383263,
+            "cosine": 0.9155473727446336,
+            "upstream": false
+          },
+          "31": {
+            "relative_l2": 0.38885194063186646,
+            "cosine": 0.9190884021612314,
+            "upstream": false
+          },
+          "35": {
+            "relative_l2": 0.3894035158249048,
+            "cosine": 0.9243117616726801,
+            "upstream": false
+          },
+          "39": {
+            "relative_l2": 0.41064775907076323,
+            "cosine": 0.9187174751208379,
+            "upstream": false
+          }
+        },
+        "gate": {
+          "mean": [
+            0.03202700614929199,
+            0.05845619738101959,
+            0.0025687129236757755,
+            0.05453503876924515
+          ],
+          "p50": [
+            0.01191659364849329,
+            0.022523652762174606,
+            0.00038840615889057517,
+            0.04743817448616028
+          ],
+          "p95": [
+            0.14956127107143402,
+            0.3513623774051666,
+            0.0017962193815037608,
+            0.12981507182121277
+          ],
+          "above_point2": [
+            0.0421875,
+            0.07992788461538461,
+            0.0037860576923076923,
+            0.006370192307692308
+          ]
+        },
+        "kl_by_gate": {
+          "active": 0.24550962448120117,
+          "other": 0.1167154386639595
+        }
+      },
+      "external_en": {
+        "top1_agreement": 0.8029119318181818,
+        "stock_top1_retained": 0.8029119318181818,
+        "kl_bridged_to_stock": 0.22284673262337898,
+        "one_minus_tv": 0.8169177498132216,
+        "drift": {
+          "19": {
+            "relative_l2": 0.3405031074177135,
+            "cosine": 0.9357439378897349,
+            "upstream": false
+          },
+          "23": {
+            "relative_l2": 0.4459891531503562,
+            "cosine": 0.896581766280261,
+            "upstream": false
+          },
+          "27": {
+            "relative_l2": 0.4236907796426253,
+            "cosine": 0.9138061512600292,
+            "upstream": false
+          },
+          "31": {
+            "relative_l2": 0.41420844197273254,
+            "cosine": 0.9178784074205341,
+            "upstream": false
+          },
+          "35": {
+            "relative_l2": 0.4008636167555144,
+            "cosine": 0.9262981550260023,
+            "upstream": false
+          },
+          "39": {
+            "relative_l2": 0.4201995491078406,
+            "cosine": 0.9260014602632234,
+            "upstream": false
+          }
+        },
+        "gate": {
+          "mean": [
+            0.021791592240333557,
+            0.057693175971508026,
+            0.0020901367533951998,
+            0.049779102206230164
+          ],
+          "p50": [
+            0.010044288821518421,
+            0.027517899870872498,
+            0.0002690899418666959,
+            0.04045754671096802
+          ],
+          "p95": [
+            0.043002720922231674,
+            0.28339701890945435,
+            0.0009831010829657316,
+            0.14262831211090088
+          ],
+          "above_point2": [
+            0.021898674242424244,
+            0.07214725378787878,
+            0.0033143939393939395,
+            0.010179924242424242
+          ]
+        },
+        "kl_by_gate": {
+          "active": 0.45390769839286804,
+          "other": 0.20169462263584137
+        }
+      },
+      "external_hi": {
+        "top1_agreement": 0.75787353515625,
+        "stock_top1_retained": 0.75787353515625,
+        "kl_bridged_to_stock": 0.3792456398586096,
+        "one_minus_tv": 0.7730125552880054,
+        "drift": {
+          "19": {
+            "relative_l2": 0.35928327543661,
+            "cosine": 0.9308851780369878,
+            "upstream": false
+          },
+          "23": {
+            "relative_l2": 0.46696672961115837,
+            "cosine": 0.8860949939116836,
+            "upstream": false
+          },
+          "27": {
+            "relative_l2": 0.46408536192029715,
+            "cosine": 0.8980562752112746,
+            "upstream": false
+          },
+          "31": {
+            "relative_l2": 0.4607371441088617,
+            "cosine": 0.9003949109464884,
+            "upstream": false
+          },
+          "35": {
+            "relative_l2": 0.45399269787594676,
+            "cosine": 0.907464218325913,
+            "upstream": false
+          },
+          "39": {
+            "relative_l2": 0.4810033175162971,
+            "cosine": 0.9109756154939532,
+            "upstream": false
+          }
+        },
+        "gate": {
+          "mean": [
+            0.02538539282977581,
+            0.06306333839893341,
+            0.0005039572133682668,
+            0.05699394643306732
+          ],
+          "p50": [
+            0.010659025982022285,
+            0.026508288457989693,
+            0.00021070847287774086,
+            0.04798699542880058
+          ],
+          "p95": [
+            0.0468362495303154,
+            0.33194923400878906,
+            0.0008695981814526021,
+            0.14484600722789764
+          ],
+          "above_point2": [
+            0.030029296875,
+            0.08544921875,
+            0.00030517578125,
+            0.0098876953125
+          ]
+        },
+        "kl_by_gate": {
+          "active": 0.6692901253700256,
+          "other": 0.3495425283908844
+        }
+      },
+      "hi": {
+        "top1_agreement": 0.7930279356060606,
+        "stock_top1_retained": 0.7930279356060606,
+        "kl_bridged_to_stock": 0.3332756260719679,
+        "one_minus_tv": 0.7966031650836213,
+        "drift": {
+          "19": {
+            "relative_l2": 0.3304845821676832,
+            "cosine": 0.9416631649840962,
+            "upstream": false
+          },
+          "23": {
+            "relative_l2": 0.41823643987829034,
+            "cosine": 0.9094038894682219,
+            "upstream": false
+          },
+          "27": {
+            "relative_l2": 0.4293389988668037,
+            "cosine": 0.9132470533703313,
+            "upstream": false
+          },
+          "31": {
+            "relative_l2": 0.4386720517368028,
+            "cosine": 0.911106964855483,
+            "upstream": false
+          },
+          "35": {
+            "relative_l2": 0.45565492411454517,
+            "cosine": 0.9082933583042838,
+            "upstream": false
+          },
+          "39": {
+            "relative_l2": 0.49174613979729737,
+            "cosine": 0.9075685405369961,
+            "upstream": false
+          }
+        },
+        "gate": {
+          "mean": [
+            0.026212124153971672,
+            0.05516301095485687,
+            0.0005837472854182124,
+            0.057056792080402374
+          ],
+          "p50": [
+            0.010445371270179749,
+            0.02483193203806877,
+            0.00018001375428866595,
+            0.04832933098077774
+          ],
+          "p95": [
+            0.045670390129089355,
+            0.2816716730594635,
+            0.0007843734929338098,
+            0.1513412594795227
+          ],
+          "above_point2": [
+            0.030362215909090908,
+            0.06770833333333333,
+            0.0004734848484848485,
+            0.011067708333333334
+          ]
+        },
+        "kl_by_gate": {
+          "active": 0.5702902674674988,
+          "other": 0.31310710310935974
+        }
+      },
+      "in_source": {
+        "top1_agreement": 0.8506490982587065,
+        "stock_top1_retained": 0.8506490982587065,
+        "kl_bridged_to_stock": 0.21960917437922234,
+        "one_minus_tv": 0.8506815159028461,
+        "drift": {
+          "19": {
+            "relative_l2": 0.3183415132523769,
+            "cosine": 0.943328447306334,
+            "upstream": false
+          },
+          "23": {
+            "relative_l2": 0.40728277353505,
+            "cosine": 0.911045393837032,
+            "upstream": false
+          },
+          "27": {
+            "relative_l2": 0.4091955696172382,
+            "cosine": 0.9166011071916836,
+            "upstream": false
+          },
+          "31": {
+            "relative_l2": 0.41497434594144866,
+            "cosine": 0.9162648284613196,
+            "upstream": false
+          },
+          "35": {
+            "relative_l2": 0.4203568268474655,
+            "cosine": 0.9185092665662813,
+            "upstream": false
+          },
+          "39": {
+            "relative_l2": 0.44930998232234176,
+            "cosine": 0.9158454777589485,
+            "upstream": false
+          }
+        },
+        "gate": {
+          "mean": [
+            0.02698659710586071,
+            0.05028250068426132,
+            0.0017277159495279193,
+            0.053899019956588745
+          ],
+          "p50": [
+            0.010166458785533905,
+            0.02275797352194786,
+            0.00026420759968459606,
+            0.045270536094903946
+          ],
+          "p95": [
+            0.057084739208221436,
+            0.25519028306007385,
+            0.0013534831814467907,
+            0.14187441766262054
+          ],
+          "above_point2": [
+            0.03416511194029851,
+            0.060537157960199005,
+            0.0026041666666666665,
+            0.010455534825870647
+          ]
+        },
+        "kl_by_gate": {
+          "active": 0.44337910413742065,
+          "other": 0.20095224678516388
+        }
+      },
+      "out_of_source": {
+        "top1_agreement": 0.8325721153846154,
+        "stock_top1_retained": 0.8325721153846154,
+        "kl_bridged_to_stock": 0.2428924571643541,
+        "one_minus_tv": 0.8396979973341028,
+        "drift": {
+          "19": {
+            "relative_l2": 0.3410425364971161,
+            "cosine": 0.935244537011171,
+            "upstream": false
+          },
+          "23": {
+            "relative_l2": 0.4377650551306896,
+            "cosine": 0.8966885157120533,
+            "upstream": false
+          },
+          "27": {
+            "relative_l2": 0.426304597961597,
+            "cosine": 0.9092173683337677,
+            "upstream": false
+          },
+          "31": {
+            "relative_l2": 0.421027233508917,
+            "cosine": 0.9125435657990284,
+            "upstream": false
+          },
+          "35": {
+            "relative_l2": 0.41448081999253006,
+            "cosine": 0.9194546292989682,
+            "upstream": false
+          },
+          "39": {
+            "relative_l2": 0.43697172770133386,
+            "cosine": 0.9186419059068729,
+            "upstream": false
+          }
+        },
+        "gate": {
+          "mean": [
+            0.026382915675640106,
+            0.05970979854464531,
+            0.0017290642717853189,
+            0.053732648491859436
+          ],
+          "p50": [
+            0.010899294167757034,
+            0.025428470224142075,
+            0.00028294167714193463,
+            0.045213595032691956
+          ],
+          "p95": [
+            0.05703270807862282,
+            0.3192300796508789,
+            0.0011548771290108562,
+            0.13874970376491547
+          ],
+          "above_point2": [
+            0.031330128205128205,
+            0.07910657051282051,
+            0.002483974358974359,
+            0.008814102564102564
+          ]
+        },
+        "kl_by_gate": {
+          "active": 0.45330941677093506,
+          "other": 0.221917986869812
+        }
+      }
+    }
+  }
+}

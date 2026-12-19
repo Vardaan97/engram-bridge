@@ -1,0 +1,13 @@
+Verified disjoint train, screen, confirm. Records [23438, 396, 3220] documents [4931, 102, 696] QA 512
+PASS train 6000128 positions both maps, all 24 heads
+PASS screen 101376 positions both maps, all 24 heads
+PASS confirm 824320 positions both maps, all 24 heads
+W1218 23:48:34.013000 31618 .cpuenv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Dense rows 1031 packed bytes 272184
+Packing 256 0 1031
+Packing 8 0 1031
+PASS 16 actual confirmation windows, both full L1 maps, synthetic FP8 memmap BF16 bits
+L1 union 114624193 packed bytes 30260786952 GPU GiB 28.18255401402712
+Host GiB maps, ids, transient inverse 1.238433837890625 0.42700839415192604 1.430534452199936
+Disk cache GiB 132.099609375
+PASS full corpus round trip, including final 128 positions masked after shuffle

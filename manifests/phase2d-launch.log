@@ -1,0 +1,9 @@
+Phase 2D budget elapsed
+phase2.tar.gz: OK
+Check hf sandbox exec fixture -- tail -30 /data/results/launch.log
+Check hf sandbox exec fixture -- tail -30 /data/results/launch.log
+PASS syntax, local transport mock, invalid caps, fresh and resume, no resume copies
+PASS source allowlist 31 files
+PASS outer timeout maps to 75 and kill grace is inside cap
+PASS supervisor propagates failed fit as exit 1, distinct from STOP 75
+PASS persisted allocation, unchanged resume clock, exit codes, STOP before/during staging

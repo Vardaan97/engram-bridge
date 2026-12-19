@@ -1,0 +1,18 @@
+{
+  "receipt": {
+    "seed": 311,
+    "arm": "qwen-only",
+    "route": "qwen-only",
+    "imported": true,
+    "spec": "3976049e7f6cc5b7ce9801fb4a7cc0976c5f72ef1afa3b2c491f41217740c970",
+    "files": {
+      "qa-records.json": "a5fa1151bd6d6a2ee85a6309e257b4d30b72323ebdc75eb01d5ee6918b1165c9",
+      "qa.json": "9a0edf8623e00b775f8741b495b878a7ca6cb420b8e8eff17ee710755a12dcc1",
+      "confirm-nll.npy": "98801922e2c9381db98bba07c5f69db9aade0f8564aa8d6f3978f1a1889b524f",
+      "confirm-losses.json": "58468b52f3c9a277b0fbdebcde010904ad6e1c75b15bc21616b859121bd3e3df",
+      "screen-nll.npy": "26ddb357c4bb14e945308c38d285c26a39ba182519c8de29eb271fbca9e7b20b",
+      "screen-losses.json": "4c3555b1e40e2a51aa95a05d99280df20ed39d9147cdc9e03d2cc178ef97347a"
+    }
+  },
+  "finished": 1797652600.319025
+}

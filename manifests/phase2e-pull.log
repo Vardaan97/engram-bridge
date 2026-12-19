@@ -1,0 +1,7 @@
+Verified arm files [(311, 'combined-real'), (311, 'qwen-only')] exit pending
+Partial snapshot only. Check for a saved primary after the first two arms.
+Verified arm files [(311, 'combined-real'), (311, 'qwen-only'), (311, 'combined-permuted'), (457, 'qwen-only')] exit 0
+Verified completed run. Reference replay completed True
+Verified arm files [(311, 'combined-real'), (311, 'qwen-only'), (311, 'combined-permuted'), (457, 'qwen-only')] exit 0
+Verified completed run. Reference replay completed True
+PASS synthetic partial, metrics and full archives. Corruption rejected.

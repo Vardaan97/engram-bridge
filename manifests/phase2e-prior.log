@@ -1,0 +1,4 @@
+W1219 08:17:10.833000 40670 .cpuenv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Verified disjoint train, screen, confirm. Records [23438, 396, 3220] documents [4931, 102, 696] QA 512
+Verified 2D code, checkpoint step 1465, spec, confirmation metadata and QA
+PASS strict CPU load of original Qwen-only 311, all weights finite

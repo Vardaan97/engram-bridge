@@ -1,0 +1,102 @@
+{
+  "phase": "E",
+  "prereg": "9291ee7f00d6301c5e6d13384191dcaab6c117aff6a7c1ee9da97ada7be69fe8",
+  "prior": "e64ddafc47ad254f84085a1713b89005cd32c727b30371294a62b569ea7184aa",
+  "order": [
+    [
+      311,
+      "combined-real"
+    ],
+    [
+      311,
+      "qwen-only"
+    ],
+    [
+      311,
+      "combined-permuted"
+    ],
+    [
+      457,
+      "qwen-only"
+    ]
+  ],
+  "qwen_columns": 4096,
+  "donor_columns": 1024,
+  "donor_stride": 5,
+  "code": {
+    "guard2d.py": "a633df3481aa76ca2cd9c8fdbea1173129b637d572d9cd43d8e5c71b0eebd9c0",
+    "dense2c.py": "348516d3eae4cf736818d6c959cbc716d47e0157171d626d6d6e91148a01aa6e",
+    "phases.py": "a2a9a71ad71c8800fbd854921006a8b0891ba4dbf78aa2de4558b1894dea8e98",
+    "kernels2c.py": "0b4eb46f29d3e644bd6f5dd39e0ce526144af238ac8633997e34ad012b765bf8",
+    "prior2e.py": "d7099d86fbdeb0a31e160bdb13cd1625d15719dd27c2d28d163cbcd13fa567d9",
+    "test_reader2e.py": "f3ace3e051e7863be16cffefa54938dbad648344e1c11f4ff9fdc23b11434c62",
+    "reader2e.py": "d381bc104974fd5f4ecdc818b536ac7892207d2f258a499d7f9ee4887d69485b",
+    "phase2d.py": "26baeb88d2ed056dcf26ed834b255152f38e352f3ba1f8d6f0becdd126315557",
+    "recipient.py": "544b6c4accc1542f75c16b67a365a8fe775576b7b3ddb47c7997d1eb2b417dba",
+    "audit2d.py": "e5bf856bc3f818a717aeaa401c16a30eecf766f4e724159421636966a8b44d77",
+    "smoke2e.py": "9cc4e00aa4c4e0a18c4724dc6854afaceb4b1c95208fc4fb14cb822ef2fba9da",
+    "early2c.py": "7f108b52d1d6aab02281170fceca1bdfd8cbfa0694d0eea559f8b51791455762",
+    "probe.py": "403d0046f9fdcbab26e76e50a5eeaccb1151d19fccb48652fbdfc967b89f9608",
+    "stage2_setup.py": "2ec27eaef892da14176c348b69cab821219e938fd21c116cdb1a0a5ae0696dc2",
+    "guard2e.py": "ad87ecb70b77f91c782c6d4f7ede844212f1315baf25ed91a3bca432c6d7833b",
+    "memory.py": "0677c7cacc7778f5bb11e6cf0baa65203f9ec098b055971f77f87a498e61daef",
+    "smoke2d.py": "dcf90a31792366b42d24470c6d1d3c1f4d77346b2d456aa4f8a9fb7d777286e4",
+    "smoke.py": "9501c97b8601838215c5c27c2ee9b17c73dd3456ff1198096461ecd76702769e",
+    "stage2.py": "df7e4c1693d5e469b5c608c2d8d7d87a38cfae17c4b27d29cf288d5e640da961",
+    "address.py": "81e72d65a13eaf6d2bbb4ee0e8d779356e28292b977c18de882d59ac0cf8bb59",
+    "donors.py": "38129b04bbc2dcce0e646d51040799b3534c4bdc1def599cff59c84c78b4ff95",
+    "run.py": "43060eaf806bb87ae50e9e2a33d3a2685f63ca527978ed60bef9e56c4c04a85c",
+    "experiment.py": "2cf70c9763a612a8b2ee17f5e8d30b7040e671e7737600033580c48c07e680b9",
+    "smoke_phases.py": "466b218d41e0e5c2937a55a63eb0e3fdeb72c066da7292d965162fd70939f343",
+    "phase_cache.py": "75e5d4f18a4575b9f0e870b148bfa43d8be2ccc4cc3414ba5183f47f45420b7b",
+    "qwen.py": "b989b4f19d9b79b2afc93904ad0e9da5b31af79386ba0ff89ca992708890545c",
+    "phase_eval.py": "cb2c6712b354aeffd6fe817354d97ee020b2188c8f516eb1a5952b6394b611c1",
+    "fetch_layer.py": "20e413e10f577a502f690ccc988f91dd6b5b3058dc8dcc384e3af613aef42bdd",
+    "cloud_setup.py": "ecf5a8b8021d0876ada78efca7077ef73889281b47083ee9cf2d322c20c208e6",
+    "smoke2c.py": "1706805c17d319fc93598569bbedc0411a52093a9d20c20947555d4771f2d23d",
+    "phase2e.py": "ce18992a8c0f9ff4c3e07747c7aefa4ae234646fcc530214d6f79c1b09acedfd",
+    "phase2c.py": "c5deed75babf81789358564600cd539d5c1441c227b99fe1afc873ce745c9e13"
+  },
+  "seeds": [
+    311,
+    457
+  ],
+  "site": 3,
+  "layer": 1,
+  "ple": "native",
+  "donor": "d2f2b00b1913d0c508acee1c04051c648ce9dcf4e0328702fc5f0ed4d14dc7bf",
+  "config": "14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba",
+  "index": "0e83dee470bca51ebfd44394ac57cd7136e3ce497660af7c47c171348242e947",
+  "data": "315135fcc2933a464f805a7485320dc15bac919008c459cd038a7df1d40dc4ef",
+  "kernels": {
+    "packages": {
+      "flash-linear-attention": "0.6.2",
+      "fla-core": "0.6.2",
+      "triton": "3.8.0",
+      "transformers": "5.24.1",
+      "torch": "2.14.0+cu130",
+      "numpy": "2.5.2"
+    },
+    "cuda": "13.0",
+    "device": "NVIDIA H200",
+    "delta": "fla.ops.gated_delta_rule.chunk_gated_delta_rule",
+    "conv": "fla.modules.causal_conv1d.causal_conv1d/triton"
+  },
+  "rows": 114624193,
+  "parameters": 14155784,
+  "permutation_seed": 193,
+  "exact_tokens": 6000000,
+  "rank": 128,
+  "lr": 0.0005,
+  "batch": 16,
+  "accum": 1,
+  "chunk": 128,
+  "anchor": 0.05,
+  "center": false,
+  "matched": true,
+  "qa_count": 512,
+  "qa_batch": 16,
+  "em_limit": 512,
+  "recompute": 4,
+  "cache_batch": 16
+}

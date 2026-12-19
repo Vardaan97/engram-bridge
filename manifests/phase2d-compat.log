@@ -1,0 +1,9 @@
+PASS Phase A 11 original code hashes
+PASS Phase C operator revision, seed 193 23 original code hashes
+PASS 2C bundle contains exact historical seed-193 Python file set
+W1218 23:49:04.282000 34724 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Verified disjoint train, screen, confirm. Records [23438, 396, 3220] documents [4931, 102, 696] QA 512
+Reference subset windows Counter({'en': 79, 'hi': 64, 'code': 49, 'external_code': 32, 'external_hi': 16, 'external_en': 16})
+PASS synthetic constant delta only, full confirmation cluster geometry, no model scores
+PASS seed 311 last record 3386 updates 1465 final step labels 3456
+PASS seed 457 last record 18155 updates 1465 final step labels 3456

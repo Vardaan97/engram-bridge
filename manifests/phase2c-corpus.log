@@ -1,0 +1,4 @@
+PASS all 2,101,504 positions, both address maps, 128 masked train labels, disjoint split
+Unique L1 rows 47078055 FP8 + scales bytes 12428606520 GiB 11.575041823089123
+Cache GiB 104.2158203125
+QA count 512

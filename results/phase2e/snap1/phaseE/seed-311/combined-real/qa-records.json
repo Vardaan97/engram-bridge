@@ -1,0 +1,6658 @@
+[
+  {
+    "id": "572863c72ca10214002da2d4",
+    "source": "squad",
+    "topic": "Yuan_dynasty",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.531980991363525,
+        "gold_logp_per_token": -0.7553301652272543,
+        "prediction": "Mongols",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2354",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -11.017556190490723,
+        "gold_logp_per_token": -5.508778095245361,
+        "prediction": "The Declaration of the Rights of Man and of the Citizen was written by",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "56de0ed14396321400ee2579",
+    "source": "squad",
+    "topic": "Normans",
+    "arms": {
+      "stitched": {
+        "gold_logp": -13.330806732177734,
+        "gold_logp_per_token": -3.3327016830444336,
+        "prediction": "The Book of Roger.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2662",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.04446029663086,
+        "gold_logp_per_token": -2.6814867655436196,
+        "prediction": "The actor who plays Saul on Grace and Frankie is John Dye.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572a0a391d046914007796e0",
+    "source": "squad",
+    "topic": "Economic_inequality",
+    "arms": {
+      "stitched": {
+        "gold_logp": -15.350265502929688,
+        "gold_logp_per_token": -15.350265502929688,
+        "prediction": "The distribution of income.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-949",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.7122652530670166,
+        "gold_logp_per_token": -0.6780663132667542,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57283f014b864d19001647ec",
+    "source": "squad",
+    "topic": "University_of_Chicago",
+    "arms": {
+      "stitched": {
+        "gold_logp": -0.2983575165271759,
+        "gold_logp_per_token": -0.05967150330543518,
+        "prediction": "1892.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1818",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -3.431791067123413,
+        "gold_logp_per_token": -1.7158955335617065,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572909406aef0514001549de",
+    "source": "squad",
+    "topic": "Kenya",
+    "arms": {
+      "stitched": {
+        "gold_logp": -0.5236514806747437,
+        "gold_logp_per_token": -0.1309128701686859,
+        "prediction": "Daniel arap Moi",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2926",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.388734340667725,
+        "gold_logp_per_token": -1.2314557234446208,
+        "prediction": "Rajkumar Hirani",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5725d61038643c19005acdd5",
+    "source": "squad",
+    "topic": "Apollo_program",
+    "arms": {
+      "stitched": {
+        "gold_logp": -3.2748050689697266,
+        "gold_logp_per_token": -0.6549610137939453,
+        "prediction": "1967",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2295",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.332098484039307,
+        "gold_logp_per_token": -1.7773661613464355,
+        "prediction": "maximize shareholder wealth.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57264e455951b619008f6f66",
+    "source": "squad",
+    "topic": "European_Union_law",
+    "arms": {
+      "stitched": {
+        "gold_logp": -25.713970184326172,
+        "gold_logp_per_token": -3.673424312046596,
+        "prediction": "No.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1114",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.555871486663818,
+        "gold_logp_per_token": -1.5186238288879395,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57108d69b654c5140001f987",
+    "source": "squad",
+    "topic": "Huguenot",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.32050609588623,
+        "gold_logp_per_token": -0.9245006773206923,
+        "prediction": "The Edict of Fontainebleau.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3122",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -15.005451202392578,
+        "gold_logp_per_token": -2.1436358860560825,
+        "prediction": "1984",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5730b541396df919000962c6",
+    "source": "squad",
+    "topic": "Imperialism",
+    "arms": {
+      "stitched": {
+        "gold_logp": -0.4481382369995117,
+        "gold_logp_per_token": -0.08962764739990234,
+        "prediction": "1815.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2363",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.2051007747650146,
+        "gold_logp_per_token": -0.3150143963950021,
+        "prediction": "Garbine Muguruza",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57274beff1498d1400e8f5e5",
+    "source": "squad",
+    "topic": "Private_school",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.039992332458496,
+        "gold_logp_per_token": -0.519996166229248,
+        "prediction": "CBSE",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-439",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -11.453145980834961,
+        "gold_logp_per_token": -1.145314598083496,
+        "prediction": "The steel mills in Youngstown, Ohio closed in the 19",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5728e8212ca10214002daa70",
+    "source": "squad",
+    "topic": "Civil_disobedience",
+    "arms": {
+      "stitched": {
+        "gold_logp": -28.687036514282227,
+        "gold_logp_per_token": -4.781172752380371,
+        "prediction": "They believe that the law is unjust.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-17",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.7273622751235962,
+        "gold_logp_per_token": -0.5757874250411987,
+        "prediction": "Anakin Skywalker.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "57267b3c5951b619008f7425",
+    "source": "squad",
+    "topic": "Geology",
+    "arms": {
+      "stitched": {
+        "gold_logp": -10.407938003540039,
+        "gold_logp_per_token": -3.4693126678466797,
+        "prediction": "The processes that occur in the field.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1403",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.7215261459350586,
+        "gold_logp_per_token": -0.34430522918701173,
+        "prediction": "2017",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "5725c01389a1e219009abdd8",
+    "source": "squad",
+    "topic": "Apollo_program",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.6837942600250244,
+        "gold_logp_per_token": -1.3418971300125122,
+        "prediction": "Apollo 15",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-121",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.117704391479492,
+        "gold_logp_per_token": -1.279426097869873,
+        "prediction": "February 28 or March 1.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5705ffde52bb891400689788",
+    "source": "squad",
+    "topic": "Southern_California",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.896383285522461,
+        "gold_logp_per_token": -7.896383285522461,
+        "prediction": "The probability of earthquakes.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1985",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -12.103777885437012,
+        "gold_logp_per_token": -4.034592628479004,
+        "prediction": "Sonja Henie (Norway) has the most Olympic medals in",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5726f8aef1498d1400e8f16e",
+    "source": "squad",
+    "topic": "Immune_system",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.94251823425293,
+        "gold_logp_per_token": -1.6475060780843098,
+        "prediction": "Immune memory.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2653",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.647528648376465,
+        "gold_logp_per_token": -2.161882162094116,
+        "prediction": "Satyajit Ray",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5729fe5c3f37b3190047862f",
+    "source": "squad",
+    "topic": "Immune_system",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.389427185058594,
+        "gold_logp_per_token": -2.194713592529297,
+        "prediction": "Autoimmune diseases.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2672",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -21.277605056762695,
+        "gold_logp_per_token": -2.1277605056762696,
+        "prediction": "Shadowhunters season 2 episode 17 comes out on March",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5729f39a6aef05140015514f",
+    "source": "squad",
+    "topic": "Immune_system",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.313697099685669,
+        "gold_logp_per_token": -1.1568485498428345,
+        "prediction": "Perforin and granzymes",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1330",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.643510341644287,
+        "gold_logp_per_token": -1.3217551708221436,
+        "prediction": "Stephen Lang",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "57286bf84b864d19001649d5",
+    "source": "squad",
+    "topic": "University_of_Chicago",
+    "arms": {
+      "stitched": {
+        "gold_logp": -0.05071496590971947,
+        "gold_logp_per_token": -0.012678741477429867,
+        "prediction": "Studs Terkel.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2987",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.7411065101623535,
+        "gold_logp_per_token": -1.9352766275405884,
+        "prediction": "Robert Griffin III is currently playing for the Washington Commanders.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "56dde0ba66d3e219004dad77",
+    "source": "squad",
+    "topic": "Normans",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.2645900249481201,
+        "gold_logp_per_token": -1.2645900249481201,
+        "prediction": "Seine",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1146",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.599905490875244,
+        "gold_logp_per_token": -2.299952745437622,
+        "prediction": "Australia is located in the Southern Hemisphere, between the Indian and Pacific O",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57377c98c3c5551400e51efe",
+    "source": "squad",
+    "topic": "Force",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.744345188140869,
+        "gold_logp_per_token": -1.6860862970352173,
+        "prediction": "The spin function is antisymmetric.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2781",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -13.553048133850098,
+        "gold_logp_per_token": -6.776524066925049,
+        "prediction": "The FTP header is not encrypted, so all information in the header is",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5726f96ddd62a815002e9698",
+    "source": "squad",
+    "topic": "Pharmacy",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.999642372131348,
+        "gold_logp_per_token": -1.749910593032837,
+        "prediction": "Quebec, Ontario, New Brunswick, Nova Scotia, Prince Edward Island,",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3256",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.296957492828369,
+        "gold_logp_per_token": -1.4593914985656737,
+        "prediction": "The Immigration Act of 1976 was passed in Canada on",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57097b50200fba140036804d",
+    "source": "squad",
+    "topic": "Sky_(United_Kingdom)",
+    "arms": {
+      "stitched": {
+        "gold_logp": -3.843148946762085,
+        "gold_logp_per_token": -0.9607872366905212,
+        "prediction": "10.2 million.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1706",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.5561693906784058,
+        "gold_logp_per_token": -0.5187231302261353,
+        "prediction": "Mariah Carey",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "57274beff1498d1400e8f5e7",
+    "source": "squad",
+    "topic": "Private_school",
+    "arms": {
+      "stitched": {
+        "gold_logp": -11.685283660888672,
+        "gold_logp_per_token": -5.842641830444336,
+        "prediction": "Central Board of Secondary Education",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1759",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -14.807588577270508,
+        "gold_logp_per_token": -3.701897144317627,
+        "prediction": "France.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "571c91c8dd7acb1400e4c10e",
+    "source": "squad",
+    "topic": "Oxygen",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.000102996826172,
+        "gold_logp_per_token": -1.6667009989420574,
+        "prediction": "To burn food.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1022",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.458113193511963,
+        "gold_logp_per_token": -2.458113193511963,
+        "prediction": "The president.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57263eaa38643c19005ad375",
+    "source": "squad",
+    "topic": "Ctenophora",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.571593761444092,
+        "gold_logp_per_token": -3.285796880722046,
+        "prediction": "Ctenophores are found in all the world's oceans, from",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1989",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.414000511169434,
+        "gold_logp_per_token": -1.0591429301670618,
+        "prediction": "The German Tiger II (Panzerkampfwagen VI Ausf.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5726ee28708984140094d656",
+    "source": "squad",
+    "topic": "Victoria_and_Albert_Museum",
+    "arms": {
+      "stitched": {
+        "gold_logp": -10.465004920959473,
+        "gold_logp_per_token": -3.4883349736531577,
+        "prediction": "Silver and Gold",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3038",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -3.4999899864196777,
+        "gold_logp_per_token": -3.4999899864196777,
+        "prediction": "3",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "56e1febfe3433e1400423237",
+    "source": "squad",
+    "topic": "Computational_complexity_theory",
+    "arms": {
+      "stitched": {
+        "gold_logp": -13.994009971618652,
+        "gold_logp_per_token": -3.498502492904663,
+        "prediction": "The Presburger problem is decidable, but it is not known whether",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2276",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -11.751110076904297,
+        "gold_logp_per_token": -2.937777519226074,
+        "prediction": "Pedro \u00c1lvares Cabral",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "56e76c6a00c9c71400d7710f",
+    "source": "squad",
+    "topic": "Teacher",
+    "arms": {
+      "stitched": {
+        "gold_logp": -14.300451278686523,
+        "gold_logp_per_token": -4.766817092895508,
+        "prediction": "A form of social support.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-360",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.6973876953125,
+        "gold_logp_per_token": -0.5394775390625,
+        "prediction": "July 2017",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572810ec2ca10214002d9d09",
+    "source": "squad",
+    "topic": "Jacksonville,_Florida",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.2487595081329346,
+        "gold_logp_per_token": -1.2487595081329346,
+        "prediction": "Spain",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2346",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -20.116943359375,
+        "gold_logp_per_token": -2.0116943359375,
+        "prediction": "The total solar eclipse will end in the US at 4:0",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572fb42904bcaa1900d76c15",
+    "source": "squad",
+    "topic": "Scottish_Parliament",
+    "arms": {
+      "stitched": {
+        "gold_logp": -10.951062202453613,
+        "gold_logp_per_token": -5.475531101226807,
+        "prediction": "The Presiding Officer is elected by the members of the Scottish Parliament at",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-544",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -12.014714241027832,
+        "gold_logp_per_token": -3.003678560256958,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57268f2bf1498d1400e8e3c7",
+    "source": "squad",
+    "topic": "European_Union_law",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.391873836517334,
+        "gold_logp_per_token": -1.7972912788391113,
+        "prediction": "Treaty of Lisbon.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3063",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -21.30284881591797,
+        "gold_logp_per_token": -4.260569763183594,
+        "prediction": "Lady Talisa is played by Rose Leslie.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "573004bf947a6a140053cf57",
+    "source": "squad",
+    "topic": "Islamism",
+    "arms": {
+      "stitched": {
+        "gold_logp": -16.13872718811035,
+        "gold_logp_per_token": -3.2277454376220702,
+        "prediction": "A terrorist organization.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1177",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -9.50828742980957,
+        "gold_logp_per_token": -1.901657485961914,
+        "prediction": "The split of Sussex into East and West was not a formal division,",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572fdd03a23a5019007fcaa0",
+    "source": "squad",
+    "topic": "Scottish_Parliament",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.362891674041748,
+        "gold_logp_per_token": -2.681445837020874,
+        "prediction": "Conservative Party",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2192",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.612161159515381,
+        "gold_logp_per_token": -1.1530402898788452,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "573062662461fd1900a9cdfb",
+    "source": "squad",
+    "topic": "Imperialism",
+    "arms": {
+      "stitched": {
+        "gold_logp": -3.7948527336120605,
+        "gold_logp_per_token": -3.7948527336120605,
+        "prediction": "Formal imperialism.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-33",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.20212173461914,
+        "gold_logp_per_token": -4.10106086730957,
+        "prediction": "They lived in the city of New York.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57284e9fff5b5019007da152",
+    "source": "squad",
+    "topic": "University_of_Chicago",
+    "arms": {
+      "stitched": {
+        "gold_logp": -3.6889970302581787,
+        "gold_logp_per_token": -0.7377994060516357,
+        "prediction": "2008.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1967",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.908267974853516,
+        "gold_logp_per_token": -0.5908267974853516,
+        "prediction": "Red Dead Redemption 1 was released in 2010.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572826634b864d19001645c0",
+    "source": "squad",
+    "topic": "Jacksonville,_Florida",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.842793941497803,
+        "gold_logp_per_token": -5.842793941497803,
+        "prediction": "1st",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1273",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -3.438387632369995,
+        "gold_logp_per_token": -3.438387632369995,
+        "prediction": "The script.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "5730ac782461fd1900a9cf77",
+    "source": "squad",
+    "topic": "Imperialism",
+    "arms": {
+      "stitched": {
+        "gold_logp": -0.7787092924118042,
+        "gold_logp_per_token": -0.7787092924118042,
+        "prediction": "Napoleon Bonaparte.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1831",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -24.929325103759766,
+        "gold_logp_per_token": -2.4929325103759767,
+        "prediction": "The new episodes of supernatural start on October 15, 2",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5729feaf6aef051400155189",
+    "source": "squad",
+    "topic": "Amazon_rainforest",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.508853435516357,
+        "gold_logp_per_token": -0.5636066794395447,
+        "prediction": "350,000",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1052",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -11.546497344970703,
+        "gold_logp_per_token": -2.886624336242676,
+        "prediction": "To protect society from harm by punishing those who commit crimes.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57294279af94a219006aa209",
+    "source": "squad",
+    "topic": "Intergovernmental_Panel_on_Climate_Change",
+    "arms": {
+      "stitched": {
+        "gold_logp": -15.164727210998535,
+        "gold_logp_per_token": -1.2637272675832112,
+        "prediction": "1850-1900",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1612",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.10085916519165,
+        "gold_logp_per_token": -1.5252147912979126,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5730a0778ab72b1400f9c60a",
+    "source": "squad",
+    "topic": "Imperialism",
+    "arms": {
+      "stitched": {
+        "gold_logp": -13.258596420288086,
+        "gold_logp_per_token": -4.419532140096028,
+        "prediction": "The belief that the peoples of the world were divided into superior and inferior",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2674",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.3604093790054321,
+        "gold_logp_per_token": -0.45346979300181073,
+        "prediction": "Muhammad Yunus",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "56de0ed14396321400ee257b",
+    "source": "squad",
+    "topic": "Normans",
+    "arms": {
+      "stitched": {
+        "gold_logp": -14.912683486938477,
+        "gold_logp_per_token": -7.456341743469238,
+        "prediction": "The Normans instituted a centralized bureaucracy, with a strong central government and",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1678",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -12.513683319091797,
+        "gold_logp_per_token": -4.171227773030599,
+        "prediction": "Carbon is found in the biosphere in the form of organic compounds,",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5725f00938643c19005aced7",
+    "source": "squad",
+    "topic": "Fresno,_California",
+    "arms": {
+      "stitched": {
+        "gold_logp": -16.107341766357422,
+        "gold_logp_per_token": -3.2214683532714843,
+        "prediction": "Kearney.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3479",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -25.88225555419922,
+        "gold_logp_per_token": -2.588225555419922,
+        "prediction": "The new episodes of NCIS: Los Angeles return on Monday, September",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5725ce4d38643c19005acd51",
+    "source": "squad",
+    "topic": "Fresno,_California",
+    "arms": {
+      "stitched": {
+        "gold_logp": -12.042036056518555,
+        "gold_logp_per_token": -0.7526272535324097,
+        "prediction": "FREN-noh.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-815",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.059127330780029,
+        "gold_logp_per_token": -1.0118254661560058,
+        "prediction": "The 5 day work week began in the 1920",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57294baaaf94a219006aa26d",
+    "source": "squad",
+    "topic": "Intergovernmental_Panel_on_Climate_Change",
+    "arms": {
+      "stitched": {
+        "gold_logp": -55.07530975341797,
+        "gold_logp_per_token": -6.884413719177246,
+        "prediction": "A precautionary approach.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1993",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -17.810884475708008,
+        "gold_logp_per_token": -3.5621768951416017,
+        "prediction": "The Canada Open is a badminton tournament held in Canada. The",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572824f13acd2414000df590",
+    "source": "squad",
+    "topic": "Jacksonville,_Florida",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.237463474273682,
+        "gold_logp_per_token": -1.0474926948547363,
+        "prediction": "100 miles per hour.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-982",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.091921329498291,
+        "gold_logp_per_token": -3.0459606647491455,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5726f8aef1498d1400e8f16f",
+    "source": "squad",
+    "topic": "Immune_system",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.351375579833984,
+        "gold_logp_per_token": -1.337843894958496,
+        "prediction": "The immune system.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-308",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -3.452281951904297,
+        "gold_logp_per_token": -1.7261409759521484,
+        "prediction": "The final season of Game of Thrones is Season 8.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5729024f1d04691400778f61",
+    "source": "squad",
+    "topic": "Kenya",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.411945343017578,
+        "gold_logp_per_token": -0.9346605936686198,
+        "prediction": "General Paul von Lettow-Vorbeck.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-389",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -13.113706588745117,
+        "gold_logp_per_token": -1.6392133235931396,
+        "prediction": "25,708",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57273a465951b619008f8701",
+    "source": "squad",
+    "topic": "Construction",
+    "arms": {
+      "stitched": {
+        "gold_logp": -12.974790573120117,
+        "gold_logp_per_token": -3.2436976432800293,
+        "prediction": "4.5%",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3275",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.770271301269531,
+        "gold_logp_per_token": -2.9234237670898438,
+        "prediction": "The insured is represented by the policyholder, who is the person or",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57092322efce8f15003a7db4",
+    "source": "squad",
+    "topic": "Sky_(United_Kingdom)",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.8199453353881836,
+        "gold_logp_per_token": -0.9399817784627279,
+        "prediction": "Sky.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1030",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.8671536445617676,
+        "gold_logp_per_token": -1.8671536445617676,
+        "prediction": "Euro",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "572949306aef051400154c6b",
+    "source": "squad",
+    "topic": "Intergovernmental_Panel_on_Climate_Change",
+    "arms": {
+      "stitched": {
+        "gold_logp": -0.4393109381198883,
+        "gold_logp_per_token": -0.08786218762397766,
+        "prediction": "2001.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-321",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -16.95752716064453,
+        "gold_logp_per_token": -2.1196908950805664,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57299021af94a219006aa50d",
+    "source": "squad",
+    "topic": "Prime_number",
+    "arms": {
+      "stitched": {
+        "gold_logp": -29.052701950073242,
+        "gold_logp_per_token": -2.075192996433803,
+        "prediction": "4\u00d71018",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1575",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.159858703613281,
+        "gold_logp_per_token": -1.2899646759033203,
+        "prediction": "150",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "573796edc3c5551400e51f34",
+    "source": "squad",
+    "topic": "Force",
+    "arms": {
+      "stitched": {
+        "gold_logp": -17.41122055053711,
+        "gold_logp_per_token": -4.352805137634277,
+        "prediction": "The strong force.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3588",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.024786472320557,
+        "gold_logp_per_token": -1.2561966180801392,
+        "prediction": "The number of judges in the High Court is decided by the President of",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5726a46cdd62a815002e8bd0",
+    "source": "squad",
+    "topic": "European_Union_law",
+    "arms": {
+      "stitched": {
+        "gold_logp": -9.372063636779785,
+        "gold_logp_per_token": -0.8520057851617987,
+        "prediction": "12.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1586",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.57778263092041,
+        "gold_logp_per_token": -0.6444456577301025,
+        "prediction": "Edward IV",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "572925a81d046914007790d1",
+    "source": "squad",
+    "topic": "Kenya",
+    "arms": {
+      "stitched": {
+        "gold_logp": -20.463918685913086,
+        "gold_logp_per_token": -1.7053265571594238,
+        "prediction": "8-4-4 system.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-847",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -11.901646614074707,
+        "gold_logp_per_token": -3.9672155380249023,
+        "prediction": "Charlie was writing to his therapist, Dr. Burkhart.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "570d3468b3d812140066d544",
+    "source": "squad",
+    "topic": "Victoria_(Australia)",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.121589183807373,
+        "gold_logp_per_token": -0.2243178367614746,
+        "prediction": "2017.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3328",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -48.862361907958984,
+        "gold_logp_per_token": -8.14372698465983,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "56e17644e3433e1400422f41",
+    "source": "squad",
+    "topic": "Computational_complexity_theory",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.751119613647461,
+        "gold_logp_per_token": -1.9170398712158203,
+        "prediction": "Computational complexity theory.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-79",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.8042898178100586,
+        "gold_logp_per_token": -1.4021449089050293,
+        "prediction": "Emperor Yongle of the Ming Dynasty ordered the Forbidden City to be built",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5705e3f252bb89140068966e",
+    "source": "squad",
+    "topic": "Southern_California",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.359933853149414,
+        "gold_logp_per_token": -1.226655642191569,
+        "prediction": "13,203,000.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-795",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -13.908463478088379,
+        "gold_logp_per_token": -4.636154492696126,
+        "prediction": "The Wolf of Wall Street was nominated for five Academy Awards, but did",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5725f239271a42140099d35f",
+    "source": "squad",
+    "topic": "Apollo_program",
+    "arms": {
+      "stitched": {
+        "gold_logp": -11.320146560668945,
+        "gold_logp_per_token": -3.7733821868896484,
+        "prediction": "The Apollo program's magnetic tapes were recorded over due to budget constraints and",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1636",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.438872814178467,
+        "gold_logp_per_token": -1.0731454690297444,
+        "prediction": "2014-11-11",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57283b91ff5b5019007d9fa7",
+    "source": "squad",
+    "topic": "Doctor_Who",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.664002418518066,
+        "gold_logp_per_token": -1.5546674728393555,
+        "prediction": "The Daily Telegraph.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1535",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -16.324481964111328,
+        "gold_logp_per_token": -2.040560245513916,
+        "prediction": "1908",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572867543acd2414000df9a3",
+    "source": "squad",
+    "topic": "University_of_Chicago",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.8035433292388916,
+        "gold_logp_per_token": -0.6011811097462972,
+        "prediction": "Alpha Phi Omega.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2508",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -13.35302448272705,
+        "gold_logp_per_token": -2.2255040804545083,
+        "prediction": "Dragon Ball Z aired in Australia from 1996 to",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5726542ff1498d1400e8dc28",
+    "source": "squad",
+    "topic": "Black_Death",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.832712650299072,
+        "gold_logp_per_token": -1.958178162574768,
+        "prediction": "1/3",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-900",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -21.22488021850586,
+        "gold_logp_per_token": -3.537480036417643,
+        "prediction": "when she is told by the Cylon leader, Gaius Balt",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "56e1febfe3433e1400423238",
+    "source": "squad",
+    "topic": "Computational_complexity_theory",
+    "arms": {
+      "stitched": {
+        "gold_logp": -12.74106502532959,
+        "gold_logp_per_token": -2.1235108375549316,
+        "prediction": "The problem of finding the shortest path between two points in a graph.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3586",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -9.509588241577148,
+        "gold_logp_per_token": -0.9509588241577148,
+        "prediction": "2015.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5727aa413acd2414000de924",
+    "source": "squad",
+    "topic": "Harvard_University",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.1589226722717285,
+        "gold_logp_per_token": -1.0397306680679321,
+        "prediction": "Harvard Business School.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1312",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -11.747566223144531,
+        "gold_logp_per_token": -2.936891555786133,
+        "prediction": "The song \"It's a Mean Old World\" was written by John",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57283d173acd2414000df792",
+    "source": "squad",
+    "topic": "Amazon_rainforest",
+    "arms": {
+      "stitched": {
+        "gold_logp": -15.082538604736328,
+        "gold_logp_per_token": -7.541269302368164,
+        "prediction": "The Amazon River.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1925",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.596762657165527,
+        "gold_logp_per_token": -1.6491906642913818,
+        "prediction": "The Constitution created a bicameral legislature, consisting of the Senate and",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5728d4c03acd2414000dffa0",
+    "source": "squad",
+    "topic": "Civil_disobedience",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.67445182800293,
+        "gold_logp_per_token": -2.337225914001465,
+        "prediction": "The British East India Company.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2345",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.761023998260498,
+        "gold_logp_per_token": -1.3522047996520996,
+        "prediction": "The Eagles won the Super Bowl in 2018.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57280b2b2ca10214002d9c66",
+    "source": "squad",
+    "topic": "Doctor_Who",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.516477584838867,
+        "gold_logp_per_token": -2.8388258616129556,
+        "prediction": "The Third Doctor",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-340",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -14.063587188720703,
+        "gold_logp_per_token": -2.8127174377441406,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5725e1c4271a42140099d2d8",
+    "source": "squad",
+    "topic": "Fresno,_California",
+    "arms": {
+      "stitched": {
+        "gold_logp": -27.582475662231445,
+        "gold_logp_per_token": -2.7582475662231447,
+        "prediction": "Foreign films.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-115",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.658057689666748,
+        "gold_logp_per_token": -1.164514422416687,
+        "prediction": "Ernest Rutherford",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5730a4d02461fd1900a9cf2c",
+    "source": "squad",
+    "topic": "Imperialism",
+    "arms": {
+      "stitched": {
+        "gold_logp": -22.866697311401367,
+        "gold_logp_per_token": -3.2666710444859097,
+        "prediction": "1870s.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-734",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -10.079534530639648,
+        "gold_logp_per_token": -5.039767265319824,
+        "prediction": "Ivo is played by actor Michael C. Hall.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5725ea6889a1e219009ac09e",
+    "source": "squad",
+    "topic": "Apollo_program",
+    "arms": {
+      "stitched": {
+        "gold_logp": -14.37360668182373,
+        "gold_logp_per_token": -7.186803340911865,
+        "prediction": "The rocks on the moon are similar to those on Earth, but they",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2637",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -3.0852177143096924,
+        "gold_logp_per_token": -1.0284059047698975,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572669a9dd62a815002e8416",
+    "source": "squad",
+    "topic": "Geology",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.519099712371826,
+        "gold_logp_per_token": -0.419849952061971,
+        "prediction": "The principle of faunal succession.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-203",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -11.713916778564453,
+        "gold_logp_per_token": -1.3015463087293837,
+        "prediction": "Ole Miss has beaten Alabama in football 10 times, most recently",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57281edd3acd2414000df4ec",
+    "source": "squad",
+    "topic": "Jacksonville,_Florida",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.321988105773926,
+        "gold_logp_per_token": -1.7739960352579753,
+        "prediction": "John F. Duval.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-724",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -13.847615242004395,
+        "gold_logp_per_token": -1.538623915778266,
+        "prediction": "1990",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5710f114a58dae1900cd6b62",
+    "source": "squad",
+    "topic": "Huguenot",
+    "arms": {
+      "stitched": {
+        "gold_logp": -3.033520221710205,
+        "gold_logp_per_token": -0.43336003167288645,
+        "prediction": "100,000",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3603",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -11.894516944885254,
+        "gold_logp_per_token": -2.9736292362213135,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57265e11708984140094c3bd",
+    "source": "squad",
+    "topic": "1973_oil_crisis",
+    "arms": {
+      "stitched": {
+        "gold_logp": -11.896062850952148,
+        "gold_logp_per_token": -3.9653542836507163,
+        "prediction": "To reduce the price of oil.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-95",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.99064826965332,
+        "gold_logp_per_token": -4.99064826965332,
+        "prediction": "The tibia and fibula are the two bones in the lower leg",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5726da89dd62a815002e92b4",
+    "source": "squad",
+    "topic": "Pharmacy",
+    "arms": {
+      "stitched": {
+        "gold_logp": -16.41161346435547,
+        "gold_logp_per_token": -1.8235126071506076,
+        "prediction": "To protect the public.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-680",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.278990268707275,
+        "gold_logp_per_token": -3.1394951343536377,
+        "prediction": "Fort Myers is located in Lee County, Florida, on the southwest coast",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5705f36452bb89140068971c",
+    "source": "squad",
+    "topic": "Southern_California",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.823868751525879,
+        "gold_logp_per_token": -7.823868751525879,
+        "prediction": "Antelope Valley",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-649",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -13.843109130859375,
+        "gold_logp_per_token": -1.5381232367621527,
+        "prediction": "The end of the football season is usually in January or February.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5728f50baf94a219006a9e56",
+    "source": "squad",
+    "topic": "Civil_disobedience",
+    "arms": {
+      "stitched": {
+        "gold_logp": -19.981094360351562,
+        "gold_logp_per_token": -6.6603647867838545,
+        "prediction": "To inform, persuade, entertain, or inspire.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-796",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -12.47623062133789,
+        "gold_logp_per_token": -2.4952461242675783,
+        "prediction": "342",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5725ec8289a1e219009ac0b0",
+    "source": "squad",
+    "topic": "Fresno,_California",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.006628036499023,
+        "gold_logp_per_token": -1.0013256072998047,
+        "prediction": "1872",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2522",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.25647258758545,
+        "gold_logp_per_token": -1.0320590734481812,
+        "prediction": "The salary of the US Secretary of State is $221,",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572927d06aef051400154ae0",
+    "source": "squad",
+    "topic": "Kenya",
+    "arms": {
+      "stitched": {
+        "gold_logp": -17.88716697692871,
+        "gold_logp_per_token": -5.96238899230957,
+        "prediction": "A symbol of hope.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-532",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.276928901672363,
+        "gold_logp_per_token": -1.4553857803344727,
+        "prediction": "1831",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5727dc473acd2414000dee45",
+    "source": "squad",
+    "topic": "Harvard_University",
+    "arms": {
+      "stitched": {
+        "gold_logp": -9.21493911743164,
+        "gold_logp_per_token": -3.0716463724772134,
+        "prediction": "2",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1171",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -10.595458030700684,
+        "gold_logp_per_token": -2.119091606140137,
+        "prediction": "14",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572914441d04691400779029",
+    "source": "squad",
+    "topic": "Kenya",
+    "arms": {
+      "stitched": {
+        "gold_logp": -32.833805084228516,
+        "gold_logp_per_token": -3.2833805084228516,
+        "prediction": "The World Bank.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1001",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.617131233215332,
+        "gold_logp_per_token": -2.872377077738444,
+        "prediction": "The last NBA player to be drafted out of high school was Kobe Bryant",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57287ee3ff5b5019007da276",
+    "source": "squad",
+    "topic": "Yuan_dynasty",
+    "arms": {
+      "stitched": {
+        "gold_logp": -29.764482498168945,
+        "gold_logp_per_token": -3.3071647220187717,
+        "prediction": "They were given land to farm.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3386",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.770160675048828,
+        "gold_logp_per_token": -1.192540168762207,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572943ab1d04691400779219",
+    "source": "squad",
+    "topic": "Intergovernmental_Panel_on_Climate_Change",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.010298728942871,
+        "gold_logp_per_token": -2.0025746822357178,
+        "prediction": "John Dingell.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2486",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -3.8161680698394775,
+        "gold_logp_per_token": -0.38161680698394773,
+        "prediction": "Planet of the Apes 2017 is a science fiction",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572906e23f37b31900477f8f",
+    "source": "squad",
+    "topic": "Kenya",
+    "arms": {
+      "stitched": {
+        "gold_logp": -11.142759323120117,
+        "gold_logp_per_token": -1.2380843692355685,
+        "prediction": "1920.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2952",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.8400254249572754,
+        "gold_logp_per_token": -0.46000635623931885,
+        "prediction": "The National Industrial Recovery Act (NIRA)",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57286b003acd2414000df9c4",
+    "source": "squad",
+    "topic": "Yuan_dynasty",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.1286139488220215,
+        "gold_logp_per_token": -1.7095379829406738,
+        "prediction": "Dadu.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2927",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -10.461904525756836,
+        "gold_logp_per_token": -1.743650754292806,
+        "prediction": "1,000",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5725d0e3271a42140099d238",
+    "source": "squad",
+    "topic": "Apollo_program",
+    "arms": {
+      "stitched": {
+        "gold_logp": -22.018766403198242,
+        "gold_logp_per_token": -2.44652960035536,
+        "prediction": "The amount of radiation.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-6",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -12.049851417541504,
+        "gold_logp_per_token": -12.049851417541504,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57274a1edd62a815002e9a9a",
+    "source": "squad",
+    "topic": "Private_school",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.167290687561035,
+        "gold_logp_per_token": -2.0836453437805176,
+        "prediction": "Article 7, paragraph 4.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-373",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -15.530259132385254,
+        "gold_logp_per_token": -3.8825647830963135,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57267ebfdd62a815002e8730",
+    "source": "squad",
+    "topic": "Geology",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.0490320920944214,
+        "gold_logp_per_token": -0.3496773640314738,
+        "prediction": "Numerical models.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1005",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.67072868347168,
+        "gold_logp_per_token": -1.334145736694336,
+        "prediction": "The New York State Senate Majority Leader is currently held by Republican John F",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572746addd62a815002e9a60",
+    "source": "squad",
+    "topic": "Private_school",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.879652500152588,
+        "gold_logp_per_token": -2.879652500152588,
+        "prediction": "Tuition fees.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-994",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.50971794128418,
+        "gold_logp_per_token": -1.501943588256836,
+        "prediction": "Martial law in the Philippines ended on January 25, 1",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "56e200e4cd28a01900c67c15",
+    "source": "squad",
+    "topic": "Computational_complexity_theory",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.6123151779174805,
+        "gold_logp_per_token": -2.3061575889587402,
+        "prediction": "The most influential researcher among those grappling with the deficit of work surrounding the",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2805",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.919665336608887,
+        "gold_logp_per_token": -4.459832668304443,
+        "prediction": "The Book of Revelation is the last book in the New Testament.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5705fd8475f01819005e7843",
+    "source": "squad",
+    "topic": "Southern_California",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.7650662660598755,
+        "gold_logp_per_token": -0.5883554220199585,
+        "prediction": "San Gabriel Mountains, San Bernardino Mountains, Santa Ana Mountains, Santa Sus",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2095",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -23.184734344482422,
+        "gold_logp_per_token": -3.3121049063546315,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572921646aef051400154a7a",
+    "source": "squad",
+    "topic": "Kenya",
+    "arms": {
+      "stitched": {
+        "gold_logp": -28.908527374267578,
+        "gold_logp_per_token": -4.818087895711263,
+        "prediction": "Kenya.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2418",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -10.494660377502441,
+        "gold_logp_per_token": -2.6236650943756104,
+        "prediction": "Muhammad Ali Pasha",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "56de3cd0cffd8e1900b4b6bf",
+    "source": "squad",
+    "topic": "Normans",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.113754153251648,
+        "gold_logp_per_token": -1.113754153251648,
+        "prediction": "Norman",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1890",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -15.538710594177246,
+        "gold_logp_per_token": -1.5538710594177245,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572669a9dd62a815002e8419",
+    "source": "squad",
+    "topic": "Geology",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.32767105102539,
+        "gold_logp_per_token": -8.32767105102539,
+        "prediction": "Fossils.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2077",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -11.157209396362305,
+        "gold_logp_per_token": -5.578604698181152,
+        "prediction": "The first non-native settlers in the United States were the Spanish, who",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5705eccb52bb8914006896b9",
+    "source": "squad",
+    "topic": "Southern_California",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.500788688659668,
+        "gold_logp_per_token": -4.500788688659668,
+        "prediction": "The beaches.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3103",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.706647872924805,
+        "gold_logp_per_token": -1.541329574584961,
+        "prediction": "Orozco is a Basque surname.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5725c743ec44d21400f3d54b",
+    "source": "squad",
+    "topic": "European_Union_law",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.405601501464844,
+        "gold_logp_per_token": -5.405601501464844,
+        "prediction": "The members of the European Parliament are elected by the citizens of the European",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1316",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -22.419696807861328,
+        "gold_logp_per_token": -5.604924201965332,
+        "prediction": "The most sacks in college football history is 100.5",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572667e2f1498d1400e8de94",
+    "source": "squad",
+    "topic": "Geology",
+    "arms": {
+      "stitched": {
+        "gold_logp": -10.251243591308594,
+        "gold_logp_per_token": -10.251243591308594,
+        "prediction": "Fossils.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2314",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.958704710006714,
+        "gold_logp_per_token": -1.479352355003357,
+        "prediction": "Florida",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5725c57a89a1e219009abe61",
+    "source": "squad",
+    "topic": "Ctenophora",
+    "arms": {
+      "stitched": {
+        "gold_logp": -15.818607330322266,
+        "gold_logp_per_token": -3.163721466064453,
+        "prediction": "Ctenophora",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1103",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -11.822765350341797,
+        "gold_logp_per_token": -3.9409217834472656,
+        "prediction": "Jos\u00e9 Mart\u00ed",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "57114f0050c2381900b54a67",
+    "source": "squad",
+    "topic": "Steam_engine",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.8116939067840576,
+        "gold_logp_per_token": -0.6038979689280192,
+        "prediction": "The Stanley Steamer.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1521",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -9.562422752380371,
+        "gold_logp_per_token": -0.9562422752380371,
+        "prediction": "The new season of Chicago PD is expected to premiere in the fall of",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5709686c200fba1400367f7b",
+    "source": "squad",
+    "topic": "Sky_(United_Kingdom)",
+    "arms": {
+      "stitched": {
+        "gold_logp": -11.627110481262207,
+        "gold_logp_per_token": -1.1627110481262206,
+        "prediction": "1,000,000",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-731",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -16.43067741394043,
+        "gold_logp_per_token": -5.476892471313477,
+        "prediction": "The human skeleton has several functions, including providing support and structure to the",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57264d9edd62a815002e8101",
+    "source": "squad",
+    "topic": "1973_oil_crisis",
+    "arms": {
+      "stitched": {
+        "gold_logp": -25.075424194335938,
+        "gold_logp_per_token": -2.5075424194335936,
+        "prediction": "10%",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1318",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.900031089782715,
+        "gold_logp_per_token": -3.9500155448913574,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57288428ff5b5019007da291",
+    "source": "squad",
+    "topic": "Yuan_dynasty",
+    "arms": {
+      "stitched": {
+        "gold_logp": -16.020395278930664,
+        "gold_logp_per_token": -16.020395278930664,
+        "prediction": "A place where people lived.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2033",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -16.344768524169922,
+        "gold_logp_per_token": -2.0430960655212402,
+        "prediction": "1980.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5730d77ef6cb411900e244dd",
+    "source": "squad",
+    "topic": "United_Methodist_Church",
+    "arms": {
+      "stitched": {
+        "gold_logp": -30.18646812438965,
+        "gold_logp_per_token": -4.312352589198521,
+        "prediction": "Professing members are those who have been baptized and have made a public",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3130",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.724639892578125,
+        "gold_logp_per_token": -1.744927978515625,
+        "prediction": "The Angel of the North was built in 1998.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "571144d1a58dae1900cd6d71",
+    "source": "squad",
+    "topic": "Steam_engine",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.061949729919434,
+        "gold_logp_per_token": -4.061949729919434,
+        "prediction": "Electric heating element.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-442",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -3.1522393226623535,
+        "gold_logp_per_token": -0.7880598306655884,
+        "prediction": "Marley and Me is the correct title.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5705f13d52bb8914006896f2",
+    "source": "squad",
+    "topic": "Southern_California",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.1890106201171875,
+        "gold_logp_per_token": -1.0378021240234374,
+        "prediction": "1980",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1849",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -10.24013614654541,
+        "gold_logp_per_token": -3.4133787155151367,
+        "prediction": "Taylor Hayes was played by Rebecca Budig from 1993",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57269aa65951b619008f77ab",
+    "source": "squad",
+    "topic": "European_Union_law",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.360780715942383,
+        "gold_logp_per_token": -3.1803903579711914,
+        "prediction": "European Union law",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2492",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.461007595062256,
+        "gold_logp_per_token": -6.461007595062256,
+        "prediction": "The Dust Bowl was a period of severe dust storms that greatly damaged the",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572818f54b864d190016446f",
+    "source": "squad",
+    "topic": "Civil_disobedience",
+    "arms": {
+      "stitched": {
+        "gold_logp": -20.51670265197754,
+        "gold_logp_per_token": -1.5782078963059645,
+        "prediction": "Exodus",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-50",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.485315322875977,
+        "gold_logp_per_token": -2.121328830718994,
+        "prediction": "Veronica is a female given name of Latin origin. It means \"true",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "56de0e25cffd8e1900b4b59b",
+    "source": "squad",
+    "topic": "Normans",
+    "arms": {
+      "stitched": {
+        "gold_logp": -0.1724693477153778,
+        "gold_logp_per_token": -0.03449386954307556,
+        "prediction": "1130.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-242",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -11.703069686889648,
+        "gold_logp_per_token": -2.925767421722412,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "570d26efb3d812140066d492",
+    "source": "squad",
+    "topic": "Victoria_(Australia)",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.350244045257568,
+        "gold_logp_per_token": -2.175122022628784,
+        "prediction": "4 years.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3408",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -11.909913063049316,
+        "gold_logp_per_token": -1.9849855105082195,
+        "prediction": "1,200",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "56e20a3ae3433e140042324e",
+    "source": "squad",
+    "topic": "Computational_complexity_theory",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.5400028228759766,
+        "gold_logp_per_token": -0.5133342742919922,
+        "prediction": "21.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-679",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -3.0030393600463867,
+        "gold_logp_per_token": -1.5015196800231934,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572810ec2ca10214002d9d06",
+    "source": "squad",
+    "topic": "Jacksonville,_Florida",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.22434663772583,
+        "gold_logp_per_token": -1.0560866594314575,
+        "prediction": "Seven Years' War.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2885",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.237778186798096,
+        "gold_logp_per_token": -3.118889093399048,
+        "prediction": "Tom Brady",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "5728e3c33acd2414000e0132",
+    "source": "squad",
+    "topic": "Civil_disobedience",
+    "arms": {
+      "stitched": {
+        "gold_logp": -28.330427169799805,
+        "gold_logp_per_token": -4.721737861633301,
+        "prediction": "To gain rights for the plebeians.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1956",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.688340902328491,
+        "gold_logp_per_token": -0.6720852255821228,
+        "prediction": "The song was written by Arthur Lee and first recorded by The Doors in",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5706074552bb8914006897d4",
+    "source": "squad",
+    "topic": "Southern_California",
+    "arms": {
+      "stitched": {
+        "gold_logp": -9.295867919921875,
+        "gold_logp_per_token": -3.0986226399739585,
+        "prediction": "Southern California.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1099",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -23.48486328125,
+        "gold_logp_per_token": -7.828287760416667,
+        "prediction": "Addison Shepherd is played by Ellen Pompeo.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57113f83b654c5140001fc2b",
+    "source": "squad",
+    "topic": "Steam_engine",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.317310333251953,
+        "gold_logp_per_token": -6.317310333251953,
+        "prediction": "Marine engineering.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-829",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.519213676452637,
+        "gold_logp_per_token": -2.129803419113159,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57097c8fed30961900e841f4",
+    "source": "squad",
+    "topic": "Sky_(United_Kingdom)",
+    "arms": {
+      "stitched": {
+        "gold_logp": -22.688447952270508,
+        "gold_logp_per_token": -11.344223976135254,
+        "prediction": "a subscription to BSkyB was a subscription to Sky.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2009",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.768991470336914,
+        "gold_logp_per_token": -6.768991470336914,
+        "prediction": "The Lion King started on Broadway on November 13, 1",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "570d4606b3d812140066d61a",
+    "source": "squad",
+    "topic": "Victoria_(Australia)",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.7635817527771,
+        "gold_logp_per_token": -1.9211939175923665,
+        "prediction": "2,200,000.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2561",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.972795009613037,
+        "gold_logp_per_token": -1.9931987524032593,
+        "prediction": "The subcutaneous layer of the skin is the layer of fat beneath",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "570611c475f01819005e793c",
+    "source": "squad",
+    "topic": "Southern_California",
+    "arms": {
+      "stitched": {
+        "gold_logp": -0.89060378074646,
+        "gold_logp_per_token": -0.222650945186615,
+        "prediction": "Port of Los Angeles",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1542",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -10.42566967010498,
+        "gold_logp_per_token": -1.1584077411227756,
+        "prediction": "American Idol ended its original run in 2016.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57264f18f1498d1400e8dbb1",
+    "source": "squad",
+    "topic": "Black_Death",
+    "arms": {
+      "stitched": {
+        "gold_logp": -27.710147857666016,
+        "gold_logp_per_token": -2.3091789881388345,
+        "prediction": "The first variant of y. pestis entered Europe in the 1",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3260",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.630011558532715,
+        "gold_logp_per_token": -1.876670519510905,
+        "prediction": "Aristotle",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572684365951b619008f7541",
+    "source": "squad",
+    "topic": "Ctenophora",
+    "arms": {
+      "stitched": {
+        "gold_logp": -22.815750122070312,
+        "gold_logp_per_token": -3.8026250203450522,
+        "prediction": "1 year.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1679",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -11.932158470153809,
+        "gold_logp_per_token": -1.1932158470153809,
+        "prediction": "Star Trek: Discovery is currently available to stream on CBS All Access.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57280fd3ff5b5019007d9c29",
+    "source": "squad",
+    "topic": "Jacksonville,_Florida",
+    "arms": {
+      "stitched": {
+        "gold_logp": -0.7946382761001587,
+        "gold_logp_per_token": -0.26487942536671955,
+        "prediction": "San Mateo.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2755",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -3.0060272216796875,
+        "gold_logp_per_token": -1.0020090738932292,
+        "prediction": "23rd",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57114aceb654c5140001fc47",
+    "source": "squad",
+    "topic": "Steam_engine",
+    "arms": {
+      "stitched": {
+        "gold_logp": -10.748452186584473,
+        "gold_logp_per_token": -2.1496904373168944,
+        "prediction": "Uniflow engine.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1274",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.549721717834473,
+        "gold_logp_per_token": -4.274860858917236,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57286d7d4b864d19001649e0",
+    "source": "squad",
+    "topic": "University_of_Chicago",
+    "arms": {
+      "stitched": {
+        "gold_logp": -0.6135218739509583,
+        "gold_logp_per_token": -0.3067609369754791,
+        "prediction": "Philip Glass.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3257",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.335173606872559,
+        "gold_logp_per_token": -2.111724535624186,
+        "prediction": "The Indian myna bird is native to the Indian subcontinent.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5737a4511c456719005744e0",
+    "source": "squad",
+    "topic": "Force",
+    "arms": {
+      "stitched": {
+        "gold_logp": -12.72674560546875,
+        "gold_logp_per_token": -4.24224853515625,
+        "prediction": "The mass of the body.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3233",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.350347518920898,
+        "gold_logp_per_token": -2.175173759460449,
+        "prediction": "The ductus arteriosus closes within 24 hours after birth",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57113639a58dae1900cd6d1b",
+    "source": "squad",
+    "topic": "Steam_engine",
+    "arms": {
+      "stitched": {
+        "gold_logp": -9.605499267578125,
+        "gold_logp_per_token": -3.2018330891927085,
+        "prediction": "Marine steam engines.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-623",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -11.89345645904541,
+        "gold_logp_per_token": -1.189345645904541,
+        "prediction": "The military plane crashed in Mississippi on March 10, 2",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57308f6b8ab72b1400f9c583",
+    "source": "squad",
+    "topic": "Imperialism",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.77924108505249,
+        "gold_logp_per_token": -2.889620542526245,
+        "prediction": "The \"white man's burden\"",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1485",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -18.988338470458984,
+        "gold_logp_per_token": -4.747084617614746,
+        "prediction": "Matthew Lillard",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "56e1b754cd28a01900c67abc",
+    "source": "squad",
+    "topic": "Computational_complexity_theory",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.501978397369385,
+        "gold_logp_per_token": -3.7509891986846924,
+        "prediction": "Resource",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2016",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -11.334800720214844,
+        "gold_logp_per_token": -2.833700180053711,
+        "prediction": "The voice of the gorilla in the movie Sing is provided by actor",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57283f014b864d19001647e8",
+    "source": "squad",
+    "topic": "University_of_Chicago",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.3229475021362305,
+        "gold_logp_per_token": -1.464589500427246,
+        "prediction": "American Baptist Association.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3112",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -16.1124324798584,
+        "gold_logp_per_token": -2.3017760685511996,
+        "prediction": "The theme tune to Mum on BBC2 is sung by the band The",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "571166352419e314009555f4",
+    "source": "squad",
+    "topic": "Steam_engine",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.500766277313232,
+        "gold_logp_per_token": -1.625191569328308,
+        "prediction": "Steam turbine.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1979",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -11.974319458007812,
+        "gold_logp_per_token": -3.9914398193359375,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57269016708984140094ca42",
+    "source": "squad",
+    "topic": "Ctenophora",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.833423376083374,
+        "gold_logp_per_token": -0.944474458694458,
+        "prediction": "Ctenophora.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-664",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.662389755249023,
+        "gold_logp_per_token": -0.9437316258748373,
+        "prediction": "15.1%",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5726db5add62a815002e92d6",
+    "source": "squad",
+    "topic": "Pharmacy",
+    "arms": {
+      "stitched": {
+        "gold_logp": -0.3231143653392792,
+        "gold_logp_per_token": -0.0807785913348198,
+        "prediction": "De Materia Medica.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1619",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.943051815032959,
+        "gold_logp_per_token": -0.6476839383443197,
+        "prediction": "Paul Baumer",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "57294279af94a219006aa20a",
+    "source": "squad",
+    "topic": "Intergovernmental_Panel_on_Climate_Change",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.584489107131958,
+        "gold_logp_per_token": -0.792244553565979,
+        "prediction": "S. Fred Singer.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2832",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.745128631591797,
+        "gold_logp_per_token": -0.5490257263183593,
+        "prediction": "The last God of War game was released in 2018",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572826634b864d19001645bf",
+    "source": "squad",
+    "topic": "Jacksonville,_Florida",
+    "arms": {
+      "stitched": {
+        "gold_logp": -0.5351641774177551,
+        "gold_logp_per_token": -0.06689552217721939,
+        "prediction": "821,784.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-158",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.241083145141602,
+        "gold_logp_per_token": -1.3102707862854004,
+        "prediction": "The baby elephant in the Jungle Book is named Hathi.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5729f0db6aef051400155126",
+    "source": "squad",
+    "topic": "Amazon_rainforest",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.2396663427352905,
+        "gold_logp_per_token": -0.2479332685470581,
+        "prediction": "2.5 million",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1145",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -9.798088073730469,
+        "gold_logp_per_token": -9.798088073730469,
+        "prediction": "There are over 10,000 different kinds of Pok\u00e9mon",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57274e145951b619008f87eb",
+    "source": "squad",
+    "topic": "Private_school",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.258497714996338,
+        "gold_logp_per_token": -1.129248857498169,
+        "prediction": "Hindi",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1149",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.5914638042449951,
+        "gold_logp_per_token": -0.7957319021224976,
+        "prediction": "John Roberts",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "57280fd3ff5b5019007d9c2a",
+    "source": "squad",
+    "topic": "Jacksonville,_Florida",
+    "arms": {
+      "stitched": {
+        "gold_logp": -0.6123632192611694,
+        "gold_logp_per_token": -0.3061816096305847,
+        "prediction": "Fort Caroline.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1672",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.141707420349121,
+        "gold_logp_per_token": -0.5708537101745605,
+        "prediction": "Tim Allen",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "57293ca73f37b3190047815e",
+    "source": "squad",
+    "topic": "Intergovernmental_Panel_on_Climate_Change",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.384173393249512,
+        "gold_logp_per_token": -1.596043348312378,
+        "prediction": "The IPCC's Deputy Secretary is funded by the United Nations.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-44",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.414604187011719,
+        "gold_logp_per_token": -0.8829208374023437,
+        "prediction": "2009",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5728742cff5b5019007da246",
+    "source": "squad",
+    "topic": "University_of_Chicago",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.688679814338684,
+        "gold_logp_per_token": -0.422169953584671,
+        "prediction": "John A. Wilson.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3605",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -18.6829891204834,
+        "gold_logp_per_token": -1.8682989120483398,
+        "prediction": "The currency in Paraguay is the Guaran\u00ed (PYG).",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572677e7708984140094c724",
+    "source": "squad",
+    "topic": "Geology",
+    "arms": {
+      "stitched": {
+        "gold_logp": -10.716256141662598,
+        "gold_logp_per_token": -1.7860426902770996,
+        "prediction": "The study of rock layers.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2588",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.165457248687744,
+        "gold_logp_per_token": -0.895682156085968,
+        "prediction": "Carl Linnaeus",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57273e50dd62a815002e9a03",
+    "source": "squad",
+    "topic": "Construction",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.6473841667175293,
+        "gold_logp_per_token": -0.8236920833587646,
+        "prediction": "The Engineering News-Record (ENR) Top 400",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3434",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.789585113525391,
+        "gold_logp_per_token": -1.6973962783813477,
+        "prediction": "The first black person to register to vote in the United States was likely",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "56e1b00ce3433e140042309f",
+    "source": "squad",
+    "topic": "Computational_complexity_theory",
+    "arms": {
+      "stitched": {
+        "gold_logp": -11.0735445022583,
+        "gold_logp_per_token": -3.691181500752767,
+        "prediction": "The number of states and the size of the alphabet.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-465",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -10.01898193359375,
+        "gold_logp_per_token": -1.669830322265625,
+        "prediction": "1955",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57265526708984140094c2bd",
+    "source": "squad",
+    "topic": "1973_oil_crisis",
+    "arms": {
+      "stitched": {
+        "gold_logp": -10.673672676086426,
+        "gold_logp_per_token": -3.5578908920288086,
+        "prediction": "Iraq",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-73",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -11.49918270111084,
+        "gold_logp_per_token": -5.74959135055542,
+        "prediction": "The theme song for the TV show Cops is \"Cops\"",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "56e1aba0e3433e1400423095",
+    "source": "squad",
+    "topic": "Computational_complexity_theory",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.601724147796631,
+        "gold_logp_per_token": -3.3008620738983154,
+        "prediction": "A computer.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-770",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.2504138946533203,
+        "gold_logp_per_token": -0.6252069473266602,
+        "prediction": "7",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "5726431aec44d21400f3dd15",
+    "source": "squad",
+    "topic": "Packet_switching",
+    "arms": {
+      "stitched": {
+        "gold_logp": -36.28221893310547,
+        "gold_logp_per_token": -4.031357659233941,
+        "prediction": "By dialing a local number.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2893",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.280448913574219,
+        "gold_logp_per_token": -1.3800748189290364,
+        "prediction": "The NFL started playing in London in 2007.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5727490bdd62a815002e9a82",
+    "source": "squad",
+    "topic": "Private_school",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.24981164932251,
+        "gold_logp_per_token": -7.24981164932251,
+        "prediction": "The power to expel students.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2417",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.4313390254974365,
+        "gold_logp_per_token": -0.35783475637435913,
+        "prediction": "William Randolph Hearst",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "57096b66200fba1400367fa7",
+    "source": "squad",
+    "topic": "Sky_(United_Kingdom)",
+    "arms": {
+      "stitched": {
+        "gold_logp": -10.814838409423828,
+        "gold_logp_per_token": -1.3518548011779785,
+        "prediction": "2002",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-148",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.931807041168213,
+        "gold_logp_per_token": -0.7329517602920532,
+        "prediction": "The Dewey Decimal Classification (DDC) was created by Melvil",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57293d6d1d046914007791b7",
+    "source": "squad",
+    "topic": "Intergovernmental_Panel_on_Climate_Change",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.400274276733398,
+        "gold_logp_per_token": -4.400274276733398,
+        "prediction": "2",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-608",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.03958511352539,
+        "gold_logp_per_token": -2.6798617045084634,
+        "prediction": "The evil eye is called \"mati\" in Greek.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5730a951069b531400832215",
+    "source": "squad",
+    "topic": "Imperialism",
+    "arms": {
+      "stitched": {
+        "gold_logp": -15.319985389709473,
+        "gold_logp_per_token": -3.829996347427368,
+        "prediction": "France had a more centralized and direct approach to managing its colonies, while",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-123",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -12.913037300109863,
+        "gold_logp_per_token": -4.304345766703288,
+        "prediction": "The 2023 Citrus Bowl was held on January",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5728349dff5b5019007d9eff",
+    "source": "squad",
+    "topic": "Amazon_rainforest",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.3862121105194092,
+        "gold_logp_per_token": -0.3465530276298523,
+        "prediction": "Amazon rainforest.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1118",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.646319389343262,
+        "gold_logp_per_token": -2.1615798473358154,
+        "prediction": "11",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5726eb4b5951b619008f826b",
+    "source": "squad",
+    "topic": "Pharmacy",
+    "arms": {
+      "stitched": {
+        "gold_logp": -11.739520072937012,
+        "gold_logp_per_token": -1.4674400091171265,
+        "prediction": "In the 1990s.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1862",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -10.60487174987793,
+        "gold_logp_per_token": -2.6512179374694824,
+        "prediction": "Johnny Cash",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5737958b1c456719005744c4",
+    "source": "squad",
+    "topic": "Force",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.2056427001953125,
+        "gold_logp_per_token": -1.4411285400390625,
+        "prediction": "Electromagnetism.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1901",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.2245309352874756,
+        "gold_logp_per_token": -0.7415103117624918,
+        "prediction": "The oldest known civilization is the Sumerian civilization, which emerged in",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572663a9f1498d1400e8ddf4",
+    "source": "squad",
+    "topic": "Geology",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.277806282043457,
+        "gold_logp_per_token": -1.7592687606811523,
+        "prediction": "The timeline of the Earth's history.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3513",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -12.665007591247559,
+        "gold_logp_per_token": -1.8092867987496513,
+        "prediction": "1892",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "570d29c2b3d812140066d4bd",
+    "source": "squad",
+    "topic": "Victoria_(Australia)",
+    "arms": {
+      "stitched": {
+        "gold_logp": -3.4619405269622803,
+        "gold_logp_per_token": -0.5769900878270467,
+        "prediction": "50.4%.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1090",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.945348739624023,
+        "gold_logp_per_token": -6.945348739624023,
+        "prediction": "The source of information for account receivables is the sales invoice.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57309446396df919000961bb",
+    "source": "squad",
+    "topic": "Imperialism",
+    "arms": {
+      "stitched": {
+        "gold_logp": -10.100104331970215,
+        "gold_logp_per_token": -1.2625130414962769,
+        "prediction": "1945.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1729",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.823966979980469,
+        "gold_logp_per_token": -1.7647933959960938,
+        "prediction": "Uruguay is located along the Atlantic Ocean.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5726e3c4dd62a815002e9407",
+    "source": "squad",
+    "topic": "Pharmacy",
+    "arms": {
+      "stitched": {
+        "gold_logp": -28.932771682739258,
+        "gold_logp_per_token": -4.822128613789876,
+        "prediction": "Clinical pharmacists often participate in the development of new drugs.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3081",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.8135039806365967,
+        "gold_logp_per_token": -0.5627007961273194,
+        "prediction": "1937",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "56de49a8cffd8e1900b4b7a9",
+    "source": "squad",
+    "topic": "Normans",
+    "arms": {
+      "stitched": {
+        "gold_logp": -21.677473068237305,
+        "gold_logp_per_token": -3.612912178039551,
+        "prediction": "The Normans",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2220",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.971833229064941,
+        "gold_logp_per_token": -7.971833229064941,
+        "prediction": "The surname Roberts is of English origin, and it is derived from the",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572847ff3acd2414000df869",
+    "source": "squad",
+    "topic": "University_of_Chicago",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.31588888168335,
+        "gold_logp_per_token": -1.0631777763366699,
+        "prediction": "1967",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1741",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.677545547485352,
+        "gold_logp_per_token": -2.5591818491617837,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572849b4ff5b5019007da0f6",
+    "source": "squad",
+    "topic": "University_of_Chicago",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.506856441497803,
+        "gold_logp_per_token": -1.8767141103744507,
+        "prediction": "Warren Buffett",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-279",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.696247100830078,
+        "gold_logp_per_token": -1.1392494201660157,
+        "prediction": "Crown Plaza Hotel in Chicago, Illinois is owned by the Crown Plaza Hotel",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5725c69738643c19005accb9",
+    "source": "squad",
+    "topic": "Ctenophora",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.461216926574707,
+        "gold_logp_per_token": -0.8922433853149414,
+        "prediction": "Beroe eats other ctenophores.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-245",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -11.842987060546875,
+        "gold_logp_per_token": -1.9738311767578125,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5728223cff5b5019007d9dc7",
+    "source": "squad",
+    "topic": "Jacksonville,_Florida",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.513107299804688,
+        "gold_logp_per_token": -4.256553649902344,
+        "prediction": "The Gulf Stream.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2005",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.689664840698242,
+        "gold_logp_per_token": -2.5632216135660806,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572759dbdd62a815002e9b94",
+    "source": "squad",
+    "topic": "Private_school",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.188828468322754,
+        "gold_logp_per_token": -0.5984040669032505,
+        "prediction": "$20,000",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-689",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.645142078399658,
+        "gold_logp_per_token": -2.645142078399658,
+        "prediction": "The Spanish Steps are located in Rome, Italy.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57096f37200fba1400367fe7",
+    "source": "squad",
+    "topic": "Sky_(United_Kingdom)",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.336108207702637,
+        "gold_logp_per_token": -5.336108207702637,
+        "prediction": "Yes.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1997",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.528282642364502,
+        "gold_logp_per_token": -1.509427547454834,
+        "prediction": "The movie A Walk Among the Tombstones was filmed in New York City",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572750df5951b619008f8830",
+    "source": "squad",
+    "topic": "Private_school",
+    "arms": {
+      "stitched": {
+        "gold_logp": -20.030845642089844,
+        "gold_logp_per_token": -5.007711410522461,
+        "prediction": "10,000",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-337",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -20.987730026245117,
+        "gold_logp_per_token": -2.6234662532806396,
+        "prediction": "1594",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5727526cdd62a815002e9b10",
+    "source": "squad",
+    "topic": "Construction",
+    "arms": {
+      "stitched": {
+        "gold_logp": -15.198142051696777,
+        "gold_logp_per_token": -2.1711631502423967,
+        "prediction": "A public-private partnership (PPP) is a form of cooperation between a",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1176",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -29.765411376953125,
+        "gold_logp_per_token": -7.441352844238281,
+        "prediction": "The first home video security system was invented by a company called \"V",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5727cebc2ca10214002d96f3",
+    "source": "squad",
+    "topic": "Harvard_University",
+    "arms": {
+      "stitched": {
+        "gold_logp": -0.9865918159484863,
+        "gold_logp_per_token": -0.19731836318969725,
+        "prediction": "1875.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-827",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -12.55562973022461,
+        "gold_logp_per_token": -6.277814865112305,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "56dddf4066d3e219004dad60",
+    "source": "squad",
+    "topic": "Normans",
+    "arms": {
+      "stitched": {
+        "gold_logp": -3.594020366668701,
+        "gold_logp_per_token": -1.7970101833343506,
+        "prediction": "Rollo",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3144",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.909152030944824,
+        "gold_logp_per_token": -1.1298788615635462,
+        "prediction": "In the 1970s, aluminum wiring was used in",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "56e1ec83cd28a01900c67c0e",
+    "source": "squad",
+    "topic": "Computational_complexity_theory",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.155086994171143,
+        "gold_logp_per_token": -1.4310173988342285,
+        "prediction": "The most well-known algorithm associated with the integer factorization problem is the",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-706",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.7418999671936035,
+        "gold_logp_per_token": -5.7418999671936035,
+        "prediction": "The United States has the highest corporate tax rate in the world.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5725e1c4271a42140099d2da",
+    "source": "squad",
+    "topic": "Fresno,_California",
+    "arms": {
+      "stitched": {
+        "gold_logp": -0.4238603711128235,
+        "gold_logp_per_token": -0.4238603711128235,
+        "prediction": "Fresno, California.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2331",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.0271732807159424,
+        "gold_logp_per_token": -0.40543465614318847,
+        "prediction": "2003",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "5727c3b02ca10214002d95bc",
+    "source": "squad",
+    "topic": "Harvard_University",
+    "arms": {
+      "stitched": {
+        "gold_logp": -13.697333335876465,
+        "gold_logp_per_token": -1.3697333335876465,
+        "prediction": "John Calvin",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2300",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.26675796508789,
+        "gold_logp_per_token": -4.133378982543945,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5725fb8138643c19005acf43",
+    "source": "squad",
+    "topic": "Fresno,_California",
+    "arms": {
+      "stitched": {
+        "gold_logp": -3.6245789527893066,
+        "gold_logp_per_token": -1.8122894763946533,
+        "prediction": "KFSN-TV.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-263",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.635422229766846,
+        "gold_logp_per_token": -3.817711114883423,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5737804dc3c5551400e51f13",
+    "source": "squad",
+    "topic": "Force",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.752054214477539,
+        "gold_logp_per_token": -1.1880135536193848,
+        "prediction": "The Pauli exclusion principle.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3583",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -21.343734741210938,
+        "gold_logp_per_token": -2.1343734741210936,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5733d7cbd058e614000b63ac",
+    "source": "squad",
+    "topic": "French_and_Indian_War",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.63422679901123,
+        "gold_logp_per_token": -0.9593585332234701,
+        "prediction": "Mi'kmaq, Maliseet, Passamaquoddy",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3274",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.420804023742676,
+        "gold_logp_per_token": -0.806934674580892,
+        "prediction": "28 bytes",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5730bdfe396df9190009630e",
+    "source": "squad",
+    "topic": "United_Methodist_Church",
+    "arms": {
+      "stitched": {
+        "gold_logp": -13.390329360961914,
+        "gold_logp_per_token": -1.3390329360961915,
+        "prediction": "The Task Force on Sexual Harassment and Abuse.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-54",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -14.490705490112305,
+        "gold_logp_per_token": -3.622676372528076,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5725dd7d89a1e219009abfea",
+    "source": "squad",
+    "topic": "Fresno,_California",
+    "arms": {
+      "stitched": {
+        "gold_logp": -0.6111748814582825,
+        "gold_logp_per_token": -0.30558744072914124,
+        "prediction": "Tower Theatre.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3280",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.57805061340332,
+        "gold_logp_per_token": -3.28902530670166,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5727aec03acd2414000de992",
+    "source": "squad",
+    "topic": "Harvard_University",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.218151569366455,
+        "gold_logp_per_token": -0.7030252615610758,
+        "prediction": "$39.2 billion.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1889",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -3.6752638816833496,
+        "gold_logp_per_token": -1.2250879605611165,
+        "prediction": "A 100-sided polygon is called a hectogon,",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5727cb4b2ca10214002d9677",
+    "source": "squad",
+    "topic": "Jacksonville,_Florida",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.9100708961486816,
+        "gold_logp_per_token": -0.5820141792297363,
+        "prediction": "340 miles.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2498",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.9275753498077393,
+        "gold_logp_per_token": -1.4637876749038696,
+        "prediction": "Sol",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572940246aef051400154bef",
+    "source": "squad",
+    "topic": "Intergovernmental_Panel_on_Climate_Change",
+    "arms": {
+      "stitched": {
+        "gold_logp": -14.34592056274414,
+        "gold_logp_per_token": -1.434592056274414,
+        "prediction": "IPCC is assigned tasks by the United Nations General Assembly and the UN Economic",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1362",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -13.301197052001953,
+        "gold_logp_per_token": -4.433732350667317,
+        "prediction": "The five prohibitions of Yom Kippur are:",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5730aaa88ab72b1400f9c64e",
+    "source": "squad",
+    "topic": "United_Methodist_Church",
+    "arms": {
+      "stitched": {
+        "gold_logp": -20.94757080078125,
+        "gold_logp_per_token": -4.18951416015625,
+        "prediction": "Wesley was compelled to break with standard practice and ordain two of his",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1525",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -15.291890144348145,
+        "gold_logp_per_token": -3.822972536087036,
+        "prediction": "Tammy was married to Todd, a former NBA player.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57097d63ed30961900e841fd",
+    "source": "squad",
+    "topic": "Sky_(United_Kingdom)",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.5314106941223145,
+        "gold_logp_per_token": -5.5314106941223145,
+        "prediction": "Yes.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2257",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -14.842331886291504,
+        "gold_logp_per_token": -4.947443962097168,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572665ff708984140094c4c3",
+    "source": "squad",
+    "topic": "Geology",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.950035572052002,
+        "gold_logp_per_token": -0.42143365315028597,
+        "prediction": "Principle of cross-cutting relationships.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-368",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -12.091379165649414,
+        "gold_logp_per_token": -2.015229860941569,
+        "prediction": "10,000",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5730b54c069b53140083228f",
+    "source": "squad",
+    "topic": "United_Methodist_Church",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.5204381942749023,
+        "gold_logp_per_token": -0.2800486882527669,
+        "prediction": "Matthew 5:38-42",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3170",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -3.4102485179901123,
+        "gold_logp_per_token": -3.4102485179901123,
+        "prediction": "The Congress of Vienna (1814-1815",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57379a4b1c456719005744d0",
+    "source": "squad",
+    "topic": "Force",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.651769638061523,
+        "gold_logp_per_token": -8.651769638061523,
+        "prediction": "The force that causes rigid strength in structures is called the \"force of",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-431",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.132476329803467,
+        "gold_logp_per_token": -4.132476329803467,
+        "prediction": "3",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5733f7b9d058e614000b66ac",
+    "source": "squad",
+    "topic": "French_and_Indian_War",
+    "arms": {
+      "stitched": {
+        "gold_logp": -9.324593544006348,
+        "gold_logp_per_token": -3.1081978480021157,
+        "prediction": "1,000 men.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2373",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.980849266052246,
+        "gold_logp_per_token": -0.7980849266052246,
+        "prediction": "Breakfast Club was released on February 15, 198",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5726701add62a815002e84c8",
+    "source": "squad",
+    "topic": "Geology",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.00374698638916,
+        "gold_logp_per_token": -2.00187349319458,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2166",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.536576271057129,
+        "gold_logp_per_token": -2.8455254236857095,
+        "prediction": "Arsenal have won the Champions League once, in 2006",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5725c071271a42140099d12b",
+    "source": "squad",
+    "topic": "Amazon_rainforest",
+    "arms": {
+      "stitched": {
+        "gold_logp": -31.18904685974121,
+        "gold_logp_per_token": -3.118904685974121,
+        "prediction": "Atlantic Ocean.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2955",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -0.9533035755157471,
+        "gold_logp_per_token": -0.317767858505249,
+        "prediction": "Rocinante",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "57265ceddd62a815002e82ba",
+    "source": "squad",
+    "topic": "1973_oil_crisis",
+    "arms": {
+      "stitched": {
+        "gold_logp": -11.52645206451416,
+        "gold_logp_per_token": -5.76322603225708,
+        "prediction": "1973 oil crisis",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1415",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.504977226257324,
+        "gold_logp_per_token": -2.8349924087524414,
+        "prediction": "The judges on Dancing with the Stars 2014 were Bruno",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57273cca708984140094db33",
+    "source": "squad",
+    "topic": "Construction",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.776784420013428,
+        "gold_logp_per_token": -2.388392210006714,
+        "prediction": "The general contractor.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-939",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.010377883911133,
+        "gold_logp_per_token": -1.0020755767822265,
+        "prediction": "Villanova won the 2016 NCAA Men's Basketball Championship",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57274971708984140094dbbc",
+    "source": "squad",
+    "topic": "Private_school",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.7077326774597168,
+        "gold_logp_per_token": -1.7077326774597168,
+        "prediction": "Roman Catholic",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1773",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.589580059051514,
+        "gold_logp_per_token": -0.7321755621168349,
+        "prediction": "France and Belgium invaded the Ruhr in 1923.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5727afa82ca10214002d93c4",
+    "source": "squad",
+    "topic": "Harvard_University",
+    "arms": {
+      "stitched": {
+        "gold_logp": -0.36096325516700745,
+        "gold_logp_per_token": -0.07219265103340149,
+        "prediction": "1638",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2115",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.897250175476074,
+        "gold_logp_per_token": -2.6324167251586914,
+        "prediction": "Russia",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "570d26efb3d812140066d490",
+    "source": "squad",
+    "topic": "Victoria_(Australia)",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.797506809234619,
+        "gold_logp_per_token": -7.797506809234619,
+        "prediction": "88.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2268",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.587723731994629,
+        "gold_logp_per_token": -4.587723731994629,
+        "prediction": "New York City",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5726449f1125e71900ae192b",
+    "source": "squad",
+    "topic": "Ctenophora",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.462850570678711,
+        "gold_logp_per_token": -1.2314252853393555,
+        "prediction": "tentacles.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2569",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -3.1101744174957275,
+        "gold_logp_per_token": -0.6220348834991455,
+        "prediction": "Kentucky won the NCAA men's basketball tournament in 2012",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "570d3468b3d812140066d543",
+    "source": "squad",
+    "topic": "Victoria_(Australia)",
+    "arms": {
+      "stitched": {
+        "gold_logp": -20.009660720825195,
+        "gold_logp_per_token": -6.6698869069417315,
+        "prediction": "car",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-768",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.022757053375244,
+        "gold_logp_per_token": -0.8778446316719055,
+        "prediction": "The Battle of Badr took place in the month of Ramadan,",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572683075951b619008f7517",
+    "source": "squad",
+    "topic": "Ctenophora",
+    "arms": {
+      "stitched": {
+        "gold_logp": -3.4857029914855957,
+        "gold_logp_per_token": -3.4857029914855957,
+        "prediction": "Internal.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2769",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.411363124847412,
+        "gold_logp_per_token": -1.205681562423706,
+        "prediction": "acid rain",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "5730a97a396df9190009625c",
+    "source": "squad",
+    "topic": "United_Methodist_Church",
+    "arms": {
+      "stitched": {
+        "gold_logp": -16.81108283996582,
+        "gold_logp_per_token": -3.362216567993164,
+        "prediction": "John Wesley",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2716",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.4992315769195557,
+        "gold_logp_per_token": -0.6248078942298889,
+        "prediction": "Happy Feet",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5733e5a14776f4190066145b",
+    "source": "squad",
+    "topic": "French_and_Indian_War",
+    "arms": {
+      "stitched": {
+        "gold_logp": -3.355778455734253,
+        "gold_logp_per_token": -0.6711556911468506,
+        "prediction": "1763",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3090",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.5267133712768555,
+        "gold_logp_per_token": -1.8816783428192139,
+        "prediction": "Randy Newman",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "572632ceec44d21400f3dc2f",
+    "source": "squad",
+    "topic": "Packet_switching",
+    "arms": {
+      "stitched": {
+        "gold_logp": -22.564804077148438,
+        "gold_logp_per_token": -2.8206005096435547,
+        "prediction": "Packet switching",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1938",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.310638427734375,
+        "gold_logp_per_token": -2.103546142578125,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "56dde2fa66d3e219004dad9b",
+    "source": "squad",
+    "topic": "Normans",
+    "arms": {
+      "stitched": {
+        "gold_logp": -17.627328872680664,
+        "gold_logp_per_token": -5.875776290893555,
+        "prediction": "Wool.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1420",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -14.11868953704834,
+        "gold_logp_per_token": -2.823737907409668,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5726f36cdd62a815002e95ff",
+    "source": "squad",
+    "topic": "Pharmacy",
+    "arms": {
+      "stitched": {
+        "gold_logp": -3.9958126544952393,
+        "gold_logp_per_token": -1.331937551498413,
+        "prediction": "27.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1211",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.569822311401367,
+        "gold_logp_per_token": -3.7849111557006836,
+        "prediction": "Beijing is located in the northern part of China, on the eastern coast",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5725f190ec44d21400f3d771",
+    "source": "squad",
+    "topic": "Fresno,_California",
+    "arms": {
+      "stitched": {
+        "gold_logp": -13.70725154876709,
+        "gold_logp_per_token": -1.7134064435958862,
+        "prediction": "Fresno Fruit and Fresno Fruit.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-794",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -17.405086517333984,
+        "gold_logp_per_token": -2.9008477528889975,
+        "prediction": "in the spiral arms",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5726356938643c19005ad301",
+    "source": "squad",
+    "topic": "Packet_switching",
+    "arms": {
+      "stitched": {
+        "gold_logp": -32.331573486328125,
+        "gold_logp_per_token": -2.9392339533025567,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2576",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.247982978820801,
+        "gold_logp_per_token": -2.6239914894104004,
+        "prediction": "condensation reaction",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57265360dd62a815002e819c",
+    "source": "squad",
+    "topic": "1973_oil_crisis",
+    "arms": {
+      "stitched": {
+        "gold_logp": -14.788703918457031,
+        "gold_logp_per_token": -2.9577407836914062,
+        "prediction": "They cut off oil supplies to Japan.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-287",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.9292386770248413,
+        "gold_logp_per_token": -0.38584773540496825,
+        "prediction": "1966",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "5726378238643c19005ad313",
+    "source": "squad",
+    "topic": "Packet_switching",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.8604862689971924,
+        "gold_logp_per_token": -0.9302431344985962,
+        "prediction": "Paul Baran",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1191",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -21.183467864990234,
+        "gold_logp_per_token": -2.1183467864990235,
+        "prediction": "2018-01-09",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5726559edd62a815002e81ca",
+    "source": "squad",
+    "topic": "Black_Death",
+    "arms": {
+      "stitched": {
+        "gold_logp": -11.945575714111328,
+        "gold_logp_per_token": -1.1945575714111327,
+        "prediction": "10,000.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-531",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.617262840270996,
+        "gold_logp_per_token": -1.3234525680541993,
+        "prediction": "1964",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57264d9edd62a815002e8100",
+    "source": "squad",
+    "topic": "1973_oil_crisis",
+    "arms": {
+      "stitched": {
+        "gold_logp": -20.15593719482422,
+        "gold_logp_per_token": -3.3593228658040366,
+        "prediction": "To coordinate the economic policies of the member states.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-342",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.0922746658325195,
+        "gold_logp_per_token": -1.218454933166504,
+        "prediction": "The Golden State Warriors won the NBA Finals in 2015",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57275411dd62a815002e9b31",
+    "source": "squad",
+    "topic": "Construction",
+    "arms": {
+      "stitched": {
+        "gold_logp": -23.026517868041992,
+        "gold_logp_per_token": -7.675505956013997,
+        "prediction": "The president.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1719",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -10.291825294494629,
+        "gold_logp_per_token": -1.7153042157491047,
+        "prediction": "1997",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5728223cff5b5019007d9dc5",
+    "source": "squad",
+    "topic": "Jacksonville,_Florida",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.225153923034668,
+        "gold_logp_per_token": -2.0750513076782227,
+        "prediction": "Rain typically falls in Jacksonville during the summer months, from June to September",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3474",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.236255168914795,
+        "gold_logp_per_token": -2.236255168914795,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5725dd7d89a1e219009abfeb",
+    "source": "squad",
+    "topic": "Fresno,_California",
+    "arms": {
+      "stitched": {
+        "gold_logp": -0.7007791996002197,
+        "gold_logp_per_token": -0.14015583992004393,
+        "prediction": "1939.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1520",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -19.121089935302734,
+        "gold_logp_per_token": -3.824217987060547,
+        "prediction": "The royalties for Winnie the Pooh go to the estate of A",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572821274b864d1900164514",
+    "source": "squad",
+    "topic": "Jacksonville,_Florida",
+    "arms": {
+      "stitched": {
+        "gold_logp": -23.378644943237305,
+        "gold_logp_per_token": -4.675728988647461,
+        "prediction": "It is the largest indoor sports and entertainment venue in the state of Florida",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-723",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.271825790405273,
+        "gold_logp_per_token": -2.6359128952026367,
+        "prediction": "two years",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "572755b7708984140094dc4f",
+    "source": "squad",
+    "topic": "Construction",
+    "arms": {
+      "stitched": {
+        "gold_logp": -16.344499588012695,
+        "gold_logp_per_token": -1.8160555097791884,
+        "prediction": "100.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-305",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -12.774187088012695,
+        "gold_logp_per_token": -4.258062362670898,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5725ff8238643c19005acf4b",
+    "source": "squad",
+    "topic": "Fresno,_California",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.574213027954102,
+        "gold_logp_per_token": -0.7304681142171224,
+        "prediction": "Union Pacific Railroad and BNSF Railway.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3245",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -23.800825119018555,
+        "gold_logp_per_token": -3.400117874145508,
+        "prediction": "The song \"War Don't Let Me Down\" is sung by the",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "570d4030fed7b91900d45da1",
+    "source": "squad",
+    "topic": "Victoria_(Australia)",
+    "arms": {
+      "stitched": {
+        "gold_logp": -3.1206717491149902,
+        "gold_logp_per_token": -1.5603358745574951,
+        "prediction": "Victorian State Government.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1343",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -24.97382926940918,
+        "gold_logp_per_token": -2.774869918823242,
+        "prediction": "The next episode of Flash will air on Tuesday, November 12",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572753335951b619008f8853",
+    "source": "squad",
+    "topic": "Construction",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.436456680297852,
+        "gold_logp_per_token": -2.109114170074463,
+        "prediction": "The architect.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3113",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.819912314414978,
+        "gold_logp_per_token": -0.909956157207489,
+        "prediction": "malware",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "5730eb5b497a881900248a43",
+    "source": "squad",
+    "topic": "United_Methodist_Church",
+    "arms": {
+      "stitched": {
+        "gold_logp": -0.4012085497379303,
+        "gold_logp_per_token": -0.4012085497379303,
+        "prediction": "Texas",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1423",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -10.033184051513672,
+        "gold_logp_per_token": -5.016592025756836,
+        "prediction": "The lead singer of Collective Soul is Ed Roland.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5726ed6cf1498d1400e8f00f",
+    "source": "squad",
+    "topic": "Pharmacy",
+    "arms": {
+      "stitched": {
+        "gold_logp": -9.986278533935547,
+        "gold_logp_per_token": -1.4266112191336495,
+        "prediction": "They sell prescription drugs without a prescription.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2360",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -3.8927292823791504,
+        "gold_logp_per_token": -1.2975764274597168,
+        "prediction": "The Delano Las Vegas is owned by MGM Resorts International.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "570d28bdb3d812140066d4a3",
+    "source": "squad",
+    "topic": "Victoria_(Australia)",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.5598065853118896,
+        "gold_logp_per_token": -0.8532688617706299,
+        "prediction": "Labor",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-968",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.1821742057800293,
+        "gold_logp_per_token": -0.43643484115600584,
+        "prediction": "right ventricle",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "5726414e271a42140099d7e5",
+    "source": "squad",
+    "topic": "Packet_switching",
+    "arms": {
+      "stitched": {
+        "gold_logp": -33.75771713256836,
+        "gold_logp_per_token": -2.8131430943806968,
+        "prediction": "To provide a high-speed network for researchers at the state's universities.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2066",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -14.201974868774414,
+        "gold_logp_per_token": -4.733991622924805,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57274ca8dd62a815002e9aa5",
+    "source": "squad",
+    "topic": "Private_school",
+    "arms": {
+      "stitched": {
+        "gold_logp": -0.3421590030193329,
+        "gold_logp_per_token": -0.3421590030193329,
+        "prediction": "India",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-85",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -10.87991714477539,
+        "gold_logp_per_token": -1.2088796827528212,
+        "prediction": "Toyota started making cars in the US in 1986.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5725b92e38643c19005acbd4",
+    "source": "squad",
+    "topic": "1973_oil_crisis",
+    "arms": {
+      "stitched": {
+        "gold_logp": -9.647767066955566,
+        "gold_logp_per_token": -1.6079611778259277,
+        "prediction": "1973.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-166",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.2601518630981445,
+        "gold_logp_per_token": -0.6955724292331271,
+        "prediction": "Season 2 of Jessica Jones was released on March 8,",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5730c737b54a4f140068cc54",
+    "source": "squad",
+    "topic": "United_Methodist_Church",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.2444430589675903,
+        "gold_logp_per_token": -0.6222215294837952,
+        "prediction": "The General Conference",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-786",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.68650484085083,
+        "gold_logp_per_token": -1.4216262102127075,
+        "prediction": "1,200",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57264991f1498d1400e8db31",
+    "source": "squad",
+    "topic": "Black_Death",
+    "arms": {
+      "stitched": {
+        "gold_logp": -18.480960845947266,
+        "gold_logp_per_token": -2.310120105743408,
+        "prediction": "Constantinople.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3323",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -9.354225158691406,
+        "gold_logp_per_token": -4.677112579345703,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "570d35b7b3d812140066d54f",
+    "source": "squad",
+    "topic": "Victoria_(Australia)",
+    "arms": {
+      "stitched": {
+        "gold_logp": -3.2741875648498535,
+        "gold_logp_per_token": -0.4677410806928362,
+        "prediction": "1986 metres.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-833",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.832606315612793,
+        "gold_logp_per_token": -1.9442021052042644,
+        "prediction": "The Pittsburgh Steelers lost to the Denver Broncos in the AFC Championship Game in",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572758e0f1498d1400e8f6ae",
+    "source": "squad",
+    "topic": "Private_school",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.47662353515625,
+        "gold_logp_per_token": -1.8255411783854167,
+        "prediction": "Private schools are funded by tuition, donations, and grants.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2174",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.318751335144043,
+        "gold_logp_per_token": -4.1593756675720215,
+        "prediction": "Frank Sinatra",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5730b5cc396df919000962d2",
+    "source": "squad",
+    "topic": "United_Methodist_Church",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.60998010635376,
+        "gold_logp_per_token": -1.5366600354512532,
+        "prediction": "Same-sex marriage",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1787",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.699984073638916,
+        "gold_logp_per_token": -5.699984073638916,
+        "prediction": "Persian miniature painting",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5733e771d058e614000b6547",
+    "source": "squad",
+    "topic": "French_and_Indian_War",
+    "arms": {
+      "stitched": {
+        "gold_logp": -18.507665634155273,
+        "gold_logp_per_token": -2.6439522334507535,
+        "prediction": "The French and Indian War.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1365",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -18.504655838012695,
+        "gold_logp_per_token": -3.084109306335449,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5733f410d058e614000b6664",
+    "source": "squad",
+    "topic": "French_and_Indian_War",
+    "arms": {
+      "stitched": {
+        "gold_logp": -41.17267608642578,
+        "gold_logp_per_token": -4.117267608642578,
+        "prediction": "Before the battle.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2496",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.0917109251022339,
+        "gold_logp_per_token": -0.5458554625511169,
+        "prediction": "cadmium",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "57264d58f1498d1400e8db7d",
+    "source": "squad",
+    "topic": "Black_Death",
+    "arms": {
+      "stitched": {
+        "gold_logp": -9.596437454223633,
+        "gold_logp_per_token": -1.199554681777954,
+        "prediction": "100%",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-210",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.152853012084961,
+        "gold_logp_per_token": -0.5764265060424805,
+        "prediction": "Andrew Johnson",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "572744aff1498d1400e8f589",
+    "source": "squad",
+    "topic": "Construction",
+    "arms": {
+      "stitched": {
+        "gold_logp": -13.653970718383789,
+        "gold_logp_per_token": -2.730794143676758,
+        "prediction": "24 hours.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2258",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -3.569988250732422,
+        "gold_logp_per_token": -1.1899960835774739,
+        "prediction": "1% of the US population controls 40% of the",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5726f635dd62a815002e9656",
+    "source": "squad",
+    "topic": "Pharmacy",
+    "arms": {
+      "stitched": {
+        "gold_logp": -20.570688247680664,
+        "gold_logp_per_token": -2.571336030960083,
+        "prediction": "In-office pharmacies.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-396",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -14.908866882324219,
+        "gold_logp_per_token": -2.129838126046317,
+        "prediction": "ISTJ is a personality type in the Myers-Briggs Type Indicator",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5726f48df1498d1400e8f0da",
+    "source": "squad",
+    "topic": "Pharmacy",
+    "arms": {
+      "stitched": {
+        "gold_logp": -13.578404426574707,
+        "gold_logp_per_token": -4.526134808858235,
+        "prediction": "By law.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3456",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.6913224458694458,
+        "gold_logp_per_token": -0.3382644891738892,
+        "prediction": "1939",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "57274e0d708984140094dbe8",
+    "source": "squad",
+    "topic": "Construction",
+    "arms": {
+      "stitched": {
+        "gold_logp": -12.9911470413208,
+        "gold_logp_per_token": -2.59822940826416,
+        "prediction": "Design-build contract",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-89",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.363264560699463,
+        "gold_logp_per_token": -0.6816322803497314,
+        "prediction": "Beyonc\u00e9 and Coldplay",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572745c6708984140094db9c",
+    "source": "squad",
+    "topic": "Construction",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.922722339630127,
+        "gold_logp_per_token": -1.7306805849075317,
+        "prediction": "The quantity surveyor.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2372",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -3.2953193187713623,
+        "gold_logp_per_token": -0.8238298296928406,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57273a465951b619008f86ff",
+    "source": "squad",
+    "topic": "Construction",
+    "arms": {
+      "stitched": {
+        "gold_logp": -0.32487255334854126,
+        "gold_logp_per_token": -0.32487255334854126,
+        "prediction": "Construction",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1346",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.20229721069336,
+        "gold_logp_per_token": -8.20229721069336,
+        "prediction": "individual income taxes",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5726f7715951b619008f838e",
+    "source": "squad",
+    "topic": "Pharmacy",
+    "arms": {
+      "stitched": {
+        "gold_logp": -29.89596176147461,
+        "gold_logp_per_token": -2.491330146789551,
+        "prediction": "To increase the number of billable services.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1501",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -3.599271774291992,
+        "gold_logp_per_token": -0.899817943572998,
+        "prediction": "Nearer, My God, to Thee",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572647935951b619008f6ec9",
+    "source": "squad",
+    "topic": "Black_Death",
+    "arms": {
+      "stitched": {
+        "gold_logp": -10.912473678588867,
+        "gold_logp_per_token": -5.456236839294434,
+        "prediction": "Endemic in animals.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2078",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.168328762054443,
+        "gold_logp_per_token": -0.8336657524108887,
+        "prediction": "Charlton Heston",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5726577f708984140094c303",
+    "source": "squad",
+    "topic": "Black_Death",
+    "arms": {
+      "stitched": {
+        "gold_logp": -15.96304702758789,
+        "gold_logp_per_token": -1.3302539189656575,
+        "prediction": "1347-1720.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-506",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.1060991287231445,
+        "gold_logp_per_token": -1.5265247821807861,
+        "prediction": "Louis Armstrong",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57264684708984140094c126",
+    "source": "squad",
+    "topic": "Black_Death",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.078030586242676,
+        "gold_logp_per_token": -1.346338431040446,
+        "prediction": "1350",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1654",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -9.797982215881348,
+        "gold_logp_per_token": -3.265994071960449,
+        "prediction": "at night",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "5733faaf4776f41900661630",
+    "source": "squad",
+    "topic": "French_and_Indian_War",
+    "arms": {
+      "stitched": {
+        "gold_logp": -0.2582707405090332,
+        "gold_logp_per_token": -0.2582707405090332,
+        "prediction": "Albany Congress",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2388",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -9.845995903015137,
+        "gold_logp_per_token": -4.922997951507568,
+        "prediction": "The original host of Jokers Wild was a man named John \"Jack",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5726d8bd708984140094d35f",
+    "source": "squad",
+    "topic": "Pharmacy",
+    "arms": {
+      "stitched": {
+        "gold_logp": -23.540809631347656,
+        "gold_logp_per_token": -4.708161926269531,
+        "prediction": "Other drugs.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1948",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -6.83029317855835,
+        "gold_logp_per_token": -1.36605863571167,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57264b3edd62a815002e80ac",
+    "source": "squad",
+    "topic": "Black_Death",
+    "arms": {
+      "stitched": {
+        "gold_logp": -18.85762596130371,
+        "gold_logp_per_token": -2.357203245162964,
+        "prediction": "The plague was spread by the fleas that lived on the black rat",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1998",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -9.1292142868042,
+        "gold_logp_per_token": -4.5646071434021,
+        "prediction": "The Paraguay River starts in the Brazilian highlands and ends at the con",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5726f868dd62a815002e9686",
+    "source": "squad",
+    "topic": "Pharmacy",
+    "arms": {
+      "stitched": {
+        "gold_logp": -25.517107009887695,
+        "gold_logp_per_token": -2.5517107009887696,
+        "prediction": "Medication Therapy Management (MTM) is a service provided by pharmac",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-727",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.2678266763687134,
+        "gold_logp_per_token": -0.31695666909217834,
+        "prediction": "Wilt Chamberlain",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "5726ddf6f1498d1400e8ee08",
+    "source": "squad",
+    "topic": "Pharmacy",
+    "arms": {
+      "stitched": {
+        "gold_logp": -12.435415267944336,
+        "gold_logp_per_token": -2.4870830535888673,
+        "prediction": "Al-Jazari.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1238",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -14.768514633178711,
+        "gold_logp_per_token": -4.92283821105957,
+        "prediction": "150 mph",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "573406d1d058e614000b6804",
+    "source": "squad",
+    "topic": "French_and_Indian_War",
+    "arms": {
+      "stitched": {
+        "gold_logp": -12.569068908691406,
+        "gold_logp_per_token": -1.5711336135864258,
+        "prediction": "Battle of the Restigouche",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-424",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -4.011844158172607,
+        "gold_logp_per_token": -1.0029610395431519,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572629c6271a42140099d6a5",
+    "source": "squad",
+    "topic": "Packet_switching",
+    "arms": {
+      "stitched": {
+        "gold_logp": -29.60750961303711,
+        "gold_logp_per_token": -3.2897232903374567,
+        "prediction": "A network",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2050",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -9.507784843444824,
+        "gold_logp_per_token": -3.169261614481608,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57264fe65951b619008f6fa3",
+    "source": "squad",
+    "topic": "Black_Death",
+    "arms": {
+      "stitched": {
+        "gold_logp": -14.20090103149414,
+        "gold_logp_per_token": -3.550225257873535,
+        "prediction": "It is thought that the y. pestis that caused the black death",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1957",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.607953071594238,
+        "gold_logp_per_token": -2.1519882678985596,
+        "prediction": "Warren Hastings",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "57264684708984140094c123",
+    "source": "squad",
+    "topic": "Black_Death",
+    "arms": {
+      "stitched": {
+        "gold_logp": -20.581584930419922,
+        "gold_logp_per_token": -2.9402264186314175,
+        "prediction": "Central Asia",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2367",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.533843994140625,
+        "gold_logp_per_token": -0.506768798828125,
+        "prediction": "B.J. Thomas",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5726ed6cf1498d1400e8f010",
+    "source": "squad",
+    "topic": "Pharmacy",
+    "arms": {
+      "stitched": {
+        "gold_logp": -17.795650482177734,
+        "gold_logp_per_token": -2.224456310272217,
+        "prediction": "They sell prescription drugs.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3435",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -10.197203636169434,
+        "gold_logp_per_token": -3.3990678787231445,
+        "prediction": "Sheila Carter is played by Kim Delaney on The Bold and the Beautiful",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5733da01d058e614000b63fb",
+    "source": "squad",
+    "topic": "French_and_Indian_War",
+    "arms": {
+      "stitched": {
+        "gold_logp": -26.252336502075195,
+        "gold_logp_per_token": -2.187694708506266,
+        "prediction": "Iroquois, Cherokee, Catawba, Chickasaw",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3119",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -5.523894309997559,
+        "gold_logp_per_token": -1.8412981033325195,
+        "prediction": "Suleiman the Magnificent",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57265700dd62a815002e8212",
+    "source": "squad",
+    "topic": "Black_Death",
+    "arms": {
+      "stitched": {
+        "gold_logp": -11.868267059326172,
+        "gold_logp_per_token": -1.4835333824157715,
+        "prediction": "1866.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-108",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.99153995513916,
+        "gold_logp_per_token": -3.99576997756958,
+        "prediction": "4",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5733f9fa4776f41900661621",
+    "source": "squad",
+    "topic": "French_and_Indian_War",
+    "arms": {
+      "stitched": {
+        "gold_logp": -40.71110916137695,
+        "gold_logp_per_token": -1.696296215057373,
+        "prediction": "The British also captured Fort Duquesne and Fort Niagara.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2341",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -14.551321029663086,
+        "gold_logp_per_token": -1.6168134477403429,
+        "prediction": "1919",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5733d3cb4776f419006612ec",
+    "source": "squad",
+    "topic": "French_and_Indian_War",
+    "arms": {
+      "stitched": {
+        "gold_logp": -23.996543884277344,
+        "gold_logp_per_token": -2.999567985534668,
+        "prediction": "The Seven Years War was a global conflict between Britain and France that lasted",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-2824",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -8.891643524169922,
+        "gold_logp_per_token": -1.4819405873616536,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5733d68ed058e614000b6381",
+    "source": "squad",
+    "topic": "French_and_Indian_War",
+    "arms": {
+      "stitched": {
+        "gold_logp": -36.108642578125,
+        "gold_logp_per_token": -3.2826038707386362,
+        "prediction": "Along the coast.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-249",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -3.61202335357666,
+        "gold_logp_per_token": -3.61202335357666,
+        "prediction": "Sri Lanka",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5726219489a1e219009ac2d0",
+    "source": "squad",
+    "topic": "Packet_switching",
+    "arms": {
+      "stitched": {
+        "gold_logp": -31.3548583984375,
+        "gold_logp_per_token": -2.850441672585227,
+        "prediction": "In cases of shared physical medium, packets are delivered to the destination using",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1974",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -10.05036735534668,
+        "gold_logp_per_token": -3.3501224517822266,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5733da01d058e614000b63f9",
+    "source": "squad",
+    "topic": "French_and_Indian_War",
+    "arms": {
+      "stitched": {
+        "gold_logp": -31.71124839782715,
+        "gold_logp_per_token": -2.4393267998328576,
+        "prediction": "The Siouan-speaking tribes are a group of Native American tribes that",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3087",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -1.9368833303451538,
+        "gold_logp_per_token": -0.38737666606903076,
+        "prediction": "2001.",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "57264228ec44d21400f3dcf7",
+    "source": "squad",
+    "topic": "Packet_switching",
+    "arms": {
+      "stitched": {
+        "gold_logp": -43.81000518798828,
+        "gold_logp_per_token": -7.30166753133138,
+        "prediction": "Telnet is a protocol used to provide bidirectional interactive text-oriented communication",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1334",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -34.863189697265625,
+        "gold_logp_per_token": -5.8105316162109375,
+        "prediction": "They film Take Me Out Fernando's in the Philippines.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5726249538643c19005ad07f",
+    "source": "squad",
+    "topic": "Packet_switching",
+    "arms": {
+      "stitched": {
+        "gold_logp": -16.205114364624023,
+        "gold_logp_per_token": -2.025639295578003,
+        "prediction": "Packet switching",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-548",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -7.257510185241699,
+        "gold_logp_per_token": -7.257510185241699,
+        "prediction": "They filmed in the same location as the original movie, the historic Hotel",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "5726472bdd62a815002e8043",
+    "source": "squad",
+    "topic": "Packet_switching",
+    "arms": {
+      "stitched": {
+        "gold_logp": -19.01947784423828,
+        "gold_logp_per_token": -1.9019477844238282,
+        "prediction": "Internet2 is a partnership between universities, industry, and government.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-3316",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -10.212630271911621,
+        "gold_logp_per_token": -3.404210090637207,
+        "prediction": "The House and Senate each determine their own rules.",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "57264586f1498d1400e8dac6",
+    "source": "squad",
+    "topic": "Packet_switching",
+    "arms": {
+      "stitched": {
+        "gold_logp": -39.36945343017578,
+        "gold_logp_per_token": -3.0284194946289062,
+        "prediction": "The first packet switching network",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-552",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.7475926876068115,
+        "gold_logp_per_token": -0.5495185375213623,
+        "prediction": "The US stopped drafting for the Vietnam War in 1973",
+        "em": 0
+      }
+    }
+  },
+  {
+    "id": "572634a789a1e219009ac56c",
+    "source": "squad",
+    "topic": "Packet_switching",
+    "arms": {
+      "stitched": {
+        "gold_logp": -2.9156014919281006,
+        "gold_logp_per_token": -1.4578007459640503,
+        "prediction": "Circuit switching",
+        "em": 1
+      }
+    }
+  },
+  {
+    "id": "nq-open-dev-1668",
+    "source": "nq_open",
+    "topic": "",
+    "arms": {
+      "stitched": {
+        "gold_logp": -26.32010269165039,
+        "gold_logp_per_token": -3.290012836456299,
+        "prediction": "",
+        "em": 0
+      }
+    }
+  }
+]

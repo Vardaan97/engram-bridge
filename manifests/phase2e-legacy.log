@@ -1,0 +1,457 @@
+Running smoke.py
+W1219 08:15:58.763000 38169 .cpuenv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+PASS lazy checkpoint loader and prefix/suffix partition round trip
+PASS native/bypass/split logits, four streams, permutation, masks, hook and 4,194,312 parameters
+PASS chunked CE gradient and frozen backbone
+prefix train 2 4 0.01
+prefix eval 2 4 0.01
+prefix train 2 4 0.01
+prefix eval 2 4 0.01
+{"arm": "real", "step": 1, "steps": 2, "nll": 6.221461296081543, "grad": 0.24568353593349457, "alpha": [0.02699948288500309, 0.026999492198228836, 0.022999515756964684, 0.026999492198228836], "bias": [-1.9979605674743652, -1.9979603290557861, -2.0019569396972656, -1.9979604482650757], "mean_gate": [0.17836301028728485, 0.15230660140514374, 0.13469678163528442, 0.19119319319725037], "lr": 0.002, "kl": 0.0, "tokens_per_second": 3188.7332517320133}
+{"arm": "real", "step": 2, "steps": 2, "nll": 6.237102508544922, "grad": 0.06143120676279068, "alpha": [0.028937406837940216, 0.02818925306200981, 0.023247430101037025, 0.028539594262838364], "bias": [-1.9959595203399658, -1.9968202114105225, -2.000840187072754, -1.996135950088501], "mean_gate": [0.1830758899450302, 0.15646392107009888, 0.15291327238082886, 0.16279500722885132], "lr": 0.002, "kl": 0.0, "tokens_per_second": 3830.691336685102}
+{"arm": "permuted", "step": 1, "steps": 2, "nll": 6.221864223480225, "grad": 0.050237469375133514, "alpha": [0.022999539971351624, 0.02300001122057438, 0.022999504581093788, 0.02299950271844864], "bias": [-2.0019588470458984, -2.0019586086273193, -2.0019595623016357, -2.001959800720215], "mean_gate": [0.13474254310131073, 0.1645202785730362, 0.1384119987487793, 0.16849663853645325], "lr": 0.002, "kl": 0.0, "tokens_per_second": 4971.968198551476}
+{"arm": "permuted", "step": 2, "steps": 2, "nll": 6.237351417541504, "grad": 0.051547594368457794, "alpha": [0.021309077739715576, 0.024442927911877632, 0.021419735625386238, 0.021194089204072952], "bias": [-2.003776788711548, -2.0021321773529053, -2.0036022663116455, -2.003720998764038], "mean_gate": [0.15107949078083038, 0.1783987581729889, 0.15296462178230286, 0.1284189373254776], "lr": 0.002, "kl": 0.0, "tokens_per_second": 4977.39759261465}
+{"arm": "stitched", "step": 1, "steps": 2, "nll": 6.22162389755249, "grad": 0.28956443071365356, "alpha": [0.49998998641967773, 0.49998998641967773, 0.49998998641967773, 0.49998998641967773], "bias": [-1.999959945678711, -1.999959945678711, -1.999959945678711, -1.999959945678711], "mean_gate": [0.15915583074092865, 0.146918386220932, 0.1519567370414734, 0.15668712556362152], "lr": 0.002, "kl": 0.0, "tokens_per_second": 4804.474455113251}
+{"arm": "stitched", "step": 2, "steps": 2, "nll": 6.236141204833984, "grad": 0.28598180413246155, "alpha": [0.5014681816101074, 0.5014682412147522, 0.5014681816101074, 0.5014681816101074], "bias": [-1.99843168258667, -1.99843168258667, -1.99843168258667, -1.9984318017959595], "mean_gate": [0.16969363391399384, 0.15114963054656982, 0.12259471416473389, 0.16086332499980927], "lr": 0.002, "kl": 0.0, "tokens_per_second": 4833.654359218164}
+{"arm": "stitched-permuted", "step": 1, "steps": 2, "nll": 6.22162389755249, "grad": 0.29125210642814636, "alpha": [0.49998998641967773, 0.49998998641967773, 0.49998998641967773, 0.49998998641967773], "bias": [-1.999959945678711, -1.999959945678711, -1.999959945678711, -1.999959945678711], "mean_gate": [0.14923107624053955, 0.1478055715560913, 0.16753262281417847, 0.18135592341423035], "lr": 0.002, "kl": 0.0, "tokens_per_second": 5019.214178482336}
+{"arm": "stitched-permuted", "step": 2, "steps": 2, "nll": 6.2387285232543945, "grad": 0.2794141173362732, "alpha": [0.49849173426628113, 0.49849173426628113, 0.49849173426628113, 0.49849173426628113], "bias": [-2.001408100128174, -2.001408100128174, -2.001408100128174, -2.001408100128174], "mean_gate": [0.1405189335346222, 0.13688084483146667, 0.13385820388793945, 0.15103217959403992], "lr": 0.002, "kl": 0.0, "tokens_per_second": 4978.462334633712}
+eval ./tmpeym5a8wr {"documents": 2, "records": 4, "arms": {"bypass": {"nll": 6.24102508276701, "ppl": 513.3845029109026, "top1_agreement": 1.0, "stock_top1_retained": 1.0, "kl_bridged_to_stock": 0.0}, "real": {"nll": 6.240821950137615, "ppl": 513.2802283580766, "top1_agreement": 0.90625, "stock_top1_retained": 0.90625, "kl_bridged_to_stock": 3.4414691416628784e-06}, "permuted": {"nll": 6.241143435239792, "ppl": 513.4452668320193, "top1_agreement": 0.953125, "stock_top1_retained": 0.953125, "kl_bridged_to_stock": 2.2369228176444267e-06}, "stitched": {"nll": 6.2411200404167175, "ppl": 513.4332550113512, "top1_agreement": 0.75, "stock_top1_retained": 0.75, "kl_bridged_to_stock": 1.1999221001701699e-05}, "stitched-permuted": {"nll": 6.2412581741809845, "ppl": 513.5041823781851, "top1_agreement": 0.90625, "stock_top1_retained": 0.90625, "kl_bridged_to_stock": 1.3148216126523948e-05}}, "paired": {"real minus bypass": {"delta_nll": -0.00020313262939453125, "delta_ppl_percent": -0.020311199935887033, "ci95_delta_nll": [-0.000638917088508606, 0.00023265182971954346]}, "real minus permuted": {"delta_nll": -0.00032148510217666626, "delta_ppl_percent": -0.032143343137848446, "ci95_delta_nll": [-0.00037154555320739746, -0.00027142465114593506]}, "real minus stitched-permuted": {"delta_nll": -0.0004362240433692932, "delta_ppl_percent": -0.04361289114947263, "ci95_delta_nll": [-0.0008538216352462769, -1.862645149230957e-05]}, "permuted minus bypass": {"delta_nll": 0.00011835247278213501, "delta_ppl_percent": 0.011835947671234992, "ci95_delta_nll": [-0.0002673715353012085, 0.0005040764808654785]}, "permuted minus stitched-permuted": {"delta_nll": -0.00011473894119262695, "delta_ppl_percent": -0.011473235893206356, "ci95_delta_nll": [-0.0005823969841003418, 0.0003529191017150879]}, "stitched minus bypass": {"delta_nll": 9.495764970779419e-05, "delta_ppl_percent": 0.009496215832812141, "ci95_delta_nll": [-0.0008592754602432251, 0.0010491907596588135]}, "stitched minus permuted": {"delta_nll": -2.339482307434082e-05, "delta_ppl_percent": -0.0023394549417601537, "ci95_delta_nll": [-0.0005919039249420166, 0.000545114278793335]}, "stitched minus stitched-permuted": {"delta_nll": -0.00013813376426696777, "delta_ppl_percent": -0.013812422423782427, "ci95_delta_nll": [-0.0002389848232269287, -3.7282705307006836e-05]}, "stitched-permuted minus bypass": {"delta_nll": 0.00023309141397476196, "delta_ppl_percent": 0.023311858188922452, "ci95_delta_nll": [-0.0006202906370162964, 0.0010864734649658203]}, "stitched-permuted minus permuted": {"delta_nll": 0.00011473894119262695, "delta_ppl_percent": 0.0114745523956704, "ci95_delta_nll": [-0.0003529191017150879, 0.0005823969841003418]}}}
+QA 1 {'bypass': {'em': 0.0, 'gold_logp': -12.53139877319336, 'gold_logp_per_token': -6.26569938659668}, 'real': {'em': 0.0, 'gold_logp': -12.531789779663086, 'gold_logp_per_token': -6.265894889831543}, 'permuted': {'em': 0.0, 'gold_logp': -12.530513763427734, 'gold_logp_per_token': -6.265256881713867}, 'stitched': {'em': 0.0, 'gold_logp': -12.526555061340332, 'gold_logp_per_token': -6.263277530670166}, 'stitched-permuted': {'em': 0.0, 'gold_logp': -12.53547477722168, 'gold_logp_per_token': -6.26773738861084}}
+PASS caches FP32/BF16, real/permuted/stitched controls, checkpoints, paired NLL, greedy QA and logp
+PASS smoke.py
+Running smoke_stage2.py
+W1219 08:16:00.545000 38243 .cpuenv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+PASS lazy checkpoint loader and prefix/suffix partition round trip
+PASS native/bypass/split logits, four streams, permutation, masks, hook and 4,194,312 parameters
+PASS chunked CE gradient and frozen backbone
+prefix train 2 4 0.01
+prefix eval 2 4 0.01
+prefix train 2 4 0.01
+prefix eval 2 4 0.01
+{"arm": "real", "step": 1, "steps": 2, "nll": 6.221461296081543, "grad": 0.24568353593349457, "alpha": [0.02699948288500309, 0.026999492198228836, 0.022999515756964684, 0.026999492198228836], "bias": [-1.9979605674743652, -1.9979603290557861, -2.0019569396972656, -1.9979604482650757], "mean_gate": [0.17836301028728485, 0.15230660140514374, 0.13469678163528442, 0.19119319319725037], "lr": 0.002, "kl": 0.0, "tokens_per_second": 4431.314266177443}
+{"arm": "real", "step": 2, "steps": 2, "nll": 6.237102508544922, "grad": 0.06143120676279068, "alpha": [0.028937406837940216, 0.02818925306200981, 0.023247430101037025, 0.028539594262838364], "bias": [-1.9959595203399658, -1.9968202114105225, -2.000840187072754, -1.996135950088501], "mean_gate": [0.1830758899450302, 0.15646392107009888, 0.15291327238082886, 0.16279500722885132], "lr": 0.002, "kl": 0.0, "tokens_per_second": 4788.567190382446}
+{"arm": "permuted", "step": 1, "steps": 2, "nll": 6.221864223480225, "grad": 0.050237469375133514, "alpha": [0.022999539971351624, 0.02300001122057438, 0.022999504581093788, 0.02299950271844864], "bias": [-2.0019588470458984, -2.0019586086273193, -2.0019595623016357, -2.001959800720215], "mean_gate": [0.13474254310131073, 0.1645202785730362, 0.1384119987487793, 0.16849663853645325], "lr": 0.002, "kl": 0.0, "tokens_per_second": 5321.508173982428}
+{"arm": "permuted", "step": 2, "steps": 2, "nll": 6.237351417541504, "grad": 0.051547594368457794, "alpha": [0.021309077739715576, 0.024442927911877632, 0.021419735625386238, 0.021194089204072952], "bias": [-2.003776788711548, -2.0021321773529053, -2.0036022663116455, -2.003720998764038], "mean_gate": [0.15107949078083038, 0.1783987581729889, 0.15296462178230286, 0.1284189373254776], "lr": 0.002, "kl": 0.0, "tokens_per_second": 5286.0160070891}
+{"arm": "stitched", "step": 1, "steps": 2, "nll": 6.22162389755249, "grad": 0.28956443071365356, "alpha": [0.49998998641967773, 0.49998998641967773, 0.49998998641967773, 0.49998998641967773], "bias": [-1.999959945678711, -1.999959945678711, -1.999959945678711, -1.999959945678711], "mean_gate": [0.15915583074092865, 0.146918386220932, 0.1519567370414734, 0.15668712556362152], "lr": 0.002, "kl": 0.0, "tokens_per_second": 5135.749899630899}
+{"arm": "stitched", "step": 2, "steps": 2, "nll": 6.236141204833984, "grad": 0.28598180413246155, "alpha": [0.5014681816101074, 0.5014682412147522, 0.5014681816101074, 0.5014681816101074], "bias": [-1.99843168258667, -1.99843168258667, -1.99843168258667, -1.9984318017959595], "mean_gate": [0.16969363391399384, 0.15114963054656982, 0.12259471416473389, 0.16086332499980927], "lr": 0.002, "kl": 0.0, "tokens_per_second": 5035.4052234007295}
+{"arm": "stitched-permuted", "step": 1, "steps": 2, "nll": 6.22162389755249, "grad": 0.29125210642814636, "alpha": [0.49998998641967773, 0.49998998641967773, 0.49998998641967773, 0.49998998641967773], "bias": [-1.999959945678711, -1.999959945678711, -1.999959945678711, -1.999959945678711], "mean_gate": [0.14923107624053955, 0.1478055715560913, 0.16753262281417847, 0.18135592341423035], "lr": 0.002, "kl": 0.0, "tokens_per_second": 5081.179840605606}
+{"arm": "stitched-permuted", "step": 2, "steps": 2, "nll": 6.2387285232543945, "grad": 0.2794141173362732, "alpha": [0.49849173426628113, 0.49849173426628113, 0.49849173426628113, 0.49849173426628113], "bias": [-2.001408100128174, -2.001408100128174, -2.001408100128174, -2.001408100128174], "mean_gate": [0.1405189335346222, 0.13688084483146667, 0.13385820388793945, 0.15103217959403992], "lr": 0.002, "kl": 0.0, "tokens_per_second": 5089.884548547893}
+eval ./tmpkpec5v6k {"documents": 2, "records": 4, "arms": {"bypass": {"nll": 6.24102508276701, "ppl": 513.3845029109026, "top1_agreement": 1.0, "stock_top1_retained": 1.0, "kl_bridged_to_stock": 0.0}, "real": {"nll": 6.240821950137615, "ppl": 513.2802283580766, "top1_agreement": 0.90625, "stock_top1_retained": 0.90625, "kl_bridged_to_stock": 3.4414691416628784e-06}, "permuted": {"nll": 6.241143435239792, "ppl": 513.4452668320193, "top1_agreement": 0.953125, "stock_top1_retained": 0.953125, "kl_bridged_to_stock": 2.2369228176444267e-06}, "stitched": {"nll": 6.2411200404167175, "ppl": 513.4332550113512, "top1_agreement": 0.75, "stock_top1_retained": 0.75, "kl_bridged_to_stock": 1.1999221001701699e-05}, "stitched-permuted": {"nll": 6.2412581741809845, "ppl": 513.5041823781851, "top1_agreement": 0.90625, "stock_top1_retained": 0.90625, "kl_bridged_to_stock": 1.3148216126523948e-05}}, "paired": {"real minus bypass": {"delta_nll": -0.00020313262939453125, "delta_ppl_percent": -0.020311199935887033, "ci95_delta_nll": [-0.000638917088508606, 0.00023265182971954346]}, "real minus permuted": {"delta_nll": -0.00032148510217666626, "delta_ppl_percent": -0.032143343137848446, "ci95_delta_nll": [-0.00037154555320739746, -0.00027142465114593506]}, "real minus stitched-permuted": {"delta_nll": -0.0004362240433692932, "delta_ppl_percent": -0.04361289114947263, "ci95_delta_nll": [-0.0008538216352462769, -1.862645149230957e-05]}, "permuted minus bypass": {"delta_nll": 0.00011835247278213501, "delta_ppl_percent": 0.011835947671234992, "ci95_delta_nll": [-0.0002673715353012085, 0.0005040764808654785]}, "permuted minus stitched-permuted": {"delta_nll": -0.00011473894119262695, "delta_ppl_percent": -0.011473235893206356, "ci95_delta_nll": [-0.0005823969841003418, 0.0003529191017150879]}, "stitched minus bypass": {"delta_nll": 9.495764970779419e-05, "delta_ppl_percent": 0.009496215832812141, "ci95_delta_nll": [-0.0008592754602432251, 0.0010491907596588135]}, "stitched minus permuted": {"delta_nll": -2.339482307434082e-05, "delta_ppl_percent": -0.0023394549417601537, "ci95_delta_nll": [-0.0005919039249420166, 0.000545114278793335]}, "stitched minus stitched-permuted": {"delta_nll": -0.00013813376426696777, "delta_ppl_percent": -0.013812422423782427, "ci95_delta_nll": [-0.0002389848232269287, -3.7282705307006836e-05]}, "stitched-permuted minus bypass": {"delta_nll": 0.00023309141397476196, "delta_ppl_percent": 0.023311858188922452, "ci95_delta_nll": [-0.0006202906370162964, 0.0010864734649658203]}, "stitched-permuted minus permuted": {"delta_nll": 0.00011473894119262695, "delta_ppl_percent": 0.0114745523956704, "ci95_delta_nll": [-0.0003529191017150879, 0.0005823969841003418]}}}
+QA 1 {'bypass': {'em': 0.0, 'gold_logp': -12.53139877319336, 'gold_logp_per_token': -6.26569938659668}, 'real': {'em': 0.0, 'gold_logp': -12.531789779663086, 'gold_logp_per_token': -6.265894889831543}, 'permuted': {'em': 0.0, 'gold_logp': -12.530513763427734, 'gold_logp_per_token': -6.265256881713867}, 'stitched': {'em': 0.0, 'gold_logp': -12.526555061340332, 'gold_logp_per_token': -6.263277530670166}, 'stitched-permuted': {'em': 0.0, 'gold_logp': -12.53547477722168, 'gold_logp_per_token': -6.26773738861084}}
+PASS caches FP32/BF16, real/permuted/stitched controls, checkpoints, paired NLL, greedy QA and logp
+PASS fixed-feature control, layer 14/both mock, recipient shapes, exact agreement and KL direction
+prefix train 2 4 0.01
+prefix eval 2 4 0.01
+Starting 71 bypass
+eval ./tmpkpec5v6k/two-seeds/seed-71 {"documents": 3, "records": 4, "arms": {"bypass": {"nll": 6.24102508276701, "ppl": 513.3845029109026, "top1_agreement": 1.0, "stock_top1_retained": 1.0, "kl_bridged_to_stock": 0.0}}, "paired": {}}
+QA bypass {'em': 0.0, 'gold_logp': -15.638827800750732, 'gold_logp_per_token': -6.25722591082255}
+Finished 71 bypass 0.08
+Starting 71 real
+{"arm": "real", "step": 1, "steps": 2, "nll": 6.225447654724121, "grad": 0.24950212240219116, "alpha": [0.02299950085580349, 0.022999506443738937, 0.02299950271844864, 0.02299950271844864], "bias": [-2.001959800720215, -2.0019595623016357, -2.001959800720215, -2.001959800720215], "mean_gate": [0.16407054662704468, 0.14460529386997223, 0.14991450309753418, 0.1760069727897644], "lr": 0.002, "kl": 0.0, "tokens_per_second": 4010.904627029868}
+{"arm": "real", "step": 2, "steps": 2, "nll": 6.234004020690918, "grad": 0.1835748255252838, "alpha": [0.02120758593082428, 0.02300516702234745, 0.022724559530615807, 0.021426526829600334], "bias": [-2.003565549850464, -2.002321481704712, -2.002415418624878, -2.0034093856811523], "mean_gate": [0.1762457638978958, 0.15451328456401825, 0.1465228796005249, 0.13684415817260742], "lr": 0.002, "kl": 0.0, "tokens_per_second": 4500.413050360723}
+eval ./tmpkpec5v6k/two-seeds/seed-71 {"documents": 3, "records": 4, "arms": {"bypass": {"nll": 6.24102508276701, "ppl": 513.3845029109026, "top1_agreement": 1.0, "stock_top1_retained": 1.0, "kl_bridged_to_stock": 0.0}, "real": {"nll": 6.241165682673454, "ppl": 513.456689798598, "top1_agreement": 0.90625, "stock_top1_retained": 0.90625, "kl_bridged_to_stock": 2.8784567582818e-06}}, "paired": {"real minus bypass": {"delta_nll": 0.00014059990644454956, "delta_ppl_percent": 0.014060979107464958, "ci95_delta_nll": [-0.0003427863121032715, 0.0003182440996170044]}}}
+QA real {'em': 0.0, 'gold_logp': -15.64105749130249, 'gold_logp_per_token': -6.258084058761597}
+Finished 71 real 0.19
+Starting 71 permuted
+{"arm": "permuted", "step": 1, "steps": 2, "nll": 6.224564552307129, "grad": 0.056603580713272095, "alpha": [0.026999490335583687, 0.026999490335583687, 0.026999494060873985, 0.02699943631887436], "bias": [-1.9979604482650757, -1.9979604482650757, -1.9979602098464966, -1.9979777336120605], "mean_gate": [0.16884173452854156, 0.1411401480436325, 0.16144295036792755, 0.16374816000461578], "lr": 0.002, "kl": 0.0, "tokens_per_second": 5139.702834060603}
+{"arm": "permuted", "step": 2, "steps": 2, "nll": 6.234646320343018, "grad": 0.05806317552924156, "alpha": [0.02808074839413166, 0.02587742917239666, 0.0265569519251585, 0.025579286739230156], "bias": [-1.997597098350525, -1.9991159439086914, -1.998551607131958, -1.9994142055511475], "mean_gate": [0.13343080878257751, 0.17924976348876953, 0.13452543318271637, 0.1316007524728775], "lr": 0.002, "kl": 0.0, "tokens_per_second": 5122.852044055521}
+eval ./tmpkpec5v6k/two-seeds/seed-71 {"documents": 3, "records": 4, "arms": {"bypass": {"nll": 6.24102508276701, "ppl": 513.3845029109026, "top1_agreement": 1.0, "stock_top1_retained": 1.0, "kl_bridged_to_stock": 0.0}, "real": {"nll": 6.241165682673454, "ppl": 513.456689798598, "top1_agreement": 0.90625, "stock_top1_retained": 0.90625, "kl_bridged_to_stock": 2.8784567582818e-06}, "permuted": {"nll": 6.2411226481199265, "ppl": 513.4345938946436, "top1_agreement": 0.921875, "stock_top1_retained": 0.921875, "kl_bridged_to_stock": 3.2605008222219567e-06}}, "paired": {"real minus bypass": {"delta_nll": 0.00014059990644454956, "delta_ppl_percent": 0.014060979107464958, "ci95_delta_nll": [-0.0003427863121032715, 0.0003182440996170044]}, "real minus permuted": {"delta_nll": 4.303455352783203e-05, "delta_ppl_percent": 0.004303547952751398, "ci95_delta_nll": [-0.0008459389209747314, 0.0005482733249664307]}, "permuted minus bypass": {"delta_nll": 9.756535291671753e-05, "delta_ppl_percent": 0.009757011257055359, "ci95_delta_nll": [-0.00023002922534942627, 0.00050315260887146]}}}
+QA permuted {'em': 0.0, 'gold_logp': -15.634819507598877, 'gold_logp_per_token': -6.255411704381308}
+Finished 71 permuted 0.29
+Starting 71 qwen-only
+{"arm": "qwen-only", "step": 1, "steps": 2, "nll": 6.225462913513184, "grad": 0.06053568422794342, "alpha": [0.02299950085580349, 0.02299950271844864, 0.022999504581093788, 0.02299950271844864], "bias": [-2.001959800720215, -2.001959800720215, -2.001959800720215, -2.001959800720215], "mean_gate": [0.15606336295604706, 0.14186400175094604, 0.12537331879138947, 0.16526442766189575], "lr": 0.002, "kl": 0.0, "tokens_per_second": 4795.444288770428}
+{"arm": "qwen-only", "step": 2, "steps": 2, "nll": 6.236426830291748, "grad": 0.06958083808422089, "alpha": [0.020999427884817123, 0.02125263214111328, 0.02132498472929001, 0.021153494715690613], "bias": [-2.003908395767212, -2.003695249557495, -2.0036239624023438, -2.0038199424743652], "mean_gate": [0.1637815684080124, 0.1459999978542328, 0.17208682000637054, 0.1156209409236908], "lr": 0.002, "kl": 0.0, "tokens_per_second": 4776.981027952347}
+eval ./tmpkpec5v6k/two-seeds/seed-71 {"documents": 3, "records": 4, "arms": {"bypass": {"nll": 6.24102508276701, "ppl": 513.3845029109026, "top1_agreement": 1.0, "stock_top1_retained": 1.0, "kl_bridged_to_stock": 0.0}, "real": {"nll": 6.241165682673454, "ppl": 513.456689798598, "top1_agreement": 0.90625, "stock_top1_retained": 0.90625, "kl_bridged_to_stock": 2.8784567582818e-06}, "permuted": {"nll": 6.2411226481199265, "ppl": 513.4345938946436, "top1_agreement": 0.921875, "stock_top1_retained": 0.921875, "kl_bridged_to_stock": 3.2605008222219567e-06}, "qwen-only": {"nll": 6.239953324198723, "ppl": 512.8345734195448, "top1_agreement": 0.640625, "stock_top1_retained": 0.640625, "kl_bridged_to_stock": 7.745349432752846e-05}}, "paired": {"real minus bypass": {"delta_nll": 0.00014059990644454956, "delta_ppl_percent": 0.014060979107464958, "ci95_delta_nll": [-0.0003427863121032715, 0.0003182440996170044]}, "real minus permuted": {"delta_nll": 4.303455352783203e-05, "delta_ppl_percent": 0.004303547952751398, "ci95_delta_nll": [-0.0008459389209747314, 0.0005482733249664307]}, "real minus qwen-only": {"delta_nll": 0.0012123584747314453, "delta_ppl_percent": 0.12130936783471638, "ci95_delta_nll": [-0.003257155418395996, 0.0029508769512176514]}, "permuted minus bypass": {"delta_nll": 9.756535291671753e-05, "delta_ppl_percent": 0.009757011257055359, "ci95_delta_nll": [-0.00023002922534942627, 0.00050315260887146]}, "permuted minus qwen-only": {"delta_nll": 0.0011693239212036133, "delta_ppl_percent": 0.11700078469709045, "ci95_delta_nll": [-0.0024112164974212646, 0.003029346466064453]}, "qwen-only minus bypass": {"delta_nll": -0.0010717585682868958, "delta_ppl_percent": -0.1071184440199764, "ci95_delta_nll": [-0.0026821792125701904, 0.0029143691062927246]}, "qwen-only minus permuted": {"delta_nll": -0.0011693239212036133, "delta_ppl_percent": -0.11686405283824089, "ci95_delta_nll": [-0.003029346466064453, 0.0024112164974212646]}}}
+QA qwen-only {'em': 0.0, 'gold_logp': -15.611019134521484, 'gold_logp_per_token': -6.24531110127767}
+Finished 71 qwen-only 0.43
+Starting 71 stitched
+{"arm": "stitched", "step": 1, "steps": 2, "nll": 6.224739074707031, "grad": 0.29230132699012756, "alpha": [0.49998998641967773, 0.49998998641967773, 0.49998998641967773, 0.49998998641967773], "bias": [-1.999959945678711, -1.999959945678711, -1.999959945678711, -1.999959945678711], "mean_gate": [0.1639506220817566, 0.16824871301651, 0.13192588090896606, 0.14514872431755066], "lr": 0.002, "kl": 0.0, "tokens_per_second": 5024.336576962591}
+{"arm": "stitched", "step": 2, "steps": 2, "nll": 6.2347412109375, "grad": 0.2780255973339081, "alpha": [0.4984917640686035, 0.49849173426628113, 0.4984918236732483, 0.4984917640686035], "bias": [-2.001408100128174, -2.001408100128174, -2.0014078617095947, -2.001408100128174], "mean_gate": [0.15143983066082, 0.13492657244205475, 0.14093971252441406, 0.1479000747203827], "lr": 0.002, "kl": 0.0, "tokens_per_second": 4997.933699126392}
+eval ./tmpkpec5v6k/two-seeds/seed-71 {"documents": 3, "records": 4, "arms": {"bypass": {"nll": 6.24102508276701, "ppl": 513.3845029109026, "top1_agreement": 1.0, "stock_top1_retained": 1.0, "kl_bridged_to_stock": 0.0}, "real": {"nll": 6.241165682673454, "ppl": 513.456689798598, "top1_agreement": 0.90625, "stock_top1_retained": 0.90625, "kl_bridged_to_stock": 2.8784567582818e-06}, "permuted": {"nll": 6.2411226481199265, "ppl": 513.4345938946436, "top1_agreement": 0.921875, "stock_top1_retained": 0.921875, "kl_bridged_to_stock": 3.2605008222219567e-06}, "qwen-only": {"nll": 6.239953324198723, "ppl": 512.8345734195448, "top1_agreement": 0.640625, "stock_top1_retained": 0.640625, "kl_bridged_to_stock": 7.745349432752846e-05}, "stitched": {"nll": 6.241793140769005, "ppl": 513.7789634513595, "top1_agreement": 0.90625, "stock_top1_retained": 0.90625, "kl_bridged_to_stock": 1.1477345204014e-05}}, "paired": {"real minus bypass": {"delta_nll": 0.00014059990644454956, "delta_ppl_percent": 0.014060979107464958, "ci95_delta_nll": [-0.0003427863121032715, 0.0003182440996170044]}, "real minus permuted": {"delta_nll": 4.303455352783203e-05, "delta_ppl_percent": 0.004303547952751398, "ci95_delta_nll": [-0.0008459389209747314, 0.0005482733249664307]}, "real minus qwen-only": {"delta_nll": 0.0012123584747314453, "delta_ppl_percent": 0.12130936783471638, "ci95_delta_nll": [-0.003257155418395996, 0.0029508769512176514]}, "permuted minus bypass": {"delta_nll": 9.756535291671753e-05, "delta_ppl_percent": 0.009757011257055359, "ci95_delta_nll": [-0.00023002922534942627, 0.00050315260887146]}, "permuted minus qwen-only": {"delta_nll": 0.0011693239212036133, "delta_ppl_percent": 0.11700078469709045, "ci95_delta_nll": [-0.0024112164974212646, 0.003029346466064453]}, "qwen-only minus bypass": {"delta_nll": -0.0010717585682868958, "delta_ppl_percent": -0.1071184440199764, "ci95_delta_nll": [-0.0026821792125701904, 0.0029143691062927246]}, "qwen-only minus permuted": {"delta_nll": -0.0011693239212036133, "delta_ppl_percent": -0.11686405283824089, "ci95_delta_nll": [-0.003029346466064453, 0.0024112164974212646]}, "stitched minus bypass": {"delta_nll": 0.0007680580019950867, "delta_ppl_percent": 0.07683530340713819, "ci95_delta_nll": [0.00010983645915985107, 0.0016770362854003906]}, "stitched minus permuted": {"delta_nll": 0.0006704926490783691, "delta_ppl_percent": 0.06707174795208484, "ci95_delta_nll": [0.00033986568450927734, 0.0011738836765289307]}, "stitched minus qwen-only": {"delta_nll": 0.0018398165702819824, "delta_ppl_percent": 0.1841510071205893, "ci95_delta_nll": [-0.001237332820892334, 0.0038577020168304443]}}}
+QA stitched {'em': 0.0, 'gold_logp': -15.642621994018555, 'gold_logp_per_token': -6.258770624796549}
+Finished 71 stitched 0.53
+Starting 71 stitched-permuted
+{"arm": "stitched-permuted", "step": 1, "steps": 2, "nll": 6.224739074707031, "grad": 0.2980625629425049, "alpha": [0.49998998641967773, 0.49998998641967773, 0.49998998641967773, 0.49998998641967773], "bias": [-1.999959945678711, -1.999959945678711, -1.999959945678711, -1.999959945678711], "mean_gate": [0.19158443808555603, 0.11364773660898209, 0.13663843274116516, 0.14421968162059784], "lr": 0.002, "kl": 0.0, "tokens_per_second": 5072.88951285052}
+{"arm": "stitched-permuted", "step": 2, "steps": 2, "nll": 6.234029769897461, "grad": 0.29763081669807434, "alpha": [0.5014680624008179, 0.5014681220054626, 0.49849215149879456, 0.4984918534755707], "bias": [-1.9984320402145386, -1.998431921005249, -2.0013880729675293, -2.0014078617095947], "mean_gate": [0.15851333737373352, 0.17727796733379364, 0.17163968086242676, 0.1386023759841919], "lr": 0.002, "kl": 0.0, "tokens_per_second": 5066.848736621011}
+eval ./tmpkpec5v6k/two-seeds/seed-71 {"documents": 3, "records": 4, "arms": {"bypass": {"nll": 6.24102508276701, "ppl": 513.3845029109026, "top1_agreement": 1.0, "stock_top1_retained": 1.0, "kl_bridged_to_stock": 0.0}, "real": {"nll": 6.241165682673454, "ppl": 513.456689798598, "top1_agreement": 0.90625, "stock_top1_retained": 0.90625, "kl_bridged_to_stock": 2.8784567582818e-06}, "permuted": {"nll": 6.2411226481199265, "ppl": 513.4345938946436, "top1_agreement": 0.921875, "stock_top1_retained": 0.921875, "kl_bridged_to_stock": 3.2605008222219567e-06}, "qwen-only": {"nll": 6.239953324198723, "ppl": 512.8345734195448, "top1_agreement": 0.640625, "stock_top1_retained": 0.640625, "kl_bridged_to_stock": 7.745349432752846e-05}, "stitched": {"nll": 6.241793140769005, "ppl": 513.7789634513595, "top1_agreement": 0.90625, "stock_top1_retained": 0.90625, "kl_bridged_to_stock": 1.1477345204014e-05}, "stitched-permuted": {"nll": 6.240240179002285, "ppl": 512.981703581851, "top1_agreement": 0.828125, "stock_top1_retained": 0.828125, "kl_bridged_to_stock": 1.233875974548937e-05}}, "paired": {"real minus bypass": {"delta_nll": 0.00014059990644454956, "delta_ppl_percent": 0.014060979107464958, "ci95_delta_nll": [-0.0003427863121032715, 0.0003182440996170044]}, "real minus permuted": {"delta_nll": 4.303455352783203e-05, "delta_ppl_percent": 0.004303547952751398, "ci95_delta_nll": [-0.0008459389209747314, 0.0005482733249664307]}, "real minus stitched-permuted": {"delta_nll": 0.000925503671169281, "delta_ppl_percent": 0.09259320818469793, "ci95_delta_nll": [0.00019189715385437012, 0.0013665556907653809]}, "real minus qwen-only": {"delta_nll": 0.0012123584747314453, "delta_ppl_percent": 0.12130936783471638, "ci95_delta_nll": [-0.003257155418395996, 0.0029508769512176514]}, "permuted minus bypass": {"delta_nll": 9.756535291671753e-05, "delta_ppl_percent": 0.009757011257055359, "ci95_delta_nll": [-0.00023002922534942627, 0.00050315260887146]}, "permuted minus stitched-permuted": {"delta_nll": 0.000882469117641449, "delta_ppl_percent": 0.08828586080759118, "ci95_delta_nll": [0.0008182823657989502, 0.0010378360748291016]}, "permuted minus qwen-only": {"delta_nll": 0.0011693239212036133, "delta_ppl_percent": 0.11700078469709045, "ci95_delta_nll": [-0.0024112164974212646, 0.003029346466064453]}, "qwen-only minus bypass": {"delta_nll": -0.0010717585682868958, "delta_ppl_percent": -0.1071184440199764, "ci95_delta_nll": [-0.0026821792125701904, 0.0029143691062927246]}, "qwen-only minus permuted": {"delta_nll": -0.0011693239212036133, "delta_ppl_percent": -0.11686405283824089, "ci95_delta_nll": [-0.003029346466064453, 0.0024112164974212646]}, "qwen-only minus stitched-permuted": {"delta_nll": -0.0002868548035621643, "delta_ppl_percent": -0.02868136646567259, "ci95_delta_nll": [-0.002173870801925659, 0.003449052572250366]}, "stitched minus bypass": {"delta_nll": 0.0007680580019950867, "delta_ppl_percent": 0.07683530340713819, "ci95_delta_nll": [0.00010983645915985107, 0.0016770362854003906]}, "stitched minus permuted": {"delta_nll": 0.0006704926490783691, "delta_ppl_percent": 0.06707174795208484, "ci95_delta_nll": [0.00033986568450927734, 0.0011738836765289307]}, "stitched minus stitched-permuted": {"delta_nll": 0.0015529617667198181, "delta_ppl_percent": 0.15541682362971423, "ci95_delta_nll": [0.0011581480503082275, 0.0022117197513580322]}, "stitched minus qwen-only": {"delta_nll": 0.0018398165702819824, "delta_ppl_percent": 0.1841510071205893, "ci95_delta_nll": [-0.001237332820892334, 0.0038577020168304443]}, "stitched-permuted minus bypass": {"delta_nll": -0.0007849037647247314, "delta_ppl_percent": -0.07845958083421031, "ci95_delta_nll": [-0.0010483115911483765, -0.0005083084106445312]}, "stitched-permuted minus permuted": {"delta_nll": -0.000882469117641449, "delta_ppl_percent": -0.0882079856281783, "ci95_delta_nll": [-0.0010378360748291016, -0.0008182823657989502]}, "stitched-permuted minus qwen-only": {"delta_nll": 0.0002868548035621643, "delta_ppl_percent": 0.02868959503356168, "ci95_delta_nll": [-0.003449052572250366, 0.002173870801925659]}}}
+QA stitched-permuted {'em': 0.0, 'gold_logp': -15.647856712341309, 'gold_logp_per_token': -6.260760625203451}
+Finished 71 stitched-permuted 0.64
+Starting 193 bypass
+eval ./tmpkpec5v6k/two-seeds/seed-193 {"documents": 3, "records": 4, "arms": {"bypass": {"nll": 6.24102508276701, "ppl": 513.3845029109026, "top1_agreement": 1.0, "stock_top1_retained": 1.0, "kl_bridged_to_stock": 0.0}}, "paired": {}}
+QA bypass {'em': 0.0, 'gold_logp': -15.638827800750732, 'gold_logp_per_token': -6.25722591082255}
+Finished 193 bypass 0.72
+Starting 193 real
+{"arm": "real", "step": 1, "steps": 2, "nll": 6.234214782714844, "grad": 0.05105898901820183, "alpha": [0.026999456807971, 0.022999508306384087, 0.026999417692422867, 0.022999506443738937], "bias": [-1.9979671239852905, -2.0019593238830566, -1.9979653358459473, -2.0019595623016357], "mean_gate": [0.15567833185195923, 0.15171204507350922, 0.12639664113521576, 0.17445984482765198], "lr": 0.002, "kl": 0.0, "tokens_per_second": 4990.772537164454}
+{"arm": "real", "step": 2, "steps": 2, "nll": 6.224825859069824, "grad": 0.055204976350069046, "alpha": [0.025688089430332184, 0.020996833220124245, 0.02639942057430744, 0.022716162726283073], "bias": [-1.9993577003479004, -2.0039186477661133, -1.9988744258880615, -2.002328395843506], "mean_gate": [0.11778314411640167, 0.17569424211978912, 0.16464662551879883, 0.15060119330883026], "lr": 0.002, "kl": 0.0, "tokens_per_second": 4533.193334697194}
+eval ./tmpkpec5v6k/two-seeds/seed-193 {"documents": 3, "records": 4, "arms": {"bypass": {"nll": 6.24102508276701, "ppl": 513.3845029109026, "top1_agreement": 1.0, "stock_top1_retained": 1.0, "kl_bridged_to_stock": 0.0}, "real": {"nll": 6.241549536585808, "ppl": 513.6538199899783, "top1_agreement": 0.921875, "stock_top1_retained": 0.921875, "kl_bridged_to_stock": 2.8488708991858402e-06}}, "paired": {"real minus bypass": {"delta_nll": 0.0005244538187980652, "delta_ppl_percent": 0.05245913687472388, "ci95_delta_nll": [-0.00032967329025268555, 0.0013472437858581543]}}}
+QA real {'em': 0.0, 'gold_logp': -15.640410423278809, 'gold_logp_per_token': -6.257869243621826}
+Finished 193 real 0.83
+Starting 193 permuted
+{"arm": "permuted", "step": 1, "steps": 2, "nll": 6.233761787414551, "grad": 0.05888998880982399, "alpha": [0.026999492198228836, 0.026999492198228836, 0.022999515756964684, 0.026999495923519135], "bias": [-1.9979603290557861, -1.9979603290557861, -2.0019540786743164, -1.997960090637207], "mean_gate": [0.1342330425977707, 0.1746678352355957, 0.15314197540283203, 0.17401818931102753], "lr": 0.002, "kl": 0.0, "tokens_per_second": 4962.394285086451}
+{"arm": "permuted", "step": 2, "steps": 2, "nll": 6.224441051483154, "grad": 0.05738762766122818, "alpha": [0.028996383771300316, 0.028825337067246437, 0.022790737450122833, 0.028951844200491905], "bias": [-1.9959198236465454, -1.9959825277328491, -2.0006020069122314, -1.995936393737793], "mean_gate": [0.1289537400007248, 0.13786053657531738, 0.17388416826725006, 0.15679053962230682], "lr": 0.002, "kl": 0.0, "tokens_per_second": 5047.567403873343}
+eval ./tmpkpec5v6k/two-seeds/seed-193 {"documents": 3, "records": 4, "arms": {"bypass": {"nll": 6.24102508276701, "ppl": 513.3845029109026, "top1_agreement": 1.0, "stock_top1_retained": 1.0, "kl_bridged_to_stock": 0.0}, "real": {"nll": 6.241549536585808, "ppl": 513.6538199899783, "top1_agreement": 0.921875, "stock_top1_retained": 0.921875, "kl_bridged_to_stock": 2.8488708991858402e-06}, "permuted": {"nll": 6.240723513066769, "ppl": 513.2297050425979, "top1_agreement": 0.953125, "stock_top1_retained": 0.953125, "kl_bridged_to_stock": 3.574012538365423e-06}}, "paired": {"real minus bypass": {"delta_nll": 0.0005244538187980652, "delta_ppl_percent": 0.05245913687472388, "ci95_delta_nll": [-0.00032967329025268555, 0.0013472437858581543]}, "real minus permuted": {"delta_nll": 0.000826023519039154, "delta_ppl_percent": 0.08263647704202444, "ci95_delta_nll": [8.621811866760254e-05, 0.0011025220155715942]}, "permuted minus bypass": {"delta_nll": -0.00030156970024108887, "delta_ppl_percent": -0.030152423266969926, "ci95_delta_nll": [-0.0005623996257781982, 0.0003344118595123291]}}}
+QA permuted {'em': 0.0, 'gold_logp': -15.639452934265137, 'gold_logp_per_token': -6.2575290997823085}
+Finished 193 permuted 0.94
+Starting 193 qwen-only
+{"arm": "qwen-only", "step": 1, "steps": 2, "nll": 6.234240531921387, "grad": 0.05421217158436775, "alpha": [0.02299952134490013, 0.02299955114722252, 0.02299961820244789, 0.02299950271844864], "bias": [-2.0019569396972656, -2.0019571781158447, -2.00195574760437, -2.001959800720215], "mean_gate": [0.18548160791397095, 0.14708739519119263, 0.12631994485855103, 0.14825540781021118], "lr": 0.002, "kl": 0.0, "tokens_per_second": 4693.687705992867}
+{"arm": "qwen-only", "step": 2, "steps": 2, "nll": 6.225831031799316, "grad": 0.07487614452838898, "alpha": [0.021052036434412003, 0.021486056968569756, 0.02150532975792885, 0.02392532303929329], "bias": [-2.003593683242798, -2.0034313201904297, -2.0034146308898926, -2.0010986328125], "mean_gate": [0.15627652406692505, 0.16402491927146912, 0.16249863803386688, 0.13683629035949707], "lr": 0.002, "kl": 0.0, "tokens_per_second": 4732.677639406852}
+eval ./tmpkpec5v6k/two-seeds/seed-193 {"documents": 3, "records": 4, "arms": {"bypass": {"nll": 6.24102508276701, "ppl": 513.3845029109026, "top1_agreement": 1.0, "stock_top1_retained": 1.0, "kl_bridged_to_stock": 0.0}, "real": {"nll": 6.241549536585808, "ppl": 513.6538199899783, "top1_agreement": 0.921875, "stock_top1_retained": 0.921875, "kl_bridged_to_stock": 2.8488708991858402e-06}, "permuted": {"nll": 6.240723513066769, "ppl": 513.2297050425979, "top1_agreement": 0.953125, "stock_top1_retained": 0.953125, "kl_bridged_to_stock": 3.574012538365423e-06}, "qwen-only": {"nll": 6.241211734712124, "ppl": 513.480336070407, "top1_agreement": 0.703125, "stock_top1_retained": 0.703125, "kl_bridged_to_stock": 7.975656970415912e-05}}, "paired": {"real minus bypass": {"delta_nll": 0.0005244538187980652, "delta_ppl_percent": 0.05245913687472388, "ci95_delta_nll": [-0.00032967329025268555, 0.0013472437858581543]}, "real minus permuted": {"delta_nll": 0.000826023519039154, "delta_ppl_percent": 0.08263647704202444, "ci95_delta_nll": [8.621811866760254e-05, 0.0011025220155715942]}, "real minus qwen-only": {"delta_nll": 0.00033780187368392944, "delta_ppl_percent": 0.033785893516183885, "ci95_delta_nll": [-0.0005389750003814697, 0.001622915267944336]}, "permuted minus bypass": {"delta_nll": -0.00030156970024108887, "delta_ppl_percent": -0.030152423266969926, "ci95_delta_nll": [-0.0005623996257781982, 0.0003344118595123291]}, "permuted minus qwen-only": {"delta_nll": -0.0004882216453552246, "delta_ppl_percent": -0.04881024845608099, "ci95_delta_nll": [-0.0009688884019851685, 0.0006100833415985107]}, "qwen-only minus bypass": {"delta_nll": 0.00018665194511413574, "delta_ppl_percent": 0.01866693656722867, "ci95_delta_nll": [-0.00027567148208618164, 0.0004064887762069702]}, "qwen-only minus permuted": {"delta_nll": 0.0004882216453552246, "delta_ppl_percent": 0.048834084494053784, "ci95_delta_nll": [-0.0006100833415985107, 0.0009688884019851685]}}}
+QA qwen-only {'em': 0.0, 'gold_logp': -15.656793594360352, 'gold_logp_per_token': -6.264856656392416}
+Finished 193 qwen-only 1.08
+QA bypass {'em': 0.0, 'gold_logp': -15.638827323913574, 'gold_logp_per_token': -6.257225672403971}
+PASS eight fits, incremental NLL/QA, paired bootstrap, batched generation vs serial and resume
+PASS smoke_stage2.py
+Running smoke_phases.py
+W1219 08:16:03.539000 38254 .cpuenv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+PASS ridge, KL-anchored chunked gradient and 1-TV
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+probe L1-real {'1': -0.25517070293426514, '3': -0.2653694152832031, '5': -0.21852946281433105}
+probe L1-permuted {'1': -0.20793414115905762, '3': -0.2669062614440918, '5': -0.26624464988708496}
+probe L14-real {'1': -0.24824285507202148, '3': -0.1873406171798706, '5': -0.21969521045684814}
+probe L14-permuted {'1': -0.20089054107666016, '3': -0.21978425979614258, '5': -0.34249186515808105}
+Caching ./tmpjcpkemey/A/cache/native/train [3, 5] 0 8
+Caching ./tmpjcpkemey/A/cache/native/eval [3, 5] 0 8
+Starting ./tmpjcpkemey/A/L1-site5 bypass
+Eval ./tmpjcpkemey/A/L1-site5 bypass NLL 6.244629360735416 KL 0.0 1-TV 1.0
+QA bypass {'em': 0.0, 'gold_logp': -15.639226913452148, 'gold_logp_per_token': -6.2573048273722325}
+Starting ./tmpjcpkemey/A/L1-site5 stitched
+reader parameters 1288
+{"arm": "stitched", "step": 1, "steps": 4, "nll": 6.233157157897949, "grad": 0.2915368676185608, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.14011234045028687, 0.1440364271402359, 0.15027624368667603, 0.14439086616039276], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 3751.776838334148}
+{"arm": "stitched", "step": 4, "steps": 4, "nll": 6.236238752092634, "grad": 0.31007304787635803, "alpha": [0.499281108379364, 0.5001388192176819, 0.500114917755127, 0.49981656670570374], "bias": [-2.0072035789489746, -1.9989025592803955, -1.998987078666687, -2.001901626586914], "mean_gate": [0.12445814907550812, 0.1229042112827301, 0.15777529776096344, 0.16528983414173126], "lr": 0.00012500000000000006, "kl": 1.3441038910449216e-06, "tokens_per_second": 4295.3200155990935}
+Eval ./tmpjcpkemey/A/L1-site5 stitched NLL 6.2447550892829895 KL 1.1823988028680787e-06 1-TV 0.9994329204782844
+QA stitched {'em': 0.0, 'gold_logp': -15.638380527496338, 'gold_logp_per_token': -6.256945371627808}
+Starting ./tmpjcpkemey/A/L1-site5 stitched-permuted
+reader parameters 1288
+{"arm": "stitched-permuted", "step": 1, "steps": 4, "nll": 6.233157157897949, "grad": 0.26275596022605896, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.1280229389667511, 0.14482636749744415, 0.17048215866088867, 0.1360672563314438], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 4455.8159871446915}
+{"arm": "stitched-permuted", "step": 4, "steps": 4, "nll": 6.236468178885324, "grad": 0.2749585211277008, "alpha": [0.49922409653663635, 0.4994103014469147, 0.5000535845756531, 0.4995584785938263], "bias": [-2.007586717605591, -2.006275177001953, -2.0073623657226562, -2.004624366760254], "mean_gate": [0.115726999938488, 0.12170328199863434, 0.158126562833786, 0.1682261824607849], "lr": 0.00012500000000000006, "kl": 9.23758047325204e-07, "tokens_per_second": 4533.862272740959}
+Eval ./tmpjcpkemey/A/L1-site5 stitched-permuted NLL 6.244587238878012 KL 1.1654295519747393e-06 1-TV 0.9994302378036082
+QA stitched-permuted {'em': 0.0, 'gold_logp': -15.638846397399902, 'gold_logp_per_token': -6.2572126388549805}
+Starting ./tmpjcpkemey/A/L14-site3 bypass
+Eval ./tmpjcpkemey/A/L14-site3 bypass NLL 6.244629360735416 KL 0.0 1-TV 1.0
+QA bypass {'em': 0.0, 'gold_logp': -15.639226913452148, 'gold_logp_per_token': -6.2573048273722325}
+Starting ./tmpjcpkemey/A/L14-site3 stitched
+reader parameters 1288
+{"arm": "stitched", "step": 1, "steps": 4, "nll": 6.233157157897949, "grad": 0.3088119328022003, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.12114453315734863, 0.14875653386116028, 0.19607245922088623, 0.17651785910129547], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 3025.647077595406}
+{"arm": "stitched", "step": 4, "steps": 4, "nll": 6.236238752092634, "grad": 0.35498860478401184, "alpha": [0.499220609664917, 0.500072717666626, 0.4992411434650421, 0.4994654059410095], "bias": [-2.007747173309326, -2.007171154022217, -2.007826328277588, -2.0049240589141846], "mean_gate": [0.1400667130947113, 0.14166830480098724, 0.14346785843372345, 0.19985230267047882], "lr": 0.00012500000000000006, "kl": 1.1988267942797393e-06, "tokens_per_second": 3076.097326947533}
+Eval ./tmpjcpkemey/A/L14-site3 stitched NLL 6.24454814940691 KL 1.05661099425447e-06 1-TV 0.9994554007425904
+QA stitched {'em': 0.0, 'gold_logp': -15.64175796508789, 'gold_logp_per_token': -6.2583859761555996}
+Starting ./tmpjcpkemey/A/L14-site3 stitched-permuted
+reader parameters 1288
+{"arm": "stitched-permuted", "step": 1, "steps": 4, "nll": 6.233157157897949, "grad": 0.30421924591064453, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.12322299182415009, 0.11456666141748428, 0.17336373031139374, 0.16997238993644714], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 3105.2886937755793}
+{"arm": "stitched-permuted", "step": 4, "steps": 4, "nll": 6.235735212053571, "grad": 0.29987362027168274, "alpha": [0.4997768998146057, 0.4993608295917511, 0.499509334564209, 0.5007109642028809], "bias": [-2.0021960735321045, -2.005488395690918, -2.004368782043457, -2.000622034072876], "mean_gate": [0.12848757207393646, 0.1391441524028778, 0.16164088249206543, 0.158418208360672], "lr": 0.00012500000000000006, "kl": 9.903114265138617e-07, "tokens_per_second": 3179.248800684085}
+Eval ./tmpjcpkemey/A/L14-site3 stitched-permuted NLL 6.2446178533136845 KL 1.3166456653834757e-06 1-TV 0.9994049677625299
+QA stitched-permuted {'em': 0.0, 'gold_logp': -15.644640922546387, 'gold_logp_per_token': -6.259541352589926}
+Starting ./tmpjcpkemey/A/L1-site3 bypass
+Eval ./tmpjcpkemey/A/L1-site3 bypass NLL 6.244629360735416 KL 0.0 1-TV 1.0
+QA bypass {'em': 0.0, 'gold_logp': -15.639226913452148, 'gold_logp_per_token': -6.2573048273722325}
+Starting ./tmpjcpkemey/A/L1-site3 stitched
+reader parameters 1288
+{"arm": "stitched", "step": 1, "steps": 4, "nll": 6.233157157897949, "grad": 0.30845269560813904, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.14151498675346375, 0.14409145712852478, 0.15158876776695251, 0.1534193456172943], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 3163.9834254258117}
+{"arm": "stitched", "step": 4, "steps": 4, "nll": 6.236303056989398, "grad": 0.3180215656757355, "alpha": [0.4992291033267975, 0.4992406368255615, 0.4992908239364624, 0.4992724061012268], "bias": [-2.007734537124634, -2.0076990127563477, -2.007345199584961, -2.0077226161956787], "mean_gate": [0.12663108110427856, 0.12376333773136139, 0.15985862910747528, 0.1622336208820343], "lr": 0.00012500000000000006, "kl": 1.355817013453426e-06, "tokens_per_second": 3184.2644950299355}
+Eval ./tmpjcpkemey/A/L1-site3 stitched NLL 6.244704257696867 KL 1.2124346788766616e-06 1-TV 0.9994213185273111
+QA stitched {'em': 0.0, 'gold_logp': -15.638569831848145, 'gold_logp_per_token': -6.257024923960367}
+Starting ./tmpjcpkemey/A/L1-site3 stitched-permuted
+reader parameters 1288
+{"arm": "stitched-permuted", "step": 1, "steps": 4, "nll": 6.233157157897949, "grad": 0.2802867889404297, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.12961077690124512, 0.1449553370475769, 0.172948956489563, 0.14299923181533813], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 2924.8673754288884}
+{"arm": "stitched-permuted", "step": 4, "steps": 4, "nll": 6.235935756138393, "grad": 0.28287196159362793, "alpha": [0.4994746744632721, 0.4996494650840759, 0.5006961822509766, 0.499316930770874], "bias": [-2.0048437118530273, -2.003894090652466, -1.9925291538238525, -2.006147623062134], "mean_gate": [0.11649929732084274, 0.12229567766189575, 0.16274391114711761, 0.16850487887859344], "lr": 0.00012500000000000006, "kl": 9.78039484575025e-07, "tokens_per_second": 3018.737421514069}
+Eval ./tmpjcpkemey/A/L1-site3 stitched-permuted NLL 6.244552966207266 KL 1.2859130187337087e-06 1-TV 0.9993976699188352
+QA stitched-permuted {'em': 0.0, 'gold_logp': -15.63786792755127, 'gold_logp_per_token': -6.256824652353922}
+Screen selection for PLE ablation {'layer': 14, 'site': 3, 'seed': 71, 'external_delta': -0.0004243701696395874}
+Caching ./tmpjcpkemey/A/cache/without-ple/train [3] 0 8
+Caching ./tmpjcpkemey/A/cache/without-ple/eval [3] 0 8
+Starting ./tmpjcpkemey/A/without-ple bypass
+Eval ./tmpjcpkemey/A/without-ple bypass NLL 6.244713317602873 KL 0.0 1-TV 1.0
+QA bypass {'em': 0.0, 'gold_logp': -15.642782211303711, 'gold_logp_per_token': -6.258786837259928}
+Starting ./tmpjcpkemey/A/without-ple stitched
+reader parameters 1288
+{"arm": "stitched", "step": 1, "steps": 4, "nll": 6.233458995819092, "grad": 0.31044694781303406, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.12231771647930145, 0.14980807900428772, 0.19762304425239563, 0.17813992500305176], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 3096.012681314045}
+{"arm": "stitched", "step": 4, "steps": 4, "nll": 6.235920497349331, "grad": 0.35867106914520264, "alpha": [0.49924424290657043, 0.49930018186569214, 0.49923422932624817, 0.49941977858543396], "bias": [-2.007608413696289, -2.007335662841797, -2.007658004760742, -2.005768060684204], "mean_gate": [0.14028292894363403, 0.14151427149772644, 0.14501512050628662, 0.19818049669265747], "lr": 0.00012500000000000006, "kl": 1.1688186662338142e-06, "tokens_per_second": 3168.5358095715305}
+Eval ./tmpjcpkemey/A/without-ple stitched NLL 6.244700208306313 KL 1.060265947927519e-06 1-TV 0.9994548331014812
+QA stitched {'em': 0.0, 'gold_logp': -15.644150733947754, 'gold_logp_per_token': -6.259285608927408}
+Starting ./tmpjcpkemey/A/without-ple stitched-permuted
+reader parameters 1288
+{"arm": "stitched-permuted", "step": 1, "steps": 4, "nll": 6.233458995819092, "grad": 0.3044413626194, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.12333638966083527, 0.11497776210308075, 0.1730048954486847, 0.16915903985500336], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 3169.2189358952796}
+{"arm": "stitched-permuted", "step": 4, "steps": 4, "nll": 6.235654013497489, "grad": 0.3021093010902405, "alpha": [0.4997551441192627, 0.49935975670814514, 0.49953287839889526, 0.5007097125053406], "bias": [-2.0023677349090576, -2.0057175159454346, -2.004225254058838, -2.000591993331909], "mean_gate": [0.129191055893898, 0.13718481361865997, 0.16332049667835236, 0.15753692388534546], "lr": 0.00012500000000000006, "kl": 1.0100268679837297e-06, "tokens_per_second": 3174.813169709938}
+Eval ./tmpjcpkemey/A/without-ple stitched-permuted NLL 6.2447003573179245 KL 1.3233624347464001e-06 1-TV 0.9994049035012722
+QA stitched-permuted {'em': 0.0, 'gold_logp': -15.64763879776001, 'gold_logp_per_token': -6.2608061631520595}
+PASS phase A gate movement [0.49924424290657043, 0.49930018186569214, 0.49923422932624817, 0.49941977858543396] [-2.007608413696289, -2.007335662841797, -2.007658004760742, -2.005768060684204]
+Caching ./tmpjcpkemey/B/cache/native/train [3] 0 8
+Caching ./tmpjcpkemey/B/cache/native/eval [3] 0 8
+Caching ./tmpjcpkemey/B/cache/monitor/eval [3] 0 8
+Starting ./tmpjcpkemey/B/seed-71 bypass
+Eval ./tmpjcpkemey/B/seed-71 bypass NLL 6.23620506003499 KL 0.0 1-TV 1.0
+QA bypass {'em': 0.0, 'gold_logp': -15.639226913452148, 'gold_logp_per_token': -6.2573048273722325}
+Starting ./tmpjcpkemey/B/seed-71 stitched
+reader parameters 1288
+{"arm": "stitched", "step": 1, "steps": 4, "nll": 6.233157157897949, "grad": 0.30845269560813904, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.14151498675346375, 0.14409145712852478, 0.15158876776695251, 0.1534193456172943], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 2956.3478593923237}
+Eval ./tmpjcpkemey/B/seed-71/at-64 stitched NLL 6.244685985147953 KL 7.988995971430768e-07 1-TV 0.9995304616168141
+{"arm": "stitched", "step": 4, "steps": 4, "nll": 6.236303056989398, "grad": 0.3180215656757355, "alpha": [0.4992291033267975, 0.4992406368255615, 0.4992908239364624, 0.4992724061012268], "bias": [-2.007734537124634, -2.0076990127563477, -2.007345199584961, -2.0077226161956787], "mean_gate": [0.12663108110427856, 0.12376333773136139, 0.15985862910747528, 0.1622336208820343], "lr": 0.00012500000000000006, "kl": 1.355817013453426e-06, "tokens_per_second": 1434.1609606872973}
+Eval ./tmpjcpkemey/B/seed-71 stitched NLL 6.236216772347689 KL 1.2788132579544254e-06 1-TV 0.9994026781059802
+Eval ./tmpjcpkemey/B/seed-71 address-swap NLL 6.236098434776068 KL 1.423404493827718e-06 1-TV 0.9993857927620411
+QA stitched {'em': 0.0, 'gold_logp': -15.638569831848145, 'gold_logp_per_token': -6.257024923960367}
+Starting ./tmpjcpkemey/B/seed-71 stitched-permuted
+reader parameters 1288
+{"arm": "stitched-permuted", "step": 1, "steps": 4, "nll": 6.233157157897949, "grad": 0.2802867889404297, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.12961077690124512, 0.1449553370475769, 0.172948956489563, 0.14299923181533813], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 3067.901372559257}
+Eval ./tmpjcpkemey/B/seed-71/at-64 stitched-permuted NLL 6.24459595233202 KL 8.386389591663601e-07 1-TV 0.9995170035399497
+{"arm": "stitched-permuted", "step": 4, "steps": 4, "nll": 6.235935756138393, "grad": 0.28287196159362793, "alpha": [0.4994746744632721, 0.4996494650840759, 0.5006961822509766, 0.499316930770874], "bias": [-2.0048437118530273, -2.003894090652466, -1.9925291538238525, -2.006147623062134], "mean_gate": [0.11649929732084274, 0.12229567766189575, 0.16274391114711761, 0.16850487887859344], "lr": 0.00012500000000000006, "kl": 9.78039484575025e-07, "tokens_per_second": 1445.2097629478844}
+Eval ./tmpjcpkemey/B/seed-71 stitched-permuted NLL 6.236309051513672 KL 1.3808959096195395e-06 1-TV 0.9993894547224045
+QA stitched-permuted {'em': 0.0, 'gold_logp': -15.63786792755127, 'gold_logp_per_token': -6.256824652353922}
+Starting ./tmpjcpkemey/B/seed-71 qwen-only
+reader parameters 246280
+{"arm": "qwen-only", "step": 1, "steps": 4, "nll": 6.233157157897949, "grad": 0.053404197096824646, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.17870506644248962, 0.11860786378383636, 0.1509929746389389, 0.1013820469379425], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 2727.7860823062924}
+Eval ./tmpjcpkemey/B/seed-71/at-64 qwen-only NLL 6.244372956454754 KL 4.8032991095681155e-06 1-TV 0.998847680632025
+{"arm": "qwen-only", "step": 4, "steps": 4, "nll": 6.2355853489467075, "grad": 0.06861706078052521, "alpha": [0.4995439350605011, 0.49958762526512146, 0.49965664744377136, 0.4995531439781189], "bias": [-2.0042669773101807, -2.0039236545562744, -2.0037026405334473, -2.004175901412964], "mean_gate": [0.16310159862041473, 0.13665840029716492, 0.14216452836990356, 0.07644619792699814], "lr": 0.00012500000000000006, "kl": 6.271710195246019e-06, "tokens_per_second": 1328.659383948523}
+Eval ./tmpjcpkemey/B/seed-71 qwen-only NLL 6.236318077892065 KL 7.62520048880333e-06 1-TV 0.9985278551466763
+QA qwen-only {'em': 0.0, 'gold_logp': -15.639707565307617, 'gold_logp_per_token': -6.257382233937582}
+Starting ./tmpjcpkemey/B/seed-193 bypass
+Eval ./tmpjcpkemey/B/seed-193 bypass NLL 6.23620506003499 KL 0.0 1-TV 1.0
+QA bypass {'em': 0.0, 'gold_logp': -15.639226913452148, 'gold_logp_per_token': -6.2573048273722325}
+Starting ./tmpjcpkemey/B/seed-193 stitched
+reader parameters 1288
+{"arm": "stitched", "step": 1, "steps": 4, "nll": 6.256053924560547, "grad": 0.2787519097328186, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.11046572029590607, 0.15046943724155426, 0.1658172458410263, 0.14166146516799927], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 3119.3392259576754}
+Eval ./tmpjcpkemey/B/seed-193/at-64 stitched NLL 6.244520377367735 KL 7.083074944347345e-07 1-TV 0.9995527737773955
+{"arm": "stitched", "step": 4, "steps": 4, "nll": 6.2471193586077005, "grad": 0.2506435811519623, "alpha": [0.4994310736656189, 0.49973469972610474, 0.4999436140060425, 0.49976906180381775], "bias": [-2.005587100982666, -2.0032153129577637, -2.000406265258789, -2.0022571086883545], "mean_gate": [0.14081093668937683, 0.12073250114917755, 0.13689522445201874, 0.12527957558631897], "lr": 0.00012500000000000006, "kl": 9.149126916392041e-07, "tokens_per_second": 1532.7811664459257}
+Eval ./tmpjcpkemey/B/seed-193 stitched NLL 6.236310750246048 KL 1.3108468088773861e-06 1-TV 0.9994085361249745
+Eval ./tmpjcpkemey/B/seed-193 address-swap NLL 6.236210096627474 KL 1.2137525704503105e-06 1-TV 0.9994264519773424
+QA stitched {'em': 0.0, 'gold_logp': -15.638507843017578, 'gold_logp_per_token': -6.257008075714111}
+Starting ./tmpjcpkemey/B/seed-193 stitched-permuted
+reader parameters 1288
+{"arm": "stitched-permuted", "step": 1, "steps": 4, "nll": 6.256053924560547, "grad": 0.28595268726348877, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.11210434883832932, 0.13184182345867157, 0.18372349441051483, 0.10564883053302765], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 3118.1741288903368}
+Eval ./tmpjcpkemey/B/seed-193/at-64 stitched-permuted NLL 6.24478942528367 KL 8.154746944377678e-07 1-TV 0.999522821046412
+{"arm": "stitched-permuted", "step": 4, "steps": 4, "nll": 6.2472719464983255, "grad": 0.3071180284023285, "alpha": [0.499264657497406, 0.499225378036499, 0.49944767355918884, 0.4992271065711975], "bias": [-2.007283926010132, -2.0077812671661377, -2.0057637691497803, -2.0078682899475098], "mean_gate": [0.11332397907972336, 0.12095552682876587, 0.21625865995883942, 0.15139469504356384], "lr": 0.00012500000000000006, "kl": 1.0720729213582153e-06, "tokens_per_second": 1506.3822745506504}
+Eval ./tmpjcpkemey/B/seed-193 stitched-permuted NLL 6.236273542046547 KL 1.1404710580364963e-06 1-TV 0.999440127518028
+QA stitched-permuted {'em': 0.0, 'gold_logp': -15.64132022857666, 'gold_logp_per_token': -6.25820811589559}
+PASS phase B gate movement [0.4992291033267975, 0.4992406368255615, 0.4992908239364624, 0.4992724061012268] [-2.007734537124634, -2.0076990127563477, -2.007345199584961, -2.0077226161956787]
+PASS selection, held-out confirmation, PLE restoration, eight screen fits, five confirmation fits, STOP
+PASS smoke_phases.py
+Running smoke2c.py
+W1219 08:16:09.027000 38651 .cpuenv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Dense rows 1031 packed bytes 272184
+Packing 256 0 1031
+Packing 8 0 1031
+PASS packed dense vs FP8 memmap bitwise, both arms, scales, shuffled duplicates
+Block 1 linear_attn parity {'batch': 2, 'length': 256, 'y': {'rel_l2': 2.0, 'cos': -1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 2.0, 'cos': -1.0, 'norm_ratio': 1.0}}
+Block 1 linear_attn parity {'batch': 2, 'length': 256, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Block 1 linear_attn parity {'batch': 2, 'length': 37, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 1.9984321373352545, 'cos': -0.9976487230719142, 'norm_ratio': 0.9996078909317482}}
+PASS rejects bad forward and backward-only corruption at T=37
+Block 1 linear_attn parity {'batch': 2, 'length': 256, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Block 1 linear_attn parity {'batch': 2, 'length': 37, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Site-1 suffix gradient {'site': 1, 'batch': 1, 'length': 256, 'recompute': 4, 'rel_l2': 2.0, 'cos': -0.9999999999999999, 'norm_ratio': 1.0}
+PASS reversed suffix gradient rejected before packing
+Block 1 linear_attn parity {'batch': 2, 'length': 256, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Block 1 linear_attn parity {'batch': 2, 'length': 37, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Site-1 suffix gradient {'site': 1, 'batch': 1, 'length': 16, 'recompute': 4, 'rel_l2': 0.0, 'cos': 0.9999999999999999, 'norm_ratio': 1.0}
+Dense rows 1031 packed bytes 272184
+Packing 256 0 1031
+Packing 8 0 1031
+Site-1 memory canary {'site': 1, 'batch': 4, 'length': 16, 'chunk': 16, 'recompute': 4, 'peak_gib': None, 'error': 'fixture OOM'}
+PASS simulated OOM after packing aborts before cache
+Block 1 linear_attn parity {'batch': 2, 'length': 256, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Block 1 linear_attn parity {'batch': 2, 'length': 37, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Site-1 suffix gradient {'site': 1, 'batch': 1, 'length': 256, 'recompute': 4, 'rel_l2': 0.0, 'cos': 0.9999999999999999, 'norm_ratio': 1.0}
+Dense rows 1031 packed bytes 272184
+Packing 256 0 1031
+Packing 8 0 1031
+Site-1 memory canary {'site': 1, 'batch': 16, 'length': 256, 'chunk': 128, 'recompute': 4, 'peak_gib': None, 'grad_norm': 0.02684105932712555, 'nll': 6.238714218139648}
+PASS CPU stand-ins, BF16 layer y/dx, suffix gradient and B16 T256 chunk128 reader step
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+Caching ./tmpmald23lh/cache/train (3, 1, 7) 0 9
+PASS nonzero reader before native PLE, stock cache, checkpointed suffix gradients
+Block 1 linear_attn parity {'batch': 2, 'length': 256, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Block 1 linear_attn parity {'batch': 2, 'length': 37, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Site-1 suffix gradient {'site': 1, 'batch': 1, 'length': 16, 'recompute': 4, 'rel_l2': 0.0, 'cos': 0.9999999999999999, 'norm_ratio': 1.0}
+Dense rows 1031 packed bytes 272184
+Packing 256 0 1031
+Packing 8 0 1031
+Site-1 memory canary {'site': 1, 'batch': 4, 'length': 16, 'chunk': 16, 'recompute': 4, 'peak_gib': None, 'grad_norm': 0.21792647242546082, 'nll': 6.236844539642334}
+Caching ./tmpmald23lh/cache/eval (3, 1, 7) 0 6
+Starting ./tmpmald23lh/C/L1-site3 bypass
+Eval ./tmpmald23lh/C/L1-site3 bypass NLL 6.234350139896075 KL 0.0 1-TV 1.0
+QA bypass {'em': 0.0, 'gold_logp': -15.639226913452148, 'gold_logp_per_token': -6.2573048273722325}
+Starting ./tmpmald23lh/C/L1-site3 stitched
+reader parameters 1288
+{"arm": "stitched", "step": 1, "steps": 3, "nll": 6.2457804679870605, "grad": 0.2150377482175827, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.10289914906024933, 0.12932837009429932, 0.13735103607177734, 0.14362186193466187], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 3457.582647854513}
+{"arm": "stitched", "step": 3, "steps": 3, "nll": 6.220836639404297, "grad": 0.5447931289672852, "alpha": [0.49979454278945923, 0.49976247549057007, 0.4997802674770355, 0.4997832179069519], "bias": [-1.9947389364242554, -2.0023438930511475, -2.0021469593048096, -2.002150535583496], "mean_gate": [0.09652473032474518, 0.10978186875581741, 0.10869725048542023, 0.1583404392004013], "lr": 0.00025, "kl": 1.5376027704405715e-06, "tokens_per_second": 3036.8160808315383}
+Eval ./tmpmald23lh/C/L1-site3 stitched NLL 6.234483743707339 KL 1.659420208947419e-06 1-TV 0.9993682435403267
+Eval ./tmpmald23lh/C/L1-site3 address-swap NLL 6.234210034211476 KL 8.8664556585627e-07 1-TV 0.9995263417561849
+QA stitched {'em': 0.0, 'gold_logp': -15.64105749130249, 'gold_logp_per_token': -6.258181810379028}
+Starting ./tmpmald23lh/C/L1-site3 stitched-permuted
+reader parameters 1288
+{"arm": "stitched-permuted", "step": 1, "steps": 3, "nll": 6.2457804679870605, "grad": 0.18027199804782867, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.10831775516271591, 0.10454728454351425, 0.1542159616947174, 0.16744208335876465], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 3633.6196255236173}
+{"arm": "stitched-permuted", "step": 3, "steps": 3, "nll": 6.221341133117676, "grad": 0.5160439610481262, "alpha": [0.49970224499702454, 0.4996185302734375, 0.4997836649417877, 0.49950167536735535], "bias": [-2.0029821395874023, -2.0038373470306396, -2.0022077560424805, -2.00581955909729], "mean_gate": [0.09864644706249237, 0.12847906351089478, 0.1229473128914833, 0.18464921414852142], "lr": 0.00025, "kl": 1.2280117971386062e-06, "tokens_per_second": 2997.676291826416}
+Eval ./tmpmald23lh/C/L1-site3 stitched-permuted NLL 6.234263136982918 KL 1.3317947870442974e-06 1-TV 0.9994149239112934
+QA stitched-permuted {'em': 0.0, 'gold_logp': -15.637600898742676, 'gold_logp_per_token': -6.256661256154379}
+Completed pair {'layer': 1, 'site': 3, 'seed': 71, 'external_delta': 0.00022696455319722494, 'external': {'delta_nll': 0.00022696455319722494, 'delta_ppl_percent': 0.022699031160014024, 'ci95_delta_nll': [-0.00030225515365600586, 0.0005754530429840088]}, 'external_swap': {'delta_nll': 0.00048340360323588055, 'delta_ppl_percent': 0.04835204615868487, 'ci95_delta_nll': [3.5762786865234375e-07, 0.0008477568626403809]}, 'gold_logp': {'delta': -0.003456592559814453, 'ci95': [-0.004420280456542969, -0.0024929046630859375]}, 'em': {'delta': 0.0, 'ci95': None}}
+Starting ./tmpmald23lh/C/L1-site1 bypass
+Eval ./tmpmald23lh/C/L1-site1 bypass NLL 6.234350139896075 KL 0.0 1-TV 1.0
+QA bypass {'em': 0.0, 'gold_logp': -15.639226913452148, 'gold_logp_per_token': -6.2573048273722325}
+Starting ./tmpmald23lh/C/L1-site1 stitched
+reader parameters 1288
+{"arm": "stitched", "step": 1, "steps": 3, "nll": 6.2457804679870605, "grad": 0.22895707190036774, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.10391297191381454, 0.13128577172756195, 0.13948166370391846, 0.14578767120838165], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 2012.2331865136657}
+{"arm": "stitched", "step": 3, "steps": 3, "nll": 6.220769882202148, "grad": 0.5981175303459167, "alpha": [0.5005350708961487, 0.4997689723968506, 0.5005380511283875, 0.5005345344543457], "bias": [-1.9946433305740356, -2.002244710922241, -1.9946067333221436, -1.994645595550537], "mean_gate": [0.09287212044000626, 0.11038127541542053, 0.11506637930870056, 0.16925106942653656], "lr": 0.00025, "kl": 1.6471783510496607e-06, "tokens_per_second": 1721.8040767306973}
+Eval ./tmpmald23lh/C/L1-site1 stitched NLL 6.234531184037526 KL 1.9040265778850578e-06 1-TV 0.9993170369416475
+Eval ./tmpmald23lh/C/L1-site1 address-swap NLL 6.234132493535678 KL 1.075901574646802e-06 1-TV 0.9994643144309521
+QA stitched {'em': 0.0, 'gold_logp': -15.641025066375732, 'gold_logp_per_token': -6.2581864198048915}
+Starting ./tmpmald23lh/C/L1-site1 stitched-permuted
+reader parameters 1288
+{"arm": "stitched-permuted", "step": 1, "steps": 3, "nll": 6.2457804679870605, "grad": 0.19061510264873505, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.10573506355285645, 0.10482614487409592, 0.1519649624824524, 0.1666765809059143], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 1890.0358805223918}
+{"arm": "stitched-permuted", "step": 3, "steps": 3, "nll": 6.221378326416016, "grad": 0.5251352190971375, "alpha": [0.49972498416900635, 0.4997548758983612, 0.5005699992179871, 0.4997749328613281], "bias": [-2.002687931060791, -2.0024590492248535, -1.994397521018982, -2.0024242401123047], "mean_gate": [0.09639967978000641, 0.12520000338554382, 0.12575815618038177, 0.17278461158275604], "lr": 0.00025, "kl": 1.3933188256487483e-06, "tokens_per_second": 1641.2095666071962}
+Block 1 linear_attn parity {'batch': 2, 'length': 256, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Block 1 linear_attn parity {'batch': 2, 'length': 37, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Site-1 suffix gradient {'site': 1, 'batch': 1, 'length': 16, 'recompute': 4, 'rel_l2': 0.0, 'cos': 0.9999999999999999, 'norm_ratio': 1.0}
+Dense rows 1031 packed bytes 272184
+Packing 256 0 1031
+Packing 8 0 1031
+Site-1 memory canary {'site': 1, 'batch': 4, 'length': 16, 'chunk': 16, 'recompute': 4, 'peak_gib': None, 'grad_norm': 0.21792647242546082, 'nll': 6.236844539642334}
+Completed pair {'layer': 1, 'site': 3, 'seed': 71, 'external_delta': 0.00022696455319722494, 'external': {'delta_nll': 0.00022696455319722494, 'delta_ppl_percent': 0.022699031160014024, 'ci95_delta_nll': [-0.00030225515365600586, 0.0005754530429840088]}, 'external_swap': {'delta_nll': 0.00048340360323588055, 'delta_ppl_percent': 0.04835204615868487, 'ci95_delta_nll': [3.5762786865234375e-07, 0.0008477568626403809]}, 'gold_logp': {'delta': -0.003456592559814453, 'ci95': [-0.004420280456542969, -0.0024929046630859375]}, 'em': {'delta': 0.0, 'ci95': None}}
+Starting ./tmpmald23lh/C/L1-site1 stitched-permuted
+reader parameters 1288
+Eval ./tmpmald23lh/C/L1-site1 stitched-permuted NLL 6.2344990670681 KL 1.5061025185521733e-06 1-TV 0.9993637862304846
+QA stitched-permuted {'em': 0.0, 'gold_logp': -15.636922836303711, 'gold_logp_per_token': -6.256375948588053}
+Completed pair {'layer': 1, 'site': 1, 'seed': 71, 'external_delta': 0.00017332037289937338, 'external': {'delta_nll': 0.00017332037289937338, 'delta_ppl_percent': 0.01733353937429979, 'ci95_delta_nll': [-0.00012215971946716309, 0.00048470497131347656]}, 'external_swap': {'delta_nll': 0.0007168451944986979, 'delta_ppl_percent': 0.07171021894199921, 'ci95_delta_nll': [0.00023418664932250977, 0.0010869204998016357]}, 'gold_logp': {'delta': -0.004102230072021484, 'ci95': [-0.005316734313964844, -0.002887725830078125]}, 'em': {'delta': 0.0, 'ci95': None}}
+Starting ./tmpmald23lh/C/L1-site7 bypass
+Eval ./tmpmald23lh/C/L1-site7 bypass NLL 6.234350139896075 KL 0.0 1-TV 1.0
+QA bypass {'em': 0.0, 'gold_logp': -15.639226913452148, 'gold_logp_per_token': -6.2573048273722325}
+Starting ./tmpmald23lh/C/L1-site7 stitched
+reader parameters 1288
+{"arm": "stitched", "step": 1, "steps": 3, "nll": 6.2457804679870605, "grad": 0.19827672839164734, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.10388350486755371, 0.12921614944934845, 0.1363777071237564, 0.14566028118133545], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 12563.083009164659}
+{"arm": "stitched", "step": 3, "steps": 3, "nll": 6.221327781677246, "grad": 0.4573793411254883, "alpha": [0.5005311965942383, 0.49968770146369934, 0.4997461438179016, 0.49977633357048035], "bias": [-1.9946873188018799, -2.0029830932617188, -2.0023961067199707, -2.002188205718994], "mean_gate": [0.10161283612251282, 0.10852719843387604, 0.10392698645591736, 0.14231671392917633], "lr": 0.00025, "kl": 1.250620243808953e-06, "tokens_per_second": 10831.581161661948}
+Eval ./tmpmald23lh/C/L1-site7 stitched NLL 6.234397103389104 KL 1.512058249867702e-06 1-TV 0.9994367292771736
+Eval ./tmpmald23lh/C/L1-site7 address-swap NLL 6.234484821557999 KL 7.168296942694496e-07 1-TV 0.9995733040074507
+QA stitched {'em': 0.0, 'gold_logp': -15.638911247253418, 'gold_logp_per_token': -6.257325490315756}
+Starting ./tmpmald23lh/C/L1-site7 stitched-permuted
+reader parameters 1288
+{"arm": "stitched-permuted", "step": 1, "steps": 3, "nll": 6.2457804679870605, "grad": 0.17515137791633606, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.1098339706659317, 0.1057690903544426, 0.15645596385002136, 0.17858372628688812], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 13799.9202634857}
+{"arm": "stitched-permuted", "step": 3, "steps": 3, "nll": 6.2214837074279785, "grad": 0.4301222860813141, "alpha": [0.4997651278972626, 0.4995187819004059, 0.49977046251296997, 0.49941617250442505], "bias": [-2.0023393630981445, -2.0039193630218506, -2.0022618770599365, -2.005855083465576], "mean_gate": [0.09822635352611542, 0.12205855548381805, 0.11495822668075562, 0.1799411028623581], "lr": 0.00025, "kl": 9.388867283632862e-07, "tokens_per_second": 11859.823720963268}
+Eval ./tmpmald23lh/C/L1-site7 stitched-permuted NLL 6.23432332277298 KL 1.1756298127589087e-06 1-TV 0.9994698092341423
+QA stitched-permuted {'em': 0.0, 'gold_logp': -15.637795448303223, 'gold_logp_per_token': -6.256747404734293}
+Completed pair {'layer': 1, 'site': 7, 'seed': 71, 'external_delta': -5.278984705607096e-05, 'external': {'delta_nll': -5.278984705607096e-05, 'delta_ppl_percent': -0.005278845369661338, 'ci95_delta_nll': [-0.0005382299423217773, 0.0002910792827606201]}, 'external_swap': {'delta_nll': -0.00012211004892985025, 'delta_ppl_percent': -0.01221025938012772, 'ci95_delta_nll': [-0.0006909072399139404, 0.0004477202892303467]}, 'gold_logp': {'delta': -0.0011157989501953125, 'ci95': [-0.0024738311767578125, 0.0002422332763671875]}, 'em': {'delta': 0.0, 'ci95': None}}
+PASS resume skipped completed arm, restored pending optimizer checkpoint and evaluated it
+Eval ./tmpmald23lh/memmap-3 stitched-permuted NLL 6.234210034211476 KL 8.8664556585627e-07 1-TV 0.9995263417561849
+Eval ./tmpmald23lh/memmap-1 stitched-permuted NLL 6.234132493535678 KL 1.075901574646802e-06 1-TV 0.9994643144309521
+Eval ./tmpmald23lh/memmap-7 stitched-permuted NLL 6.234484821557999 KL 7.168296942694496e-07 1-TV 0.9995733040074507
+PASS swap token losses bitwise identical to original memmap replay at all three sites
+PASS sites 3/1/7 all arms, identical stock, QA, selection, STOP/resume and expired budget
+PASS smoke2c.py
+Running smoke_launch2c.py
+phase2.tar.gz: OK
+Check hf sandbox exec fixture -- tail -30 /data/results/launch.log
+Check hf sandbox exec fixture -- tail -30 /data/results/launch.log
+PASS syntax, local transport mock, invalid caps, fresh and resume, no resume copies
+PASS source allowlist 27 files
+PASS supervisor propagates failed fit as exit 1, distinct from STOP 75
+PASS persisted allocation, unchanged resume clock, exit codes, STOP before/during staging
+PASS smoke_launch2c.py
+Running smoke2d.py
+W1219 08:16:17.952000 39394 .cpuenv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+PASS production geometry and equal 14,155,784 parameters, fixed seeds, replay indices and cap
+Dense rows 1031 packed bytes 272184
+Packing 256 0 1031
+Packing 8 0 1031
+PASS train both dense maps equal synthetic FP8 memmap bit for bit
+PASS screen both dense maps equal synthetic FP8 memmap bit for bit
+PASS confirm both dense maps equal synthetic FP8 memmap bit for bit
+PASS Phase D signature rejects kernel changes
+Block 1 linear_attn parity {'batch': 2, 'length': 256, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Block 1 linear_attn parity {'batch': 2, 'length': 37, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Site-1 suffix gradient {'site': 1, 'batch': 1, 'length': 16, 'recompute': 4, 'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}
+Dense rows 1031 packed bytes 272184
+Packing 256 0 1031
+Packing 8 0 1031
+Site-1 memory canary {'site': 1, 'batch': 4, 'length': 16, 'chunk': 16, 'recompute': 4, 'peak_gib': None, 'grad_norm': 0.1977311223745346, 'nll': 6.255331039428711}
+Caching ./tmpbg32mdiv/cache/train/train [3] 0 9
+Caching ./tmpbg32mdiv/cache/screen/eval [3] 0 12
+Caching ./tmpbg32mdiv/cache/confirm/eval [3] 0 18
+Starting 311 bypass
+Evaluated ./tmpbg32mdiv/D/seed-311 bypass 288 labels
+Evaluated ./tmpbg32mdiv/D/screen/seed-311 bypass 192 labels
+QA bypass {'em': 0.0, 'gold_logp': -15.636625289916992, 'gold_logp_per_token': -6.256437619527182}
+Starting 311 stitched
+reader parameters 1288
+{"arm": "stitched", "step": 1, "steps": 3, "nll": 6.245579719543457, "grad": 0.2043352872133255, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.13873045146465302, 0.13816216588020325, 0.13958342373371124, 0.13163992762565613], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 3686.5917543586756}
+{"arm": "stitched", "step": 3, "steps": 3, "nll": 6.238012313842773, "grad": 0.431888610124588, "alpha": [0.49945518374443054, 0.4995840787887573, 0.49941590428352356, 0.49970313906669617], "bias": [-2.0055086612701416, -2.003878355026245, -2.0058395862579346, -2.003025770187378], "mean_gate": [0.1261737197637558, 0.14818409085273743, 0.1671116054058075, 0.11948894709348679], "lr": 0.00025, "kl": 7.306335874091019e-07, "tokens_per_second": 3094.9188980455556}
+Evaluated ./tmpbg32mdiv/D/seed-311 stitched 288 labels
+Evaluated ./tmpbg32mdiv/D/seed-311 address-swap 288 labels
+Evaluated ./tmpbg32mdiv/D/screen/seed-311 stitched 192 labels
+Evaluated ./tmpbg32mdiv/D/screen/seed-311 address-swap 192 labels
+QA stitched {'em': 0.0, 'gold_logp': -15.6371169090271, 'gold_logp_per_token': -6.256637970606485}
+Starting 311 stitched-permuted
+reader parameters 1288
+{"arm": "stitched-permuted", "step": 1, "steps": 3, "nll": 6.245579719543457, "grad": 0.17050033807754517, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.12077943980693817, 0.1309991329908371, 0.1422004997730255, 0.12826819717884064], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 3731.007853282971}
+{"arm": "stitched-permuted", "step": 3, "steps": 3, "nll": 6.23783016204834, "grad": 0.4589134156703949, "alpha": [0.5002133250236511, 0.5005812644958496, 0.500581681728363, 0.5005368590354919], "bias": [-1.9979467391967773, -1.994280457496643, -1.9942207336425781, -1.9946975708007812], "mean_gate": [0.14256638288497925, 0.12775176763534546, 0.16019444167613983, 0.12687566876411438], "lr": 0.00025, "kl": 9.321702236775309e-07, "tokens_per_second": 3142.2952380786896}
+Block 1 linear_attn parity {'batch': 2, 'length': 256, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Block 1 linear_attn parity {'batch': 2, 'length': 37, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Site-1 suffix gradient {'site': 1, 'batch': 1, 'length': 16, 'recompute': 4, 'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}
+Dense rows 1031 packed bytes 272184
+Packing 256 0 1031
+Packing 8 0 1031
+Site-1 memory canary {'site': 1, 'batch': 4, 'length': 16, 'chunk': 16, 'recompute': 4, 'peak_gib': None, 'grad_norm': 0.1977311223745346, 'nll': 6.255331039428711}
+Starting 311 stitched-permuted
+reader parameters 1288
+Evaluated ./tmpbg32mdiv/D/seed-311 stitched-permuted 288 labels
+Evaluated ./tmpbg32mdiv/D/screen/seed-311 stitched-permuted 192 labels
+QA stitched-permuted {'em': 0.0, 'gold_logp': -15.637995719909668, 'gold_logp_per_token': -6.25697914759318}
+Starting 311 qwen-only
+reader parameters 1288
+{"arm": "qwen-only", "step": 1, "steps": 3, "nll": 6.245579719543457, "grad": 0.0023687691427767277, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.14503364264965057, 0.11180105805397034, 0.13440264761447906, 0.14042730629444122], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 3719.8127540694895}
+{"arm": "qwen-only", "step": 3, "steps": 3, "nll": 6.237917900085449, "grad": 0.00423633074387908, "alpha": [0.5002507567405701, 0.500298798084259, 0.4994654953479767, 0.4995073974132538], "bias": [-1.998079776763916, -1.9974113702774048, -2.005134344100952, -2.0040977001190186], "mean_gate": [0.11798906326293945, 0.07994674146175385, 0.10451222956180573, 0.10504665970802307], "lr": 0.00025, "kl": 7.604824503459895e-08, "tokens_per_second": 3178.904435780951}
+Evaluated ./tmpbg32mdiv/D/seed-311 qwen-only 288 labels
+Evaluated ./tmpbg32mdiv/D/screen/seed-311 qwen-only 192 labels
+QA qwen-only {'em': 0.0, 'gold_logp': -15.636672019958496, 'gold_logp_per_token': -6.256492296854654}
+Starting 457 bypass
+Evaluated ./tmpbg32mdiv/D/seed-457 bypass 288 labels
+Evaluated ./tmpbg32mdiv/D/screen/seed-457 bypass 192 labels
+QA bypass {'em': 0.0, 'gold_logp': -15.636625289916992, 'gold_logp_per_token': -6.256437619527182}
+Starting 457 stitched
+reader parameters 1288
+{"arm": "stitched", "step": 1, "steps": 3, "nll": 6.241336822509766, "grad": 0.1791267693042755, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.12194536626338959, 0.12803323566913605, 0.14639884233474731, 0.10548780113458633], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 3667.5780435875918}
+{"arm": "stitched", "step": 3, "steps": 3, "nll": 6.253602027893066, "grad": 0.6803281903266907, "alpha": [0.49944645166397095, 0.4994330108165741, 0.4994434416294098, 0.4994141161441803], "bias": [-2.005566120147705, -2.005697250366211, -2.0055792331695557, -2.005866527557373], "mean_gate": [0.17447911202907562, 0.14351749420166016, 0.12151139974594116, 0.13525746762752533], "lr": 0.00025, "kl": 1.3790629509458086e-06, "tokens_per_second": 3129.7601074555105}
+Evaluated ./tmpbg32mdiv/D/seed-457 stitched 288 labels
+Evaluated ./tmpbg32mdiv/D/seed-457 address-swap 288 labels
+Evaluated ./tmpbg32mdiv/D/screen/seed-457 stitched 192 labels
+Evaluated ./tmpbg32mdiv/D/screen/seed-457 address-swap 192 labels
+QA stitched {'em': 0.0, 'gold_logp': -15.635875701904297, 'gold_logp_per_token': -6.256142616271973}
+Starting 457 stitched-permuted
+reader parameters 1288
+{"arm": "stitched-permuted", "step": 1, "steps": 3, "nll": 6.241336822509766, "grad": 0.16010479629039764, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.12622928619384766, 0.12965098023414612, 0.14081117510795593, 0.12736719846725464], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 3805.540902324043}
+{"arm": "stitched-permuted", "step": 3, "steps": 3, "nll": 6.252983570098877, "grad": 0.43273186683654785, "alpha": [0.4994131624698639, 0.49966028332710266, 0.4995688498020172, 0.4997420310974121], "bias": [-2.0057899951934814, -2.0028934478759766, -2.0037169456481934, -2.002453327178955], "mean_gate": [0.10814718902111053, 0.13232719898223877, 0.11562980711460114, 0.1345982849597931], "lr": 0.00025, "kl": 4.256738748154021e-07, "tokens_per_second": 3178.8956616183514}
+Evaluated ./tmpbg32mdiv/D/seed-457 stitched-permuted 288 labels
+Evaluated ./tmpbg32mdiv/D/screen/seed-457 stitched-permuted 192 labels
+QA stitched-permuted {'em': 0.0, 'gold_logp': -15.638755321502686, 'gold_logp_per_token': -6.25731078783671}
+PASS STOP between checkpoint and eval, original receipt and optimizer untouched on resume
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+PASS both seeds and splits, per-token swaps match independent raw address replay
+PASS five fits, two-seed record means before bootstrap, paired control, reused QA, reference replay
+PASS smoke2d.py
+Running smoke_launch2d.py
+Phase 2D budget elapsed
+phase2.tar.gz: OK
+Check hf sandbox exec fixture -- tail -30 /data/results/launch.log
+Check hf sandbox exec fixture -- tail -30 /data/results/launch.log
+PASS syntax, local transport mock, invalid caps, fresh and resume, no resume copies
+PASS source allowlist 31 files
+PASS outer timeout maps to 75 and kill grace is inside cap
+PASS supervisor propagates failed fit as exit 1, distinct from STOP 75
+PASS persisted allocation, unchanged resume clock, exit codes, STOP before/during staging
+PASS smoke_launch2d.py

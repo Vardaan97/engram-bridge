@@ -1,0 +1,19 @@
+{
+  "receipt": {
+    "seed": 311,
+    "arm": "combined-real",
+    "route": "stitched",
+    "imported": false,
+    "spec": "3976049e7f6cc5b7ce9801fb4a7cc0976c5f72ef1afa3b2c491f41217740c970",
+    "files": {
+      "qa-records.json": "8d7b463c50c73ed564c4a4ae004b263451c71686edbad3063cff7297d0658d6d",
+      "qa.json": "adc98aa85273ff98f54ef020aa126f10e4b69e98f09b3ed7530567e8d682b809",
+      "stitched.pt": "1f086697486c40b037c009e74e01c30519b8217591973466bcc4a185688e6250",
+      "confirm-nll.npy": "9b48ae7486ccf4fe09a1c58a2fee62cb4c970811b024bcec557e76dffa262c33",
+      "confirm-losses.json": "5a1e942863b0d077fee58c67ac8f48a2ff1ba2391b01f15f6dca2cd2917f40e7",
+      "screen-nll.npy": "2ed6ddfa60e3514e839f3b2258dacab738c55a593056625833122f8c00fc5994",
+      "screen-losses.json": "063e0fdef7736a4122542db6a6f5960a746fa0ce18a0374a67f273a1394f4036"
+    }
+  },
+  "finished": 1797652504.033536
+}

@@ -1,0 +1,68 @@
+W1219 08:21:27.340000 48127 .cpuenv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+PASS locked CLI, order, preregistration, budget and reference subset
+Dense rows 1031 packed bytes 272184
+Packing 256 0 1031
+Packing 8 0 1031
+PASS train both dense maps equal synthetic FP8 memmap bit for bit
+PASS screen both dense maps equal synthetic FP8 memmap bit for bit
+PASS confirm both dense maps equal synthetic FP8 memmap bit for bit
+reader parameters 1288
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+{"arm": "qwen-only", "step": 1, "steps": 3, "nll": 6.245579719543457, "grad": 0.0023687691427767277, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.14503364264965057, 0.11180105805397034, 0.13440264761447906, 0.14042730629444122], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 1944.8897134418658}
+{"arm": "qwen-only", "step": 3, "steps": 3, "nll": 6.237917900085449, "grad": 0.00423633074387908, "alpha": [0.5002507567405701, 0.500298798084259, 0.4994654953479767, 0.4995073974132538], "bias": [-1.998079776763916, -1.9974113702774048, -2.005134344100952, -2.0040977001190186], "mean_gate": [0.11798906326293945, 0.07994674146175385, 0.10451222956180573, 0.10504665970802307], "lr": 0.00025, "kl": 7.604824503459895e-08, "tokens_per_second": 1722.4425423376442}
+PASS distinct 2D import, 2E spec and preregistration protections
+Block 1 linear_attn parity {'batch': 2, 'length': 256, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Block 1 linear_attn parity {'batch': 2, 'length': 37, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Site-1 suffix gradient {'site': 1, 'batch': 1, 'length': 16, 'recompute': 4, 'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}
+Dense rows 1031 packed bytes 272184
+Packing 256 0 1031
+Packing 8 0 1031
+Site-1 memory canary {'site': 1, 'batch': 4, 'length': 16, 'chunk': 16, 'recompute': 4, 'peak_gib': None, 'grad_norm': 0.1977311223745346, 'nll': 6.255331039428711}
+Caching ./tmpvqcncpmp/cache/train/train [3] 0 9
+Caching ./tmpvqcncpmp/cache/screen/eval [3] 0 12
+Caching ./tmpvqcncpmp/cache/confirm/eval [3] 0 18
+Starting 311 combined-real
+reader parameters 1288
+{"arm": "stitched", "step": 1, "steps": 3, "nll": 6.245579719543457, "grad": 0.00226253061555326, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.13219599425792694, 0.10900617390871048, 0.12814845144748688, 0.14180220663547516], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 3570.60663980196}
+{"arm": "stitched", "step": 3, "steps": 3, "nll": 6.237921237945557, "grad": 0.004894504323601723, "alpha": [0.4996909499168396, 0.4994560480117798, 0.4994790852069855, 0.500548243522644], "bias": [-2.002981662750244, -2.004474401473999, -2.0049290657043457, -1.9948315620422363], "mean_gate": [0.1237339973449707, 0.11064916104078293, 0.09061045944690704, 0.12856581807136536], "lr": 0.00025, "kl": 1.3168531154406082e-08, "tokens_per_second": 2978.9610890619047}
+Evaluated 311 combined-real confirm 288
+Evaluated 311 combined-real screen 192
+QA stitched {'em': 0.0, 'gold_logp': -15.636858463287354, 'gold_logp_per_token': -6.256534179051718}
+Starting 311 qwen-only
+Evaluated 311 qwen-only confirm 288
+Evaluated 311 qwen-only screen 192
+QA qwen-only {'em': 0.0, 'gold_logp': -15.636672019958496, 'gold_logp_per_token': -6.256492296854654}
+Starting 311 combined-permuted
+reader parameters 1288
+{"arm": "stitched-permuted", "step": 1, "steps": 3, "nll": 6.245579719543457, "grad": 0.0022467696107923985, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.1268760710954666, 0.12230540812015533, 0.13043725490570068, 0.13127009570598602], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 3674.0171263591496}
+{"arm": "stitched-permuted", "step": 3, "steps": 3, "nll": 6.237971305847168, "grad": 0.005162895191460848, "alpha": [0.4995691776275635, 0.49957966804504395, 0.4994710087776184, 0.5005388855934143], "bias": [-2.0049495697021484, -2.0041844844818115, -2.005213975906372, -1.9965318441390991], "mean_gate": [0.12078951299190521, 0.1053929477930069, 0.12341234087944031, 0.12603223323822021], "lr": 0.00025, "kl": 9.650752019751963e-08, "tokens_per_second": 3141.9067754190173}
+Block 1 linear_attn parity {'batch': 2, 'length': 256, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Block 1 linear_attn parity {'batch': 2, 'length': 37, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Site-1 suffix gradient {'site': 1, 'batch': 1, 'length': 16, 'recompute': 4, 'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}
+Dense rows 1031 packed bytes 272184
+Packing 256 0 1031
+Packing 8 0 1031
+Site-1 memory canary {'site': 1, 'batch': 4, 'length': 16, 'chunk': 16, 'recompute': 4, 'peak_gib': None, 'grad_norm': 0.1977311223745346, 'nll': 6.255331039428711}
+Starting 311 combined-permuted
+reader parameters 1288
+Evaluated 311 combined-permuted confirm 288
+Evaluated 311 combined-permuted screen 192
+QA stitched-permuted {'em': 0.0, 'gold_logp': -15.636612892150879, 'gold_logp_per_token': -6.256472587585449}
+Starting 457 qwen-only
+reader parameters 1288
+{"arm": "qwen-only", "step": 1, "steps": 3, "nll": 6.241336822509766, "grad": 0.001981866080313921, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.11852912604808807, 0.11837742477655411, 0.12714087963104248, 0.1308659166097641], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 3765.194901535527}
+{"arm": "qwen-only", "step": 3, "steps": 3, "nll": 6.253089427947998, "grad": 0.005850676912814379, "alpha": [0.49945494532585144, 0.4994197189807892, 0.49963703751564026, 0.4994734823703766], "bias": [-2.0053939819335938, -2.005683183670044, -2.0037572383880615, -2.0051097869873047], "mean_gate": [0.09070775657892227, 0.13335148990154266, 0.11475622653961182, 0.1616351306438446], "lr": 0.00025, "kl": 4.292590460863721e-08, "tokens_per_second": 3151.7145391602594}
+Evaluated 457 qwen-only confirm 288
+Evaluated 457 qwen-only screen 192
+QA qwen-only {'em': 0.0, 'gold_logp': -15.636615753173828, 'gold_logp_per_token': -6.256473859151205}
+PASS early primary, STOP at third arm, skip receipts, checkpoint resume, imported control unchanged
+PASS three-minute replay limit
+PASS raw address replay, both splits, all strata, matched bootstrap, historical means and QA, reference dispatch
+PASS damaged score and foreign checkpoint rejected, factory restored after exception

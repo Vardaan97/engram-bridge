@@ -1,0 +1,43 @@
+{
+  "qwen": "/data/models/Qwen4-35B-A3B-BF16",
+  "donor": "/data/engram/dsv41-1214",
+  "data": "/data/engram/data/v1",
+  "out": "/data/results/main",
+  "devices": "0",
+  "mode": "cache",
+  "stage": "all",
+  "arms": [
+    "real",
+    "permuted"
+  ],
+  "site": 31,
+  "rank": 256,
+  "seed": 71,
+  "batch": 4,
+  "accum": 4,
+  "chunk": 64,
+  "lr": 0.0001,
+  "experts": "grouped_mm",
+  "train_records": null,
+  "eval_records": null,
+  "qa_count": 32,
+  "qa_cpu_layers": 0,
+  "execute": true,
+  "signature": {
+    "config": "14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba",
+    "index": "0e83dee470bca51ebfd44394ac57cd7136e3ce497660af7c47c171348242e947",
+    "donor": "d2f2b00b1913d0c508acee1c04051c648ce9dcf4e0328702fc5f0ed4d14dc7bf",
+    "site": 31,
+    "experts": "grouped_mm",
+    "transformers": "5.24.1",
+    "torch": "2.14.0+cu130",
+    "precision": "bf16",
+    "code": {
+      "memory.py": "87cbe1a1e5dc9ec138477d2547e6d14315de65524483426258ccc3d94c211f43",
+      "address.py": "81e72d65a13eaf6d2bbb4ee0e8d779356e28292b977c18de882d59ac0cf8bb59",
+      "qwen.py": "05622dcfaae4fe7b10e331b1f3dfb791aed668a39b4cefd452d4f9923e076f16",
+      "experiment.py": "4e2e81769a0ca7ab8368f5cdce9330442b8c996cdb3d0baf179fd04d47d1626c"
+    }
+  },
+  "fingerprint": "7f5cb27025defcb6bc69c45e66587ff962caedac66b09568857f6c85e0e0be5c"
+}

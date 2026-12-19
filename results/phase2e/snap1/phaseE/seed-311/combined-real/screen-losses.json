@@ -1,0 +1,2643 @@
+{
+  "arm": "combined-real",
+  "metadata": [
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/lib2to3/fixes/fix_zip.py",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "Anaconda",
+      "offset": 257
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A4%AC%E0%A4%A1%E0%A5%8D%E0%A4%A1%E0%A5%80",
+      "offset": 257
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/lib2to3/pgen2/driver.py",
+      "offset": 0
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%88%E0%A4%B5%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%8C%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%BF%E0%A4%95%E0%A5%80",
+      "offset": 1799
+    },
+    {
+      "domain": "en",
+      "doc": "Adenylyl cyclase",
+      "offset": 1028
+    },
+    {
+      "domain": "en",
+      "doc": "Foreign relations of Armenia",
+      "offset": 771
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_importlib/import_/test_packages.py",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "April 22",
+      "offset": 514
+    },
+    {
+      "domain": "en",
+      "doc": "Arable land",
+      "offset": 257
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/email/contentmanager.py",
+      "offset": 771
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_gdb/test_cfunction.py",
+      "offset": 257
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/idlelib/parenmatch.py",
+      "offset": 771
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%82%E0%A4%A8%E0%A5%8B",
+      "offset": 0
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%BE%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AC%E0%A4%BE%E0%A4%88%20%E0%A4%AB%E0%A5%81%E0%A4%B2%E0%A5%87%20%E0%A4%AA%E0%A5%81%E0%A4%A3%E0%A5%87%20%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A5%80%E0%A4%A0",
+      "offset": 514
+    },
+    {
+      "domain": "en",
+      "doc": "Adenylyl cyclase",
+      "offset": 1285
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%A4%E0%A4%BF%E0%A4%B2%E0%A4%95%E0%A4%BE%20%E0%A4%AE%E0%A4%BE%E0%A4%81%E0%A4%9D%E0%A5%80",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "Adenylyl cyclase",
+      "offset": 514
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A4%BF%E0%A4%82%E0%A4%97%E0%A4%AB%E0%A4%BF%E0%A4%B6%E0%A4%B0%20%E0%A4%B0%E0%A5%87%E0%A4%A1",
+      "offset": 771
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A4%A5%E0%A5%81%E0%A4%B0%E0%A4%BE",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "Alexander Kerensky",
+      "offset": 257
+    },
+    {
+      "domain": "en",
+      "doc": "American Film Institute",
+      "offset": 1285
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%B6%E0%A5%8B%E0%A4%95%20%E0%A4%9A%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%A7%E0%A4%B0",
+      "offset": 771
+    },
+    {
+      "domain": "en",
+      "doc": "August 17",
+      "offset": 1799
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/encodings/cp864.py",
+      "offset": 1285
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_asyncio/test_runners.py",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "Economy of Alberta",
+      "offset": 1028
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%AA%E0%A4%9F%E0%A4%BE%E0%A4%89%E0%A4%A8",
+      "offset": 1799
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%91%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE",
+      "offset": 0
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/opcode.py",
+      "offset": 1542
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/idlelib/idle_test/test_browser.py",
+      "offset": 514
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/pty.py",
+      "offset": 1285
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_complex.py",
+      "offset": 514
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%AA%E0%A4%9F%E0%A4%BE%E0%A4%89%E0%A4%A8",
+      "offset": 1028
+    },
+    {
+      "domain": "en",
+      "doc": "Anaconda",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "April 22",
+      "offset": 0
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/idlelib/idle_test/test_browser.py",
+      "offset": 257
+    },
+    {
+      "domain": "en",
+      "doc": "Foreign relations of Armenia",
+      "offset": 1542
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%BE%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AC%E0%A4%BE%E0%A4%88%20%E0%A4%AB%E0%A5%81%E0%A4%B2%E0%A5%87%20%E0%A4%AA%E0%A5%81%E0%A4%A3%E0%A5%87%20%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A5%80%E0%A4%A0",
+      "offset": 1028
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A4%A5%E0%A5%81%E0%A4%B0%E0%A4%BE",
+      "offset": 1799
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/email/contentmanager.py",
+      "offset": 257
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A4%A5%E0%A5%81%E0%A4%B0%E0%A4%BE",
+      "offset": 514
+    },
+    {
+      "domain": "en",
+      "doc": "August 17",
+      "offset": 257
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_asyncio/test_runners.py",
+      "offset": 1542
+    },
+    {
+      "domain": "en",
+      "doc": "Arable land",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "Alexander Kerensky",
+      "offset": 1542
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%AA%E0%A4%9F%E0%A4%BE%E0%A4%89%E0%A4%A8",
+      "offset": 1285
+    },
+    {
+      "domain": "en",
+      "doc": "April 22",
+      "offset": 771
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/email/contentmanager.py",
+      "offset": 1799
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%B6%E0%A5%8B%E0%A4%95%20%E0%A4%9A%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%A7%E0%A4%B0",
+      "offset": 514
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/opcode.py",
+      "offset": 514
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/idlelib/parenmatch.py",
+      "offset": 514
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/email/contentmanager.py",
+      "offset": 1542
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/encodings/cp864.py",
+      "offset": 0
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/encodings/cp864.py",
+      "offset": 771
+    },
+    {
+      "domain": "en",
+      "doc": "American Film Institute",
+      "offset": 771
+    },
+    {
+      "domain": "en",
+      "doc": "August 17",
+      "offset": 1028
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/encodings/cp864.py",
+      "offset": 257
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A4%BF%E0%A4%82%E0%A4%97%E0%A4%AB%E0%A4%BF%E0%A4%B6%E0%A4%B0%20%E0%A4%B0%E0%A5%87%E0%A4%A1",
+      "offset": 257
+    },
+    {
+      "domain": "en",
+      "doc": "American Film Institute",
+      "offset": 1799
+    },
+    {
+      "domain": "en",
+      "doc": "Economy of Alberta",
+      "offset": 0
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/idlelib/idle_test/test_browser.py",
+      "offset": 1799
+    },
+    {
+      "domain": "en",
+      "doc": "American Film Institute",
+      "offset": 1028
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%82%E0%A4%A8%E0%A5%8B",
+      "offset": 514
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/idlelib/parenmatch.py",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "April 22",
+      "offset": 1542
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%88%E0%A4%B5%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%8C%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%BF%E0%A4%95%E0%A5%80",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "Adenylyl cyclase",
+      "offset": 771
+    },
+    {
+      "domain": "en",
+      "doc": "April 22",
+      "offset": 1285
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%91%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE",
+      "offset": 1799
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/idlelib/idle_test/test_browser.py",
+      "offset": 1028
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/opcode.py",
+      "offset": 1799
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%AA%E0%A4%9F%E0%A4%BE%E0%A4%89%E0%A4%A8",
+      "offset": 514
+    },
+    {
+      "domain": "en",
+      "doc": "Adenylyl cyclase",
+      "offset": 257
+    },
+    {
+      "domain": "en",
+      "doc": "Economy of Alberta",
+      "offset": 1542
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/idlelib/idle_test/test_browser.py",
+      "offset": 771
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/encodings/cp864.py",
+      "offset": 1542
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A4%A5%E0%A5%81%E0%A4%B0%E0%A4%BE",
+      "offset": 1542
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/pty.py",
+      "offset": 257
+    },
+    {
+      "domain": "en",
+      "doc": "Adenylyl cyclase",
+      "offset": 1799
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%A4%E0%A4%BF%E0%A4%B2%E0%A4%95%E0%A4%BE%20%E0%A4%AE%E0%A4%BE%E0%A4%81%E0%A4%9D%E0%A5%80",
+      "offset": 514
+    },
+    {
+      "domain": "en",
+      "doc": "Economy of Alberta",
+      "offset": 1285
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%BE%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AC%E0%A4%BE%E0%A4%88%20%E0%A4%AB%E0%A5%81%E0%A4%B2%E0%A5%87%20%E0%A4%AA%E0%A5%81%E0%A4%A3%E0%A5%87%20%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A5%80%E0%A4%A0",
+      "offset": 257
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%B6%E0%A5%8B%E0%A4%95%20%E0%A4%9A%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%A7%E0%A4%B0",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "Arable land",
+      "offset": 771
+    },
+    {
+      "domain": "en",
+      "doc": "American Film Institute",
+      "offset": 1542
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A4%BF%E0%A4%82%E0%A4%97%E0%A4%AB%E0%A4%BF%E0%A4%B6%E0%A4%B0%20%E0%A4%B0%E0%A5%87%E0%A4%A1",
+      "offset": 514
+    },
+    {
+      "domain": "en",
+      "doc": "Economy of Alberta",
+      "offset": 771
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_complex.py",
+      "offset": 1799
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/pty.py",
+      "offset": 1028
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%B6%E0%A5%8B%E0%A4%95%20%E0%A4%9A%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%A7%E0%A4%B0",
+      "offset": 1799
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%A4%E0%A4%BF%E0%A4%B2%E0%A4%95%E0%A4%BE%20%E0%A4%AE%E0%A4%BE%E0%A4%81%E0%A4%9D%E0%A5%80",
+      "offset": 771
+    },
+    {
+      "domain": "en",
+      "doc": "Adenylyl cyclase",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "April 22",
+      "offset": 1799
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_asyncio/test_runners.py",
+      "offset": 514
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_gdb/test_cfunction.py",
+      "offset": 0
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A4%A5%E0%A5%81%E0%A4%B0%E0%A4%BE",
+      "offset": 1285
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%82%E0%A4%A8%E0%A5%8B",
+      "offset": 257
+    },
+    {
+      "domain": "en",
+      "doc": "August 17",
+      "offset": 514
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%A4%E0%A4%BF%E0%A4%B2%E0%A4%95%E0%A4%BE%20%E0%A4%AE%E0%A4%BE%E0%A4%81%E0%A4%9D%E0%A5%80",
+      "offset": 1285
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/email/contentmanager.py",
+      "offset": 1285
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A4%A5%E0%A5%81%E0%A4%B0%E0%A4%BE",
+      "offset": 257
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_asyncio/test_runners.py",
+      "offset": 1799
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%B6%E0%A5%8B%E0%A4%95%20%E0%A4%9A%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%A7%E0%A4%B0",
+      "offset": 257
+    },
+    {
+      "domain": "en",
+      "doc": "April 22",
+      "offset": 1028
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_complex.py",
+      "offset": 771
+    },
+    {
+      "domain": "en",
+      "doc": "Alexander Kerensky",
+      "offset": 0
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_importlib/import_/test_packages.py",
+      "offset": 257
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%A4%E0%A4%BF%E0%A4%B2%E0%A4%95%E0%A4%BE%20%E0%A4%AE%E0%A4%BE%E0%A4%81%E0%A4%9D%E0%A5%80",
+      "offset": 1542
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/encodings/cp864.py",
+      "offset": 514
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/pty.py",
+      "offset": 514
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%A4%E0%A4%BF%E0%A4%B2%E0%A4%95%E0%A4%BE%20%E0%A4%AE%E0%A4%BE%E0%A4%81%E0%A4%9D%E0%A5%80",
+      "offset": 1799
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A4%A5%E0%A5%81%E0%A4%B0%E0%A4%BE",
+      "offset": 1028
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/email/contentmanager.py",
+      "offset": 0
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%B6%E0%A5%8B%E0%A4%95%20%E0%A4%9A%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%A7%E0%A4%B0",
+      "offset": 1542
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%91%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE",
+      "offset": 514
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%91%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE",
+      "offset": 1285
+    },
+    {
+      "domain": "en",
+      "doc": "Foreign relations of Armenia",
+      "offset": 1028
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_asyncio/test_runners.py",
+      "offset": 1285
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/idlelib/parenmatch.py",
+      "offset": 1285
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%B6%E0%A5%8B%E0%A4%95%20%E0%A4%9A%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%A7%E0%A4%B0",
+      "offset": 1285
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%AA%E0%A4%9F%E0%A4%BE%E0%A4%89%E0%A4%A8",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "American Film Institute",
+      "offset": 514
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%91%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE",
+      "offset": 1542
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/email/contentmanager.py",
+      "offset": 1028
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%91%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE",
+      "offset": 771
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%88%E0%A4%B5%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%8C%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%BF%E0%A4%95%E0%A5%80",
+      "offset": 771
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_asyncio/test_runners.py",
+      "offset": 257
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A4%BF%E0%A4%82%E0%A4%97%E0%A4%AB%E0%A4%BF%E0%A4%B6%E0%A4%B0%20%E0%A4%B0%E0%A5%87%E0%A4%A1",
+      "offset": 0
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_complex.py",
+      "offset": 1542
+    },
+    {
+      "domain": "en",
+      "doc": "Foreign relations of Armenia",
+      "offset": 1799
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%BE%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AC%E0%A4%BE%E0%A4%88%20%E0%A4%AB%E0%A5%81%E0%A4%B2%E0%A5%87%20%E0%A4%AA%E0%A5%81%E0%A4%A3%E0%A5%87%20%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A5%80%E0%A4%A0",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "Alexander Kerensky",
+      "offset": 1799
+    },
+    {
+      "domain": "en",
+      "doc": "Economy of Alberta",
+      "offset": 1799
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/opcode.py",
+      "offset": 1285
+    },
+    {
+      "domain": "en",
+      "doc": "Arable land",
+      "offset": 1028
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%A4%E0%A4%BF%E0%A4%B2%E0%A4%95%E0%A4%BE%20%E0%A4%AE%E0%A4%BE%E0%A4%81%E0%A4%9D%E0%A5%80",
+      "offset": 257
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/lib2to3/pgen2/driver.py",
+      "offset": 257
+    },
+    {
+      "domain": "en",
+      "doc": "Adenylyl cyclase",
+      "offset": 1542
+    },
+    {
+      "domain": "en",
+      "doc": "Foreign relations of Armenia",
+      "offset": 1285
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/email/contentmanager.py",
+      "offset": 514
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%91%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE",
+      "offset": 1028
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%91%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE",
+      "offset": 257
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/pty.py",
+      "offset": 0
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A4%AC%E0%A4%A1%E0%A5%8D%E0%A4%A1%E0%A5%80",
+      "offset": 514
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/opcode.py",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "Foreign relations of Armenia",
+      "offset": 257
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A4%AC%E0%A4%A1%E0%A5%8D%E0%A4%A1%E0%A5%80",
+      "offset": 1028
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/idlelib/parenmatch.py",
+      "offset": 257
+    },
+    {
+      "domain": "en",
+      "doc": "April 22",
+      "offset": 257
+    },
+    {
+      "domain": "en",
+      "doc": "Alexander Kerensky",
+      "offset": 1285
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%88%E0%A4%B5%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%8C%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%BF%E0%A4%95%E0%A5%80",
+      "offset": 1285
+    },
+    {
+      "domain": "en",
+      "doc": "August 17",
+      "offset": 771
+    },
+    {
+      "domain": "en",
+      "doc": "Alexander Kerensky",
+      "offset": 1028
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%AA%E0%A4%9F%E0%A4%BE%E0%A4%89%E0%A4%A8",
+      "offset": 1542
+    },
+    {
+      "domain": "en",
+      "doc": "American Film Institute",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "Arable land",
+      "offset": 514
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%B6%E0%A5%8B%E0%A4%95%20%E0%A4%9A%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%A7%E0%A4%B0",
+      "offset": 1028
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%BE%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AC%E0%A4%BE%E0%A4%88%20%E0%A4%AB%E0%A5%81%E0%A4%B2%E0%A5%87%20%E0%A4%AA%E0%A5%81%E0%A4%A3%E0%A5%87%20%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A5%80%E0%A4%A0",
+      "offset": 771
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/encodings/cp864.py",
+      "offset": 1028
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%AA%E0%A4%9F%E0%A4%BE%E0%A4%89%E0%A4%A8",
+      "offset": 257
+    },
+    {
+      "domain": "en",
+      "doc": "Alexander Kerensky",
+      "offset": 771
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_asyncio/test_runners.py",
+      "offset": 1028
+    },
+    {
+      "domain": "en",
+      "doc": "August 17",
+      "offset": 0
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/idlelib/idle_test/test_browser.py",
+      "offset": 1542
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/idlelib/parenmatch.py",
+      "offset": 1028
+    },
+    {
+      "domain": "en",
+      "doc": "Foreign relations of Armenia",
+      "offset": 0
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_complex.py",
+      "offset": 257
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_complex.py",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "Foreign relations of Armenia",
+      "offset": 514
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/idlelib/idle_test/test_browser.py",
+      "offset": 0
+    },
+    {
+      "domain": "en",
+      "doc": "August 17",
+      "offset": 1285
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/opcode.py",
+      "offset": 257
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A4%A5%E0%A5%81%E0%A4%B0%E0%A4%BE",
+      "offset": 771
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_complex.py",
+      "offset": 1285
+    },
+    {
+      "domain": "en",
+      "doc": "Anaconda",
+      "offset": 514
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_importlib/import_/test_packages.py",
+      "offset": 514
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/lib2to3/pgen2/driver.py",
+      "offset": 1028
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%88%E0%A4%B5%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%8C%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%BF%E0%A4%95%E0%A5%80",
+      "offset": 1028
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/opcode.py",
+      "offset": 1028
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%88%E0%A4%B5%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%8C%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%BF%E0%A4%95%E0%A5%80",
+      "offset": 257
+    },
+    {
+      "domain": "en",
+      "doc": "American Film Institute",
+      "offset": 257
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A4%AC%E0%A4%A1%E0%A5%8D%E0%A4%A1%E0%A5%80",
+      "offset": 771
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/idlelib/idle_test/test_browser.py",
+      "offset": 1285
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/lib2to3/pgen2/driver.py",
+      "offset": 514
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%A4%E0%A4%BF%E0%A4%B2%E0%A4%95%E0%A4%BE%20%E0%A4%AE%E0%A4%BE%E0%A4%81%E0%A4%9D%E0%A5%80",
+      "offset": 1028
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/encodings/cp864.py",
+      "offset": 1799
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/lib2to3/pgen2/driver.py",
+      "offset": 771
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A4%AC%E0%A4%A1%E0%A5%8D%E0%A4%A1%E0%A5%80",
+      "offset": 0
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%AA%E0%A4%9F%E0%A4%BE%E0%A4%89%E0%A4%A8",
+      "offset": 771
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%88%E0%A4%B5%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%8C%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%BF%E0%A4%95%E0%A5%80",
+      "offset": 514
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_complex.py",
+      "offset": 1028
+    },
+    {
+      "domain": "en",
+      "doc": "Economy of Alberta",
+      "offset": 257
+    },
+    {
+      "domain": "en",
+      "doc": "Economy of Alberta",
+      "offset": 514
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/pty.py",
+      "offset": 771
+    },
+    {
+      "domain": "en",
+      "doc": "Alexander Kerensky",
+      "offset": 514
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A4%AC%E0%A4%A1%E0%A5%8D%E0%A4%A1%E0%A5%80",
+      "offset": 1285
+    },
+    {
+      "domain": "en",
+      "doc": "August 17",
+      "offset": 1542
+    },
+    {
+      "domain": "hi",
+      "doc": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%88%E0%A4%B5%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%8C%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%BF%E0%A4%95%E0%A5%80",
+      "offset": 1542
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/opcode.py",
+      "offset": 771
+    },
+    {
+      "domain": "code",
+      "doc": "Python-3.12.8/Lib/test/test_asyncio/test_runners.py",
+      "offset": 771
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/05/07/1413/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_05_07_1413_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/05/07/1413/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_05_07_1413_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/05/07/1413/",
+      "offset": 514,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_05_07_1413_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/10/01/99/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_10_01_99_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/10/01/99/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_10_01_99_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/10/01/99/",
+      "offset": 514,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_10_01_99_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/10/01/99/",
+      "offset": 771,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_10_01_99_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/06/05/1476/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_06_05_1476_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/06/05/1476/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_06_05_1476_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/06/05/1476/",
+      "offset": 514,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_06_05_1476_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/06/05/1476/",
+      "offset": 771,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_06_05_1476_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/08/07/4/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_08_07_4_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/08/07/4/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_08_07_4_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/07/29/1521/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_07_29_1521_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/07/29/1521/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_07_29_1521_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/07/29/1521/",
+      "offset": 514,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_07_29_1521_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/07/29/1521/",
+      "offset": 771,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_07_29_1521_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/10/30/106/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_10_30_106_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/10/30/106/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_10_30_106_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/10/30/106/",
+      "offset": 514,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_10_30_106_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/10/30/106/",
+      "offset": 771,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_10_30_106_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/07/17/1508/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_07_17_1508_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/07/17/1508/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_07_17_1508_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/07/17/1508/",
+      "offset": 514,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_07_17_1508_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/07/17/1508/",
+      "offset": 771,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_07_17_1508_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2008/10/14/185/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2008_10_14_185_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2008/10/14/185/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2008_10_14_185_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/09/07/72/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_09_07_72_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/09/07/72/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_09_07_72_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/09/07/72/",
+      "offset": 514,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_09_07_72_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/09/07/72/",
+      "offset": 771,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_09_07_72_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2008/06/18/171/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2008_06_18_171_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2008/06/18/171/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2008_06_18_171_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2008/06/18/171/",
+      "offset": 514,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2008_06_18_171_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2008/06/18/171/",
+      "offset": 771,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2008_06_18_171_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/08/02/1528/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_08_02_1528_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/08/02/1528/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_08_02_1528_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/08/02/1528/",
+      "offset": 514,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_08_02_1528_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/09/05/83/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_09_05_83_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/09/05/83/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_09_05_83_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/09/05/83/",
+      "offset": 514,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_09_05_83_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/09/05/83/",
+      "offset": 771,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_09_05_83_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/04/27/1319/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_04_27_1319_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/04/27/1319/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_04_27_1319_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/04/27/1319/",
+      "offset": 514,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_04_27_1319_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2017/04/27/1319/",
+      "offset": 771,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2017_04_27_1319_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/09/22/90/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_09_22_90_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/09/22/90/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_09_22_90_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/09/22/90/",
+      "offset": 514,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_09_22_90_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2007/09/22/90/",
+      "offset": 771,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2007_09_22_90_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2018/01/22/1571/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2018_01_22_1571_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2018/01/22/1571/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2018_01_22_1571_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2018/01/22/1571/",
+      "offset": 514,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2018_01_22_1571_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2018/01/22/1571/",
+      "offset": 771,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2018_01_22_1571_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2008/04/07/146/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2008_04_07_146_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2008/04/07/146/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2008_04_07_146_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2008/04/07/146/",
+      "offset": 514,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2008_04_07_146_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2008/04/07/146/",
+      "offset": 771,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2008_04_07_146_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2014/01/23/938/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2014_01_23_938_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2014/01/23/938/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2014_01_23_938_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2014/09/03/1117/",
+      "offset": 0,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2014_09_03_1117_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2014/09/03/1117/",
+      "offset": 257,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2014_09_03_1117_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2014/09/03/1117/",
+      "offset": 514,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2014_09_03_1117_.xml"
+    },
+    {
+      "doc": "https://hi.globalvoices.org/2014/09/03/1117/",
+      "offset": 771,
+      "domain": "external_hi",
+      "authors": [],
+      "member": "GlobalVoices/raw/hi/2014_09_03_1117_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2015/09/08/digital-campaigning-on-election-day-irritates-trinidad-tobago-voters/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2015_09_08_digital-campaigning-on-election-day-irritates-trinidad-tobago-voters_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2015/09/08/digital-campaigning-on-election-day-irritates-trinidad-tobago-voters/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2015_09_08_digital-campaigning-on-election-day-irritates-trinidad-tobago-voters_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2015/09/08/digital-campaigning-on-election-day-irritates-trinidad-tobago-voters/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2015_09_08_digital-campaigning-on-election-day-irritates-trinidad-tobago-voters_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2015/03/27/omani-blogger-muawiyah-alrawahi-disappeared-at-uae-border/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2015_03_27_omani-blogger-muawiyah-alrawahi-disappeared-at-uae-border_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2015/03/27/omani-blogger-muawiyah-alrawahi-disappeared-at-uae-border/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2015_03_27_omani-blogger-muawiyah-alrawahi-disappeared-at-uae-border_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2008/05/27/venezuela-the-poet-who-enjoyed-the-simple-things-in-life/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2008_05_27_venezuela-the-poet-who-enjoyed-the-simple-things-in-life_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2014/06/21/russians-amused-by-national-team-world-cup-performance/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2014_06_21_russians-amused-by-national-team-world-cup-performance_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2014/06/21/russians-amused-by-national-team-world-cup-performance/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2014_06_21_russians-amused-by-national-team-world-cup-performance_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2012/11/07/barack-obama-reelected-and-favored-among-latino-voters/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2012_11_07_barack-obama-reelected-and-favored-among-latino-voters_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2012/11/07/barack-obama-reelected-and-favored-among-latino-voters/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2012_11_07_barack-obama-reelected-and-favored-among-latino-voters_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2012/11/07/barack-obama-reelected-and-favored-among-latino-voters/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2012_11_07_barack-obama-reelected-and-favored-among-latino-voters_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2015/12/07/iranians-photograph-the-first-snow-of-the-season/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2015_12_07_iranians-photograph-the-first-snow-of-the-season_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2010/05/28/iran-two-bloggers-and-student-leader-on-hunger-strike-in-prison/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2010_05_28_iran-two-bloggers-and-student-leader-on-hunger-strike-in-prison_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2010/05/28/iran-two-bloggers-and-student-leader-on-hunger-strike-in-prison/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2010_05_28_iran-two-bloggers-and-student-leader-on-hunger-strike-in-prison_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2013/04/13/south-korean-anti-discrimination-law-faces-conservative-pushback/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2013_04_13_south-korean-anti-discrimination-law-faces-conservative-pushback_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2013/04/13/south-korean-anti-discrimination-law-faces-conservative-pushback/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2013_04_13_south-korean-anti-discrimination-law-faces-conservative-pushback_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2013/04/13/south-korean-anti-discrimination-law-faces-conservative-pushback/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2013_04_13_south-korean-anti-discrimination-law-faces-conservative-pushback_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2014/03/24/5-small-businesses-run-by-rural-uruguan-women/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2014_03_24_5-small-businesses-run-by-rural-uruguan-women_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2014/03/24/5-small-businesses-run-by-rural-uruguan-women/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2014_03_24_5-small-businesses-run-by-rural-uruguan-women_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2014/03/24/5-small-businesses-run-by-rural-uruguan-women/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2014_03_24_5-small-businesses-run-by-rural-uruguan-women_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2014/03/24/5-small-businesses-run-by-rural-uruguan-women/",
+      "offset": 771,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2014_03_24_5-small-businesses-run-by-rural-uruguan-women_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2013/08/06/bangladesh-court-disqualifies-jamaat-e-islami-party-from-elections/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2013_08_06_bangladesh-court-disqualifies-jamaat-e-islami-party-from-elections_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2013/08/06/bangladesh-court-disqualifies-jamaat-e-islami-party-from-elections/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2013_08_06_bangladesh-court-disqualifies-jamaat-e-islami-party-from-elections_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2013/08/06/bangladesh-court-disqualifies-jamaat-e-islami-party-from-elections/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2013_08_06_bangladesh-court-disqualifies-jamaat-e-islami-party-from-elections_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2013/08/06/bangladesh-court-disqualifies-jamaat-e-islami-party-from-elections/",
+      "offset": 771,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2013_08_06_bangladesh-court-disqualifies-jamaat-e-islami-party-from-elections_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2016/01/15/an-indian-student-blogs-about-being-ostracised-and-bullied-after-reporting-sexual-abuse/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2016_01_15_an-indian-student-blogs-about-being-ostracised-and-bullied-after-reporting-sexual-abuse_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2016/01/15/an-indian-student-blogs-about-being-ostracised-and-bullied-after-reporting-sexual-abuse/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2016_01_15_an-indian-student-blogs-about-being-ostracised-and-bullied-after-reporting-sexual-abuse_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2016/01/15/an-indian-student-blogs-about-being-ostracised-and-bullied-after-reporting-sexual-abuse/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2016_01_15_an-indian-student-blogs-about-being-ostracised-and-bullied-after-reporting-sexual-abuse_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2016/01/15/an-indian-student-blogs-about-being-ostracised-and-bullied-after-reporting-sexual-abuse/",
+      "offset": 771,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2016_01_15_an-indian-student-blogs-about-being-ostracised-and-bullied-after-reporting-sexual-abuse_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2014/05/17/being-gay-in-a-homophobic-caribbean/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2014_05_17_being-gay-in-a-homophobic-caribbean_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2014/05/17/being-gay-in-a-homophobic-caribbean/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2014_05_17_being-gay-in-a-homophobic-caribbean_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2014/05/17/being-gay-in-a-homophobic-caribbean/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2014_05_17_being-gay-in-a-homophobic-caribbean_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2005/08/03/mauritanians-report-on-todays-coup/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2005_08_03_mauritanians-report-on-todays-coup_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2014/03/06/son-of-dead-nigerian-dictator-sani-abacha-defends-fathers-legacy/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2014_03_06_son-of-dead-nigerian-dictator-sani-abacha-defends-fathers-legacy_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2014/03/06/son-of-dead-nigerian-dictator-sani-abacha-defends-fathers-legacy/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2014_03_06_son-of-dead-nigerian-dictator-sani-abacha-defends-fathers-legacy_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2014/03/06/son-of-dead-nigerian-dictator-sani-abacha-defends-fathers-legacy/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2014_03_06_son-of-dead-nigerian-dictator-sani-abacha-defends-fathers-legacy_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2014/03/06/son-of-dead-nigerian-dictator-sani-abacha-defends-fathers-legacy/",
+      "offset": 771,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2014_03_06_son-of-dead-nigerian-dictator-sani-abacha-defends-fathers-legacy_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2016/02/06/calls-for-civil-disobedience-in-australia-over-childrens-offshore-detention/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2016_02_06_calls-for-civil-disobedience-in-australia-over-childrens-offshore-detention_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2016/02/06/calls-for-civil-disobedience-in-australia-over-childrens-offshore-detention/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2016_02_06_calls-for-civil-disobedience-in-australia-over-childrens-offshore-detention_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2016/02/06/calls-for-civil-disobedience-in-australia-over-childrens-offshore-detention/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2016_02_06_calls-for-civil-disobedience-in-australia-over-childrens-offshore-detention_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2016/02/06/calls-for-civil-disobedience-in-australia-over-childrens-offshore-detention/",
+      "offset": 771,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2016_02_06_calls-for-civil-disobedience-in-australia-over-childrens-offshore-detention_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2016/01/26/how-netizens-are-pushing-back-against-isis-social-media-propaganda-machine/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2016_01_26_how-netizens-are-pushing-back-against-isis-social-media-propaganda-machine_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2016/01/26/how-netizens-are-pushing-back-against-isis-social-media-propaganda-machine/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2016_01_26_how-netizens-are-pushing-back-against-isis-social-media-propaganda-machine_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2016/01/26/how-netizens-are-pushing-back-against-isis-social-media-propaganda-machine/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2016_01_26_how-netizens-are-pushing-back-against-isis-social-media-propaganda-machine_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2016/01/26/how-netizens-are-pushing-back-against-isis-social-media-propaganda-machine/",
+      "offset": 771,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2016_01_26_how-netizens-are-pushing-back-against-isis-social-media-propaganda-machine_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2008/11/20/egypt-no-more-natural-gas-to-israel/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2008_11_20_egypt-no-more-natural-gas-to-israel_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2008/11/20/egypt-no-more-natural-gas-to-israel/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2008_11_20_egypt-no-more-natural-gas-to-israel_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2008/11/20/egypt-no-more-natural-gas-to-israel/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2008_11_20_egypt-no-more-natural-gas-to-israel_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2011/12/11/egypt-a-baha%e2%80%99i-bloggers-take-on-the-elections/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2011_12_11_egypt-a-baha_e2_80_99i-bloggers-take-on-the-elections_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2011/12/11/egypt-a-baha%e2%80%99i-bloggers-take-on-the-elections/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2011_12_11_egypt-a-baha_e2_80_99i-bloggers-take-on-the-elections_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2011/12/11/egypt-a-baha%e2%80%99i-bloggers-take-on-the-elections/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2011_12_11_egypt-a-baha_e2_80_99i-bloggers-take-on-the-elections_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2011/12/11/egypt-a-baha%e2%80%99i-bloggers-take-on-the-elections/",
+      "offset": 771,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2011_12_11_egypt-a-baha_e2_80_99i-bloggers-take-on-the-elections_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2015/11/03/meet-the-flourishing-muslim-community-in-buenaventura-colombia/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2015_11_03_meet-the-flourishing-muslim-community-in-buenaventura-colombia_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2015/11/03/meet-the-flourishing-muslim-community-in-buenaventura-colombia/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2015_11_03_meet-the-flourishing-muslim-community-in-buenaventura-colombia_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2015/11/03/meet-the-flourishing-muslim-community-in-buenaventura-colombia/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2015_11_03_meet-the-flourishing-muslim-community-in-buenaventura-colombia_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2015/11/03/meet-the-flourishing-muslim-community-in-buenaventura-colombia/",
+      "offset": 771,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2015_11_03_meet-the-flourishing-muslim-community-in-buenaventura-colombia_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2013/04/05/anonymous-hacks-north-korean-sites-reveals-south-korean-users/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2013_04_05_anonymous-hacks-north-korean-sites-reveals-south-korean-users_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2013/04/05/anonymous-hacks-north-korean-sites-reveals-south-korean-users/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2013_04_05_anonymous-hacks-north-korean-sites-reveals-south-korean-users_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2013/04/05/anonymous-hacks-north-korean-sites-reveals-south-korean-users/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2013_04_05_anonymous-hacks-north-korean-sites-reveals-south-korean-users_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2009/03/04/a-brazilian-journalist-in-search-of-iranian-bloggers/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2009_03_04_a-brazilian-journalist-in-search-of-iranian-bloggers_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2009/03/04/a-brazilian-journalist-in-search-of-iranian-bloggers/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2009_03_04_a-brazilian-journalist-in-search-of-iranian-bloggers_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2009/03/04/a-brazilian-journalist-in-search-of-iranian-bloggers/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2009_03_04_a-brazilian-journalist-in-search-of-iranian-bloggers_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2015/08/24/the-story-of-salim-alaradi-a-canadian-national-of-libyan-origin-detained-in-the-uae/",
+      "offset": 0,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2015_08_24_the-story-of-salim-alaradi-a-canadian-national-of-libyan-origin-detained-in-the-uae_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2015/08/24/the-story-of-salim-alaradi-a-canadian-national-of-libyan-origin-detained-in-the-uae/",
+      "offset": 257,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2015_08_24_the-story-of-salim-alaradi-a-canadian-national-of-libyan-origin-detained-in-the-uae_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2015/08/24/the-story-of-salim-alaradi-a-canadian-national-of-libyan-origin-detained-in-the-uae/",
+      "offset": 514,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2015_08_24_the-story-of-salim-alaradi-a-canadian-national-of-libyan-origin-detained-in-the-uae_.xml"
+    },
+    {
+      "doc": "https://globalvoices.org/2015/08/24/the-story-of-salim-alaradi-a-canadian-national-of-libyan-origin-detained-in-the-uae/",
+      "offset": 771,
+      "domain": "external_en",
+      "authors": [],
+      "member": "GlobalVoices/raw/en/2015_08_24_the-story-of-salim-alaradi-a-canadian-national-of-libyan-origin-detained-in-the-uae_.xml"
+    },
+    {
+      "doc": "Django-5.1.5/django/apps/config.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/apps/config.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/apps/config.py",
+      "offset": 514,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/apps/config.py",
+      "offset": 771,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/apps/registry.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/apps/registry.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/apps/registry.py",
+      "offset": 514,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/apps/registry.py",
+      "offset": 771,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/__init__.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/__init__.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/__init__.py",
+      "offset": 514,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/__init__.py",
+      "offset": 771,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/global_settings.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/global_settings.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/global_settings.py",
+      "offset": 514,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/global_settings.py",
+      "offset": 771,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/__init__.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/__init__.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/__init__.py",
+      "offset": 514,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/__init__.py",
+      "offset": 771,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/ar_DZ/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/az/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/bn/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/ca/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/cs/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/cs/formats.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/cs/formats.py",
+      "offset": 514,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/cy/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/cy/formats.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/da/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/de/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/de_CH/formats.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/el/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/el/formats.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/en/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/en/formats.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/en/formats.py",
+      "offset": 514,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/en/formats.py",
+      "offset": 771,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/en_AU/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/en_AU/formats.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/en_AU/formats.py",
+      "offset": 514,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/en_CA/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/en_CA/formats.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/en_GB/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/en_IE/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/en_IE/formats.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/en_IE/formats.py",
+      "offset": 514,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/eo/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/eo/formats.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/eo/formats.py",
+      "offset": 514,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/es/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/es_AR/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/es_CO/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/es_MX/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/es_PR/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/fi/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/fi/formats.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/fr/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/fr_BE/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/fr_BE/formats.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/fr_CA/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/fr_CA/formats.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/hr/formats.py",
+      "offset": 0,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/hr/formats.py",
+      "offset": 257,
+      "domain": "external_code"
+    },
+    {
+      "doc": "Django-5.1.5/django/conf/locale/hr/formats.py",
+      "offset": 514,
+      "domain": "external_code"
+    }
+  ],
+  "means": [
+    1.184539876913119,
+    2.4836729589463857,
+    1.7456703741027013,
+    1.0034385574250664,
+    2.1010613460883008,
+    1.9687005221756166,
+    1.6835202154920097,
+    0.9909403676238817,
+    0.9926449040218603,
+    2.3516690388655093,
+    1.9194449520337855,
+    1.8542305179714162,
+    2.1547130327277273,
+    1.737469521554658,
+    1.3477694296154823,
+    2.1672131510777177,
+    1.3764145394724872,
+    2.3263606862593065,
+    1.7352634139782595,
+    1.7893667266869784,
+    1.747980330271517,
+    1.8280159328147647,
+    1.7306115942213296,
+    1.0267713719575866,
+    0.3681092771802916,
+    1.0915898387515464,
+    2.2276410143761893,
+    1.6201318618645928,
+    1.3194137917803346,
+    0.8075959523332266,
+    1.6104548665917378,
+    1.018163451281593,
+    0.8816709327174512,
+    1.2315307532312332,
+    2.0714459345395895,
+    0.9830268837313909,
+    1.7409941738889785,
+    1.3077800481508177,
+    1.4901316020218758,
+    2.084776206470792,
+    1.1156340620724308,
+    1.8831949170517532,
+    1.5196200617488387,
+    0.8746062249187361,
+    1.3993702512880537,
+    2.1518645763663358,
+    1.9721629894425448,
+    1.5369779027115769,
+    1.4293087368324748,
+    1.760787100181176,
+    1.2120775458964133,
+    1.7638101324271531,
+    1.309309714033585,
+    0.15476062083882813,
+    0.4799995620818125,
+    1.181454162019559,
+    1.0431501432764314,
+    0.5220782367736625,
+    2.146493401521866,
+    1.9947520848366906,
+    2.054948733507956,
+    1.6515506229466865,
+    1.488392359648559,
+    2.3394579163101525,
+    1.968445889403256,
+    1.0303291807246993,
+    1.5233298218580558,
+    1.6275324305604073,
+    1.149162578498121,
+    1.5083336462803345,
+    1.7412206198410871,
+    0.9030186174513324,
+    1.0819863870810322,
+    2.1611510217231285,
+    2.0445017830932812,
+    1.6896449418978605,
+    0.10728363030381702,
+    2.0644532460948994,
+    1.01407319252211,
+    1.9943888274373194,
+    2.056882484942662,
+    1.9977916671734874,
+    1.4227593915314856,
+    1.4369725628722563,
+    3.1475113363383116,
+    1.8054011428754393,
+    1.9313366398610015,
+    1.9622427613930142,
+    1.3545484434793593,
+    0.968153931795904,
+    2.6893059409142097,
+    2.1033770957487263,
+    1.2615052822577955,
+    0.850545152038297,
+    0.8666930922248124,
+    1.7622262339912567,
+    1.876848930256756,
+    2.4946689003809297,
+    1.0470854177407887,
+    1.9462954837347297,
+    1.3294579880264532,
+    2.0780503711665688,
+    0.5914807814421996,
+    1.7408239335408098,
+    0.9336491241182188,
+    1.1156381298890956,
+    1.2972652332330838,
+    1.172804444383587,
+    2.5454243928440974,
+    0.2114756108824336,
+    1.0574735854202402,
+    2.3406815027015,
+    1.7549443918544512,
+    0.6385297187031256,
+    2.714669289533987,
+    1.6357270824603347,
+    1.678994560316596,
+    1.6662263949336584,
+    0.6467893892100118,
+    2.058125963034769,
+    2.722607589379095,
+    1.162320514220998,
+    2.0991711988501436,
+    1.772219801076858,
+    1.1526491433849415,
+    1.721879198647116,
+    2.5654009570380367,
+    0.9058357011978373,
+    1.8166972588839485,
+    0.5706502579243597,
+    0.2774998616672413,
+    1.0980716002723057,
+    2.73029800353477,
+    2.000388926489393,
+    0.6385550727327498,
+    2.139520298468426,
+    2.339588073153436,
+    0.9498893470516947,
+    1.823187153744641,
+    1.8887475381541918,
+    1.316332296949163,
+    1.8573426251842307,
+    2.142397602802589,
+    1.289752024679272,
+    1.611125398178956,
+    1.4194156120031494,
+    1.4493948677333037,
+    1.5734151567388608,
+    2.0204633265998666,
+    1.0207140538462838,
+    2.3387339190244347,
+    2.1486218390622867,
+    1.0124580895533044,
+    2.4103538332934846,
+    1.332806824707613,
+    0.8332332513170257,
+    2.3219220860896996,
+    2.100659193481988,
+    1.0528472786740508,
+    0.5369363272687135,
+    1.6979666028221545,
+    2.4058715345303767,
+    1.2565086730984518,
+    1.7438322234792594,
+    0.8797694776458602,
+    1.477691650506756,
+    1.7283704239468136,
+    0.8243476105536587,
+    0.8549001950105337,
+    1.501465860389203,
+    1.0890565385660693,
+    0.7337378120176917,
+    1.2028191845751053,
+    1.5545660149698506,
+    0.49931830919705256,
+    1.853421120839192,
+    1.4063704181212913,
+    1.4161407473377632,
+    2.0696017216952782,
+    0.6342626405999745,
+    1.9802264423669413,
+    2.2610398123520525,
+    1.6879889638157124,
+    1.3970593567406908,
+    1.054235744459902,
+    2.183194639730118,
+    0.46340464755349164,
+    0.985941493298963,
+    1.638940077790835,
+    1.3520199358841634,
+    2.2574927401660148,
+    0.7024623371167742,
+    1.4997265329501914,
+    1.7395838259613186,
+    1.343941948987819,
+    1.8227870315288328,
+    1.163244408495018,
+    1.8500752729179624,
+    2.13520807046109,
+    0.49503975760294416,
+    0.9204231929511817,
+    1.668066546902086,
+    1.9264659708130694,
+    2.1447293623889436,
+    2.127533142282118,
+    1.974847558479496,
+    2.4696236174554542,
+    2.20473152407202,
+    2.203311666129366,
+    2.29870133187249,
+    2.0122923149206144,
+    1.7921241264382388,
+    1.7155175048028894,
+    2.098207467349681,
+    2.1902335861993834,
+    2.3290284897409492,
+    2.039961600401625,
+    2.230989074184208,
+    2.27323943777526,
+    2.156429657505157,
+    2.5505410151423007,
+    3.0735814824708996,
+    2.2013741861314884,
+    2.629847774686482,
+    2.31126238329216,
+    2.7264210210116744,
+    1.9040909466652352,
+    2.0299339124558173,
+    1.733995116632741,
+    2.27171099209359,
+    2.624695421687406,
+    2.631442884701869,
+    2.0525737389345977,
+    2.244006891412937,
+    1.8108938762685511,
+    1.9576643338896247,
+    2.0388894963020903,
+    2.1255994950688546,
+    1.9603679075765967,
+    2.0838896481212714,
+    1.9702443298538128,
+    2.4828045744864085,
+    2.202130259401592,
+    2.1783666838081217,
+    2.4381095914770867,
+    2.1142005286676273,
+    1.709084122849049,
+    2.560769290962753,
+    2.335506655619213,
+    2.3638634012751876,
+    2.236251691791722,
+    2.0146103414907657,
+    2.358663257936314,
+    2.4419528914724538,
+    1.530386727260268,
+    1.775825125039205,
+    2.139433766647185,
+    1.8578852966561499,
+    2.1734299507781714,
+    2.2128766967196043,
+    2.5401012478469056,
+    2.2082077856830438,
+    2.241863637456163,
+    2.4972257458014155,
+    2.0969591835487904,
+    2.316835429324442,
+    3.02214791350184,
+    3.4453092588206573,
+    1.9657378716352412,
+    2.3334134832138886,
+    3.1605437586812855,
+    3.0373692166140245,
+    3.4538373356626835,
+    2.383293871578651,
+    3.142438533250015,
+    3.158846844809432,
+    2.441129741489135,
+    2.7539958893241874,
+    2.6668951835761163,
+    2.7508480227358234,
+    3.158277999577905,
+    3.5631328700944778,
+    2.3944022702141297,
+    2.531245230250562,
+    2.219639493443708,
+    2.7350460976477677,
+    1.9808667027306512,
+    2.587815956488299,
+    2.9351996650769365,
+    2.4525536934492607,
+    2.325827377315022,
+    2.6424940013942546,
+    2.8814153195378367,
+    3.182020151501547,
+    2.624647269128559,
+    2.83846339231809,
+    2.7848743878566893,
+    1.9677326214725213,
+    2.5560327966481964,
+    3.2588482159791425,
+    3.3956455833106247,
+    3.2131572400073765,
+    2.6794340504152956,
+    2.7380450078134118,
+    2.9134605334080543,
+    2.9689638873791253,
+    2.5608479426855553,
+    3.065265503154251,
+    3.309197111727485,
+    3.319265775652184,
+    2.747899568132027,
+    3.0131276188226366,
+    3.09088798077903,
+    1.982030847411238,
+    2.290013174939986,
+    2.1893223544903435,
+    2.4170062179414344,
+    2.4406028914598608,
+    2.7032496659234084,
+    2.771776015445994,
+    3.0176891020915946,
+    2.576187206950408,
+    3.167113261225495,
+    3.2479818963838625,
+    2.644706914952849,
+    2.851051617900339,
+    3.0349154928990174,
+    2.179241237431256,
+    2.753141054452726,
+    3.093277830115724,
+    2.9326177524480954,
+    0.6568233700623587,
+    0.9070664767982706,
+    0.8521125453744749,
+    1.0367485031153194,
+    1.1380148888506127,
+    1.3932350532191329,
+    1.1725948930349004,
+    0.7302670029908,
+    0.6939700697527615,
+    0.23666747822889964,
+    0.4359121681466043,
+    0.723171660454561,
+    0.264363829145981,
+    0.32258812424809175,
+    0.25864000140641563,
+    0.28532772404878726,
+    1.0060615293212223,
+    0.3394339296669244,
+    0.33388634008002116,
+    0.3080600350357656,
+    0.3150525891039697,
+    0.2257824620141066,
+    0.38850970637575255,
+    0.39745810766315415,
+    0.2700253810224549,
+    0.8270438801946653,
+    0.5237499399475567,
+    0.39498185185302903,
+    0.2183357765221281,
+    0.2259297049988602,
+    0.26688978409237407,
+    1.050508200793601,
+    0.24682612429371525,
+    0.3587237724657655,
+    0.5645277321272797,
+    0.47058219083164454,
+    0.3162675206269596,
+    0.5985695285892625,
+    0.29804952998441636,
+    0.33593322232309575,
+    0.26946150936723523,
+    0.40152076087116484,
+    0.3407518336084756,
+    0.29807276195555876,
+    0.30007626005604937,
+    0.30508934969906853,
+    0.4097002138668415,
+    0.6571591471922154,
+    0.7174791484558796,
+    0.39203379931147353,
+    0.2801380821792585,
+    0.3583660073425258,
+    0.43284480132676695,
+    0.5150456257949636,
+    0.40630213386276504,
+    0.4330597527332136,
+    0.4881457577586801,
+    0.23923958297145725,
+    0.2276420073776108,
+    0.20702940162613714,
+    0.5351442468943848,
+    0.3445588819977736,
+    0.4741847895282527,
+    0.37634723878620313,
+    0.4073915617018997
+  ]
+}

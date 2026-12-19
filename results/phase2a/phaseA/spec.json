@@ -1,0 +1,43 @@
+{
+  "signature": {
+    "config": "14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba",
+    "index": "0e83dee470bca51ebfd44394ac57cd7136e3ce497660af7c47c171348242e947",
+    "data": "315135fcc2933a464f805a7485320dc15bac919008c459cd038a7df1d40dc4ef",
+    "phase": "A",
+    "anchor": 0.05,
+    "center": false,
+    "rank": 128,
+    "tokens": 2000000,
+    "seeds": [
+      71,
+      193
+    ],
+    "lr": 0.0005,
+    "batch": 2,
+    "accum": 8,
+    "qa": 512,
+    "em": 128,
+    "qa_batch": 16,
+    "torch": "2.14.0+cu130",
+    "transformers": "5.24.1",
+    "donors": {
+      "1": "d2f2b00b1913d0c508acee1c04051c648ce9dcf4e0328702fc5f0ed4d14dc7bf",
+      "14": "56f2a0e34e77d02ced3a9a25569283b1836dd0480faeb5c26811d9fdb70e9ead"
+    },
+    "code": {
+      "address.py": "81e72d65a13eaf6d2bbb4ee0e8d779356e28292b977c18de882d59ac0cf8bb59",
+      "memory.py": "0677c7cacc7778f5bb11e6cf0baa65203f9ec098b055971f77f87a498e61daef",
+      "qwen.py": "b989b4f19d9b79b2afc93904ad0e9da5b31af79386ba0ff89ca992708890545c",
+      "experiment.py": "2cf70c9763a612a8b2ee17f5e8d30b7040e671e7737600033580c48c07e680b9",
+      "stage2.py": "df7e4c1693d5e469b5c608c2d8d7d87a38cfae17c4b27d29cf288d5e640da961",
+      "donors.py": "38129b04bbc2dcce0e646d51040799b3534c4bdc1def599cff59c84c78b4ff95",
+      "recipient.py": "544b6c4accc1542f75c16b67a365a8fe775576b7b3ddb47c7997d1eb2b417dba",
+      "phases.py": "a2a9a71ad71c8800fbd854921006a8b0891ba4dbf78aa2de4558b1894dea8e98",
+      "phase_cache.py": "75e5d4f18a4575b9f0e870b148bfa43d8be2ccc4cc3414ba5183f47f45420b7b",
+      "phase_eval.py": "cb2c6712b354aeffd6fe817354d97ee020b2188c8f516eb1a5952b6394b611c1",
+      "probe.py": "403d0046f9fdcbab26e76e50a5eeaccb1151d19fccb48652fbdfc967b89f9608"
+    }
+  },
+  "site": null,
+  "layer": null
+}

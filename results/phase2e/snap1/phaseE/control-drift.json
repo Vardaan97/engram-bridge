@@ -1,0 +1,10 @@
+{
+  "mean_delta_nll": 0.0,
+  "max_abs_window_delta": 0.0,
+  "exact": true,
+  "qa_mean_deltas": {
+    "em": 0.0,
+    "gold_logp": 0.0,
+    "gold_logp_per_token": 0.0
+  }
+}

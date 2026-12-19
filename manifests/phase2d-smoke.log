@@ -1,0 +1,86 @@
+W1218 23:47:18.810000 28473 .cpuenv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+PASS production geometry and equal 14,155,784 parameters, fixed seeds, replay indices and cap
+Dense rows 1031 packed bytes 272184
+Packing 256 0 1031
+Packing 8 0 1031
+PASS train both dense maps equal synthetic FP8 memmap bit for bit
+PASS screen both dense maps equal synthetic FP8 memmap bit for bit
+PASS confirm both dense maps equal synthetic FP8 memmap bit for bit
+PASS Phase D signature rejects kernel changes
+Block 1 linear_attn parity {'batch': 2, 'length': 256, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Block 1 linear_attn parity {'batch': 2, 'length': 37, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Site-1 suffix gradient {'site': 1, 'batch': 1, 'length': 16, 'recompute': 4, 'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}
+Dense rows 1031 packed bytes 272184
+Packing 256 0 1031
+Packing 8 0 1031
+Site-1 memory canary {'site': 1, 'batch': 4, 'length': 16, 'chunk': 16, 'recompute': 4, 'peak_gib': None, 'grad_norm': 0.1977311223745346, 'nll': 6.255331039428711}
+Caching ./tmpd4vpf3ux/cache/train/train [3] 0 9
+Caching ./tmpd4vpf3ux/cache/screen/eval [3] 0 12
+Caching ./tmpd4vpf3ux/cache/confirm/eval [3] 0 18
+Starting 311 bypass
+Evaluated ./tmpd4vpf3ux/D/seed-311 bypass 288 labels
+Evaluated ./tmpd4vpf3ux/D/screen/seed-311 bypass 192 labels
+QA bypass {'em': 0.0, 'gold_logp': -15.636625289916992, 'gold_logp_per_token': -6.256437619527182}
+Starting 311 stitched
+reader parameters 1288
+{"arm": "stitched", "step": 1, "steps": 3, "nll": 6.245579719543457, "grad": 0.2043352872133255, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.13873045146465302, 0.13816216588020325, 0.13958342373371124, 0.13163992762565613], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 3522.39437380352}
+{"arm": "stitched", "step": 3, "steps": 3, "nll": 6.238012313842773, "grad": 0.431888610124588, "alpha": [0.49945518374443054, 0.4995840787887573, 0.49941590428352356, 0.49970313906669617], "bias": [-2.0055086612701416, -2.003878355026245, -2.0058395862579346, -2.003025770187378], "mean_gate": [0.1261737197637558, 0.14818409085273743, 0.1671116054058075, 0.11948894709348679], "lr": 0.00025, "kl": 7.306335874091019e-07, "tokens_per_second": 2848.6881330333854}
+Evaluated ./tmpd4vpf3ux/D/seed-311 stitched 288 labels
+Evaluated ./tmpd4vpf3ux/D/seed-311 address-swap 288 labels
+Evaluated ./tmpd4vpf3ux/D/screen/seed-311 stitched 192 labels
+Evaluated ./tmpd4vpf3ux/D/screen/seed-311 address-swap 192 labels
+QA stitched {'em': 0.0, 'gold_logp': -15.6371169090271, 'gold_logp_per_token': -6.256637970606485}
+Starting 311 stitched-permuted
+reader parameters 1288
+{"arm": "stitched-permuted", "step": 1, "steps": 3, "nll": 6.245579719543457, "grad": 0.17050033807754517, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.12077943980693817, 0.1309991329908371, 0.1422004997730255, 0.12826819717884064], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 3672.664140417088}
+{"arm": "stitched-permuted", "step": 3, "steps": 3, "nll": 6.23783016204834, "grad": 0.4589134156703949, "alpha": [0.5002133250236511, 0.5005812644958496, 0.500581681728363, 0.5005368590354919], "bias": [-1.9979467391967773, -1.994280457496643, -1.9942207336425781, -1.9946975708007812], "mean_gate": [0.14256638288497925, 0.12775176763534546, 0.16019444167613983, 0.12687566876411438], "lr": 0.00025, "kl": 9.321702236775309e-07, "tokens_per_second": 3084.1859347424015}
+Block 1 linear_attn parity {'batch': 2, 'length': 256, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Block 1 linear_attn parity {'batch': 2, 'length': 37, 'y': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}, 'dx': {'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Parity {'rms': 0.0, 'relative_rms': 0.0, 'worst_token_rms': 0.0, 'mean_kl': 0.0, 'disagreement': 0.0, 'max_abs': 0.0}
+Site-1 suffix gradient {'site': 1, 'batch': 1, 'length': 16, 'recompute': 4, 'rel_l2': 0.0, 'cos': 1.0, 'norm_ratio': 1.0}
+Dense rows 1031 packed bytes 272184
+Packing 256 0 1031
+Packing 8 0 1031
+Site-1 memory canary {'site': 1, 'batch': 4, 'length': 16, 'chunk': 16, 'recompute': 4, 'peak_gib': None, 'grad_norm': 0.1977311223745346, 'nll': 6.255331039428711}
+Starting 311 stitched-permuted
+reader parameters 1288
+Evaluated ./tmpd4vpf3ux/D/seed-311 stitched-permuted 288 labels
+Evaluated ./tmpd4vpf3ux/D/screen/seed-311 stitched-permuted 192 labels
+QA stitched-permuted {'em': 0.0, 'gold_logp': -15.637995719909668, 'gold_logp_per_token': -6.25697914759318}
+Starting 311 qwen-only
+reader parameters 1288
+{"arm": "qwen-only", "step": 1, "steps": 3, "nll": 6.245579719543457, "grad": 0.0023687691427767277, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.14503364264965057, 0.11180105805397034, 0.13440264761447906, 0.14042730629444122], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 3588.541813416729}
+{"arm": "qwen-only", "step": 3, "steps": 3, "nll": 6.237917900085449, "grad": 0.00423633074387908, "alpha": [0.5002507567405701, 0.500298798084259, 0.4994654953479767, 0.4995073974132538], "bias": [-1.998079776763916, -1.9974113702774048, -2.005134344100952, -2.0040977001190186], "mean_gate": [0.11798906326293945, 0.07994674146175385, 0.10451222956180573, 0.10504665970802307], "lr": 0.00025, "kl": 7.604824503459895e-08, "tokens_per_second": 3117.9150615454896}
+Evaluated ./tmpd4vpf3ux/D/seed-311 qwen-only 288 labels
+Evaluated ./tmpd4vpf3ux/D/screen/seed-311 qwen-only 192 labels
+QA qwen-only {'em': 0.0, 'gold_logp': -15.636672019958496, 'gold_logp_per_token': -6.256492296854654}
+Starting 457 bypass
+Evaluated ./tmpd4vpf3ux/D/seed-457 bypass 288 labels
+Evaluated ./tmpd4vpf3ux/D/screen/seed-457 bypass 192 labels
+QA bypass {'em': 0.0, 'gold_logp': -15.636625289916992, 'gold_logp_per_token': -6.256437619527182}
+Starting 457 stitched
+reader parameters 1288
+{"arm": "stitched", "step": 1, "steps": 3, "nll": 6.241336822509766, "grad": 0.1791267693042755, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.12194536626338959, 0.12803323566913605, 0.14639884233474731, 0.10548780113458633], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 3524.455557915639}
+{"arm": "stitched", "step": 3, "steps": 3, "nll": 6.253602027893066, "grad": 0.6803281903266907, "alpha": [0.49944645166397095, 0.4994330108165741, 0.4994434416294098, 0.4994141161441803], "bias": [-2.005566120147705, -2.005697250366211, -2.0055792331695557, -2.005866527557373], "mean_gate": [0.17447911202907562, 0.14351749420166016, 0.12151139974594116, 0.13525746762752533], "lr": 0.00025, "kl": 1.3790629509458086e-06, "tokens_per_second": 2976.939076286334}
+Evaluated ./tmpd4vpf3ux/D/seed-457 stitched 288 labels
+Evaluated ./tmpd4vpf3ux/D/seed-457 address-swap 288 labels
+Evaluated ./tmpd4vpf3ux/D/screen/seed-457 stitched 192 labels
+Evaluated ./tmpd4vpf3ux/D/screen/seed-457 address-swap 192 labels
+QA stitched {'em': 0.0, 'gold_logp': -15.635875701904297, 'gold_logp_per_token': -6.256142616271973}
+Starting 457 stitched-permuted
+reader parameters 1288
+{"arm": "stitched-permuted", "step": 1, "steps": 3, "nll": 6.241336822509766, "grad": 0.16010479629039764, "alpha": [0.5, 0.5, 0.5, 0.5], "bias": [-2.0, -2.0, -2.0, -2.0], "mean_gate": [0.12622928619384766, 0.12965098023414612, 0.14081117510795593, 0.12736719846725464], "lr": 0.0005, "kl": 0.0, "tokens_per_second": 3664.646788632821}
+{"arm": "stitched-permuted", "step": 3, "steps": 3, "nll": 6.252983570098877, "grad": 0.43273186683654785, "alpha": [0.4994131624698639, 0.49966028332710266, 0.4995688498020172, 0.4997420310974121], "bias": [-2.0057899951934814, -2.0028934478759766, -2.0037169456481934, -2.002453327178955], "mean_gate": [0.10814718902111053, 0.13232719898223877, 0.11562980711460114, 0.1345982849597931], "lr": 0.00025, "kl": 4.256738748154021e-07, "tokens_per_second": 3082.5189735825443}
+Evaluated ./tmpd4vpf3ux/D/seed-457 stitched-permuted 288 labels
+Evaluated ./tmpd4vpf3ux/D/screen/seed-457 stitched-permuted 192 labels
+QA stitched-permuted {'em': 0.0, 'gold_logp': -15.638755321502686, 'gold_logp_per_token': -6.25731078783671}
+PASS STOP between checkpoint and eval, original receipt and optimizer untouched on resume
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+PASS both seeds and splits, per-token swaps match independent raw address replay
+PASS five fits, two-seed record means before bootstrap, paired control, reused QA, reference replay

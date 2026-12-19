@@ -1,0 +1,738 @@
+[
+  {
+    "id": "571c3c47dd7acb1400e4c09f",
+    "arms": {
+      "bypass": {
+        "prediction": "Water.",
+        "em": 1,
+        "gold_logp": -4.215265274047852,
+        "gold_logp_per_token": -4.215265274047852
+      },
+      "real": {
+        "prediction": "The oxygen released by photosynthesis comes from water.",
+        "em": 0,
+        "gold_logp": -4.7667646408081055,
+        "gold_logp_per_token": -4.7667646408081055
+      },
+      "permuted": {
+        "prediction": "The oxygen released by photosynthesis comes from water.",
+        "em": 0,
+        "gold_logp": -4.928736686706543,
+        "gold_logp_per_token": -4.928736686706543
+      }
+    }
+  },
+  {
+    "id": "5725bb34271a42140099d0c7",
+    "arms": {
+      "bypass": {
+        "prediction": "John F. Kennedy",
+        "em": 1,
+        "gold_logp": -0.2190260887145996,
+        "gold_logp_per_token": -0.0547565221786499
+      },
+      "real": {
+        "prediction": "John F. Kennedy",
+        "em": 1,
+        "gold_logp": -0.4060746431350708,
+        "gold_logp_per_token": -0.1015186607837677
+      },
+      "permuted": {
+        "prediction": "John F. Kennedy",
+        "em": 1,
+        "gold_logp": -0.45978155732154846,
+        "gold_logp_per_token": -0.11494538933038712
+      }
+    }
+  },
+  {
+    "id": "572736fc5951b619008f86d9",
+    "arms": {
+      "bypass": {
+        "prediction": "1962.",
+        "em": 0,
+        "gold_logp": -3.6379542350769043,
+        "gold_logp_per_token": -0.7275908470153809
+      },
+      "real": {
+        "prediction": "1962.",
+        "em": 0,
+        "gold_logp": -4.41972017288208,
+        "gold_logp_per_token": -0.883944034576416
+      },
+      "permuted": {
+        "prediction": "1962.",
+        "em": 0,
+        "gold_logp": -4.312832832336426,
+        "gold_logp_per_token": -0.8625665664672851
+      }
+    }
+  },
+  {
+    "id": "5725ceb989a1e219009abf0a",
+    "arms": {
+      "bypass": {
+        "prediction": "Two.",
+        "em": 1,
+        "gold_logp": -2.9670989513397217,
+        "gold_logp_per_token": -2.9670989513397217
+      },
+      "real": {
+        "prediction": "Two.",
+        "em": 1,
+        "gold_logp": -3.1224942207336426,
+        "gold_logp_per_token": -3.1224942207336426
+      },
+      "permuted": {
+        "prediction": "Two.",
+        "em": 1,
+        "gold_logp": -3.253483533859253,
+        "gold_logp_per_token": -3.253483533859253
+      }
+    }
+  },
+  {
+    "id": "56f82989aef2371900625e6c",
+    "arms": {
+      "bypass": {
+        "prediction": "They took him to Eisenach, where they left him in the care",
+        "em": 0,
+        "gold_logp": -9.406828880310059,
+        "gold_logp_per_token": -3.1356096267700195
+      },
+      "real": {
+        "prediction": "They took him to the Elector Frederick's castle at Wartburg.",
+        "em": 0,
+        "gold_logp": -9.40611457824707,
+        "gold_logp_per_token": -3.135371526082357
+      },
+      "permuted": {
+        "prediction": "They took him to the Elector Frederick the Wise's castle at Wart",
+        "em": 0,
+        "gold_logp": -9.658036231994629,
+        "gold_logp_per_token": -3.2193454106648765
+      }
+    }
+  },
+  {
+    "id": "572943ab1d0469140077921d",
+    "arms": {
+      "bypass": {
+        "prediction": "The Intergovernmental Panel on Climate Change (IPCC) said",
+        "em": 0,
+        "gold_logp": -9.007672309875488,
+        "gold_logp_per_token": -1.8015344619750977
+      },
+      "real": {
+        "prediction": "Barton's investigation was \"misguided and illegitimate\" according to the",
+        "em": 0,
+        "gold_logp": -9.692281723022461,
+        "gold_logp_per_token": -1.9384563446044922
+      },
+      "permuted": {
+        "prediction": "Barton's investigation was \"misguided and illegitimate\" according to the",
+        "em": 0,
+        "gold_logp": -9.523109436035156,
+        "gold_logp_per_token": -1.9046218872070313
+      }
+    }
+  },
+  {
+    "id": "57284618ff5b5019007da0aa",
+    "arms": {
+      "bypass": {
+        "prediction": "Shimer College students were allowed to transfer to the University of Chicago in",
+        "em": 0,
+        "gold_logp": -16.922077178955078,
+        "gold_logp_per_token": -4.2305192947387695
+      },
+      "real": {
+        "prediction": "Shimer College students were allowed to transfer to the University of Chicago in",
+        "em": 0,
+        "gold_logp": -16.393156051635742,
+        "gold_logp_per_token": -4.0982890129089355
+      },
+      "permuted": {
+        "prediction": "Shimer College students were allowed to transfer to the University of Chicago in",
+        "em": 0,
+        "gold_logp": -16.299699783325195,
+        "gold_logp_per_token": -4.074924945831299
+      }
+    }
+  },
+  {
+    "id": "56f8599aa6d7ea1400e175b2",
+    "arms": {
+      "bypass": {
+        "prediction": "In 1520, Luther wrote three treatises that outlined",
+        "em": 0,
+        "gold_logp": -15.201845169067383,
+        "gold_logp_per_token": -3.8004612922668457
+      },
+      "real": {
+        "prediction": "The Smalcald Articles.",
+        "em": 0,
+        "gold_logp": -14.6124267578125,
+        "gold_logp_per_token": -3.653106689453125
+      },
+      "permuted": {
+        "prediction": "The Smalcald Articles.",
+        "em": 0,
+        "gold_logp": -14.538281440734863,
+        "gold_logp_per_token": -3.634570360183716
+      }
+    }
+  },
+  {
+    "id": "5726241189a1e219009ac2e1",
+    "arms": {
+      "bypass": {
+        "prediction": "The oil crisis caused oil companies to increase oil supplies in the United States",
+        "em": 0,
+        "gold_logp": -8.414094924926758,
+        "gold_logp_per_token": -8.414094924926758
+      },
+      "real": {
+        "prediction": "The oil crisis caused oil companies to increase oil supplies in the United States",
+        "em": 0,
+        "gold_logp": -7.461328029632568,
+        "gold_logp_per_token": -7.461328029632568
+      },
+      "permuted": {
+        "prediction": "The oil crisis caused oil companies to increase oil supplies in the United States",
+        "em": 0,
+        "gold_logp": -7.317474365234375,
+        "gold_logp_per_token": -7.317474365234375
+      }
+    }
+  },
+  {
+    "id": "572ffbaa947a6a140053cee6",
+    "arms": {
+      "bypass": {
+        "prediction": "The Western governments supported fledgling Islamists in the 19",
+        "em": 0,
+        "gold_logp": -6.0774126052856445,
+        "gold_logp_per_token": -0.7596765756607056
+      },
+      "real": {
+        "prediction": "The United States and the United Kingdom supported the Muslim Brotherhood in Egypt in",
+        "em": 0,
+        "gold_logp": -5.804905891418457,
+        "gold_logp_per_token": -0.7256132364273071
+      },
+      "permuted": {
+        "prediction": "The United States and the United Kingdom supported the Muslim Brotherhood in the",
+        "em": 0,
+        "gold_logp": -5.8434648513793945,
+        "gold_logp_per_token": -0.7304331064224243
+      }
+    }
+  },
+  {
+    "id": "56e0c2307aa994140058e6e0",
+    "arms": {
+      "bypass": {
+        "prediction": "Nikola Tesla, the renowned inventor and electrical engineer, is not known to",
+        "em": 0,
+        "gold_logp": -6.583646297454834,
+        "gold_logp_per_token": -3.291823148727417
+      },
+      "real": {
+        "prediction": "",
+        "em": 0,
+        "gold_logp": -7.040313243865967,
+        "gold_logp_per_token": -3.5201566219329834
+      },
+      "permuted": {
+        "prediction": "",
+        "em": 0,
+        "gold_logp": -7.067056655883789,
+        "gold_logp_per_token": -3.5335283279418945
+      }
+    }
+  },
+  {
+    "id": "56f8989f9e9bad19000a01a6",
+    "arms": {
+      "bypass": {
+        "prediction": "In his 1529 treatise, \"On the Council",
+        "em": 0,
+        "gold_logp": -10.683682441711426,
+        "gold_logp_per_token": -3.561227480570475
+      },
+      "real": {
+        "prediction": "In his 1520 treatise \"To the Christian Nob",
+        "em": 0,
+        "gold_logp": -13.290410995483398,
+        "gold_logp_per_token": -4.430136998494466
+      },
+      "permuted": {
+        "prediction": "In his 1520 treatise \"To the Christian Nob",
+        "em": 0,
+        "gold_logp": -13.329230308532715,
+        "gold_logp_per_token": -4.443076769510905
+      }
+    }
+  },
+  {
+    "id": "57268ff9f1498d1400e8e3e7",
+    "arms": {
+      "bypass": {
+        "prediction": "2",
+        "em": 0,
+        "gold_logp": -5.505480766296387,
+        "gold_logp_per_token": -5.505480766296387
+      },
+      "real": {
+        "prediction": "2",
+        "em": 0,
+        "gold_logp": -5.204355239868164,
+        "gold_logp_per_token": -5.204355239868164
+      },
+      "permuted": {
+        "prediction": "2",
+        "em": 0,
+        "gold_logp": -5.277866363525391,
+        "gold_logp_per_token": -5.277866363525391
+      }
+    }
+  },
+  {
+    "id": "5727ea45ff5b5019007d9870",
+    "arms": {
+      "bypass": {
+        "prediction": "The job market will be flooded with workers, and wages will fall.",
+        "em": 0,
+        "gold_logp": -12.18354320526123,
+        "gold_logp_per_token": -6.091771602630615
+      },
+      "real": {
+        "prediction": "The job market will be flooded with workers, and the wages will be",
+        "em": 0,
+        "gold_logp": -11.942687034606934,
+        "gold_logp_per_token": -5.971343517303467
+      },
+      "permuted": {
+        "prediction": "The job market will be flooded with workers, and the wages will be",
+        "em": 0,
+        "gold_logp": -12.05663776397705,
+        "gold_logp_per_token": -6.028318881988525
+      }
+    }
+  },
+  {
+    "id": "5729a3716aef05140015506a",
+    "arms": {
+      "bypass": {
+        "prediction": "Olivier Messiaen",
+        "em": 1,
+        "gold_logp": -0.9251496195793152,
+        "gold_logp_per_token": -0.2312874048948288
+      },
+      "real": {
+        "prediction": "Olivier Messiaen",
+        "em": 1,
+        "gold_logp": -1.4122992753982544,
+        "gold_logp_per_token": -0.3530748188495636
+      },
+      "permuted": {
+        "prediction": "Olivier Messiaen",
+        "em": 1,
+        "gold_logp": -1.5151945352554321,
+        "gold_logp_per_token": -0.37879863381385803
+      }
+    }
+  },
+  {
+    "id": "57281cb22ca10214002d9e21",
+    "arms": {
+      "bypass": {
+        "prediction": "A Christmas Carol",
+        "em": 1,
+        "gold_logp": -0.259195476770401,
+        "gold_logp_per_token": -0.08639849225680034
+      },
+      "real": {
+        "prediction": "A Christmas Carol",
+        "em": 1,
+        "gold_logp": -0.866298258304596,
+        "gold_logp_per_token": -0.288766086101532
+      },
+      "permuted": {
+        "prediction": "A Christmas Carol",
+        "em": 1,
+        "gold_logp": -1.3204768896102905,
+        "gold_logp_per_token": -0.4401589632034302
+      }
+    }
+  },
+  {
+    "id": "56e108abe3433e1400422b0d",
+    "arms": {
+      "bypass": {
+        "prediction": "The operator would observe the reflected signal using a receiver, which is a",
+        "em": 0,
+        "gold_logp": -21.146099090576172,
+        "gold_logp_per_token": -10.573049545288086
+      },
+      "real": {
+        "prediction": "The operator would observe the reflected signal using a receiver.",
+        "em": 0,
+        "gold_logp": -19.45914649963379,
+        "gold_logp_per_token": -9.729573249816895
+      },
+      "permuted": {
+        "prediction": "The operator would observe the reflected signal using a receiver.",
+        "em": 0,
+        "gold_logp": -19.163488388061523,
+        "gold_logp_per_token": -9.581744194030762
+      }
+    }
+  },
+  {
+    "id": "5726a0205951b619008f781d",
+    "arms": {
+      "bypass": {
+        "prediction": "Caen stone.",
+        "em": 0,
+        "gold_logp": -14.13148307800293,
+        "gold_logp_per_token": -3.5328707695007324
+      },
+      "real": {
+        "prediction": "The staircase was designed by J.W. Wild and was constructed of Ca",
+        "em": 0,
+        "gold_logp": -12.853166580200195,
+        "gold_logp_per_token": -3.213291645050049
+      },
+      "permuted": {
+        "prediction": "The staircase was designed by J.W. Wild and was constructed of Ca",
+        "em": 0,
+        "gold_logp": -13.474641799926758,
+        "gold_logp_per_token": -3.3686604499816895
+      }
+    }
+  },
+  {
+    "id": "57339a554776f41900660e75",
+    "arms": {
+      "bypass": {
+        "prediction": "The Maria Sk\u0142odowska-Curie National Research Institute of Oncology in",
+        "em": 0,
+        "gold_logp": -7.913778781890869,
+        "gold_logp_per_token": -1.5827557563781738
+      },
+      "real": {
+        "prediction": "The National Institute of Cardiology in Warsaw is the highest reference hospital in",
+        "em": 0,
+        "gold_logp": -5.823106288909912,
+        "gold_logp_per_token": -1.1646212577819823
+      },
+      "permuted": {
+        "prediction": "The National Institute of Cardiology in Warsaw is the highest reference hospital in",
+        "em": 0,
+        "gold_logp": -5.888598442077637,
+        "gold_logp_per_token": -1.1777196884155274
+      }
+    }
+  },
+  {
+    "id": "571099b2b654c5140001f9b6",
+    "arms": {
+      "bypass": {
+        "prediction": "1562-1598",
+        "em": 0,
+        "gold_logp": -18.794048309326172,
+        "gold_logp_per_token": -2.3492560386657715
+      },
+      "real": {
+        "prediction": "1562-1598",
+        "em": 0,
+        "gold_logp": -15.422136306762695,
+        "gold_logp_per_token": -1.927767038345337
+      },
+      "permuted": {
+        "prediction": "1562-1598",
+        "em": 0,
+        "gold_logp": -15.444196701049805,
+        "gold_logp_per_token": -1.9305245876312256
+      }
+    }
+  },
+  {
+    "id": "573081c2069b531400832136",
+    "arms": {
+      "bypass": {
+        "prediction": "The original country would be the imperial power.",
+        "em": 0,
+        "gold_logp": -11.953527450561523,
+        "gold_logp_per_token": -5.976763725280762
+      },
+      "real": {
+        "prediction": "The original country would be the imperialist country.",
+        "em": 0,
+        "gold_logp": -11.727032661437988,
+        "gold_logp_per_token": -5.863516330718994
+      },
+      "permuted": {
+        "prediction": "The original country would be the imperialist country.",
+        "em": 0,
+        "gold_logp": -11.166851043701172,
+        "gold_logp_per_token": -5.583425521850586
+      }
+    }
+  },
+  {
+    "id": "57266783f1498d1400e8de8a",
+    "arms": {
+      "bypass": {
+        "prediction": "They plotted to murder him.",
+        "em": 0,
+        "gold_logp": -13.332408905029297,
+        "gold_logp_per_token": -6.666204452514648
+      },
+      "real": {
+        "prediction": "They plotted to kill him.",
+        "em": 0,
+        "gold_logp": -14.449410438537598,
+        "gold_logp_per_token": -7.224705219268799
+      },
+      "permuted": {
+        "prediction": "They plotted to kill him.",
+        "em": 0,
+        "gold_logp": -14.726447105407715,
+        "gold_logp_per_token": -7.363223552703857
+      }
+    }
+  },
+  {
+    "id": "57300bf504bcaa1900d77087",
+    "arms": {
+      "bypass": {
+        "prediction": "The Rhine Bridge is a bridge in the city of Basel, Switzerland",
+        "em": 0,
+        "gold_logp": -8.338265419006348,
+        "gold_logp_per_token": -4.169132709503174
+      },
+      "real": {
+        "prediction": "The Rhine Bridge is located in the city of Basel, Switzerland.",
+        "em": 0,
+        "gold_logp": -8.320046424865723,
+        "gold_logp_per_token": -4.160023212432861
+      },
+      "permuted": {
+        "prediction": "The Rhine Bridge is located in the city of Basel, Switzerland.",
+        "em": 0,
+        "gold_logp": -8.763507843017578,
+        "gold_logp_per_token": -4.381753921508789
+      }
+    }
+  },
+  {
+    "id": "57265e11708984140094c3be",
+    "arms": {
+      "bypass": {
+        "prediction": "$40 per barrel",
+        "em": 1,
+        "gold_logp": -9.754322052001953,
+        "gold_logp_per_token": -1.6257203420003254
+      },
+      "real": {
+        "prediction": "$40.25",
+        "em": 0,
+        "gold_logp": -10.811327934265137,
+        "gold_logp_per_token": -1.8018879890441895
+      },
+      "permuted": {
+        "prediction": "$40.25",
+        "em": 0,
+        "gold_logp": -10.776211738586426,
+        "gold_logp_per_token": -1.7960352897644043
+      }
+    }
+  },
+  {
+    "id": "570607f575f01819005e78b8",
+    "arms": {
+      "bypass": {
+        "prediction": "Riverside",
+        "em": 1,
+        "gold_logp": -0.5539236068725586,
+        "gold_logp_per_token": -0.5539236068725586
+      },
+      "real": {
+        "prediction": "Riverside",
+        "em": 1,
+        "gold_logp": -1.3555186986923218,
+        "gold_logp_per_token": -1.3555186986923218
+      },
+      "permuted": {
+        "prediction": "Riverside",
+        "em": 1,
+        "gold_logp": -1.4761765003204346,
+        "gold_logp_per_token": -1.4761765003204346
+      }
+    }
+  },
+  {
+    "id": "572f59b4a23a5019007fc58a",
+    "arms": {
+      "bypass": {
+        "prediction": "Lake Constance.",
+        "em": 0,
+        "gold_logp": -3.7751963138580322,
+        "gold_logp_per_token": -1.2583987712860107
+      },
+      "real": {
+        "prediction": "Lake Constance.",
+        "em": 0,
+        "gold_logp": -6.76593542098999,
+        "gold_logp_per_token": -2.2553118069966636
+      },
+      "permuted": {
+        "prediction": "Lake Constance.",
+        "em": 0,
+        "gold_logp": -6.733759880065918,
+        "gold_logp_per_token": -2.244586626688639
+      }
+    }
+  },
+  {
+    "id": "56dfa3394a1a83140091ebfd",
+    "arms": {
+      "bypass": {
+        "prediction": "George Westinghouse",
+        "em": 0,
+        "gold_logp": -4.28334903717041,
+        "gold_logp_per_token": -1.4277830123901367
+      },
+      "real": {
+        "prediction": "",
+        "em": 0,
+        "gold_logp": -4.545375823974609,
+        "gold_logp_per_token": -1.5151252746582031
+      },
+      "permuted": {
+        "prediction": "",
+        "em": 0,
+        "gold_logp": -4.771553993225098,
+        "gold_logp_per_token": -1.5905179977416992
+      }
+    }
+  },
+  {
+    "id": "56dfa3c338dc421700152155",
+    "arms": {
+      "bypass": {
+        "prediction": "Austrian Polytechnic",
+        "em": 1,
+        "gold_logp": -0.6764093637466431,
+        "gold_logp_per_token": -0.16910234093666077
+      },
+      "real": {
+        "prediction": "He enrolled in the Austrian Polytechnic in Graz, Austria.",
+        "em": 0,
+        "gold_logp": -2.1775941848754883,
+        "gold_logp_per_token": -0.5443985462188721
+      },
+      "permuted": {
+        "prediction": "He enrolled in the Polytechnic Institute of Graz.",
+        "em": 0,
+        "gold_logp": -2.6941921710968018,
+        "gold_logp_per_token": -0.6735480427742004
+      }
+    }
+  },
+  {
+    "id": "56f85e71a6d7ea1400e175c6",
+    "arms": {
+      "bypass": {
+        "prediction": "The common people knew nothing about the true meaning of the Mass.",
+        "em": 0,
+        "gold_logp": -7.341714382171631,
+        "gold_logp_per_token": -3.6708571910858154
+      },
+      "real": {
+        "prediction": "The common people knew nothing about the true meaning of the Mass.",
+        "em": 0,
+        "gold_logp": -7.205352783203125,
+        "gold_logp_per_token": -3.6026763916015625
+      },
+      "permuted": {
+        "prediction": "The common people knew nothing about the true meaning of the Mass.",
+        "em": 0,
+        "gold_logp": -7.272733688354492,
+        "gold_logp_per_token": -3.636366844177246
+      }
+    }
+  },
+  {
+    "id": "5727f16c3acd2414000df05e",
+    "arms": {
+      "bypass": {
+        "prediction": "Thomas Piketty, a French economist, concluded that the rising income inequality",
+        "em": 0,
+        "gold_logp": -12.353976249694824,
+        "gold_logp_per_token": -4.117992083231608
+      },
+      "real": {
+        "prediction": "",
+        "em": 0,
+        "gold_logp": -11.146612167358398,
+        "gold_logp_per_token": -3.7155373891194663
+      },
+      "permuted": {
+        "prediction": "",
+        "em": 0,
+        "gold_logp": -11.301094055175781,
+        "gold_logp_per_token": -3.7670313517252603
+      }
+    }
+  },
+  {
+    "id": "571cbe35dd7acb1400e4c13c",
+    "arms": {
+      "bypass": {
+        "prediction": "280 nm",
+        "em": 0,
+        "gold_logp": -19.52706527709961,
+        "gold_logp_per_token": -1.952706527709961
+      },
+      "real": {
+        "prediction": "280 nm",
+        "em": 0,
+        "gold_logp": -19.95520782470703,
+        "gold_logp_per_token": -1.995520782470703
+      },
+      "permuted": {
+        "prediction": "280 nm",
+        "em": 0,
+        "gold_logp": -19.922115325927734,
+        "gold_logp_per_token": -1.9922115325927734
+      }
+    }
+  },
+  {
+    "id": "57269b165951b619008f77b4",
+    "arms": {
+      "bypass": {
+        "prediction": "1960",
+        "em": 0,
+        "gold_logp": -10.827035903930664,
+        "gold_logp_per_token": -2.165407180786133
+      },
+      "real": {
+        "prediction": "1960",
+        "em": 0,
+        "gold_logp": -9.035409927368164,
+        "gold_logp_per_token": -1.8070819854736329
+      },
+      "permuted": {
+        "prediction": "1960",
+        "em": 0,
+        "gold_logp": -9.076532363891602,
+        "gold_logp_per_token": -1.8153064727783204
+      }
+    }
+  }
+]

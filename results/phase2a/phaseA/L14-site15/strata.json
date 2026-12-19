@@ -1,0 +1,102 @@
+{
+  "hard": {
+    "stitched minus bypass": {
+      "n": 20276,
+      "documents": 102,
+      "delta_nll": -1.005863664323796,
+      "ci95": [
+        -1.1018841439257367,
+        -0.9001618505428695
+      ]
+    },
+    "stitched minus stitched-permuted": {
+      "n": 20276,
+      "documents": 102,
+      "delta_nll": -0.0015601502692756002,
+      "ci95": [
+        -0.011657423573935047,
+        0.009220213956538199
+      ]
+    }
+  },
+  "aligned": {
+    "stitched minus bypass": {
+      "n": 101049,
+      "documents": 102,
+      "delta_nll": -0.16584175537311827,
+      "ci95": [
+        -0.1887742602210591,
+        -0.14207251080141792
+      ]
+    },
+    "stitched minus stitched-permuted": {
+      "n": 101049,
+      "documents": 102,
+      "delta_nll": 0.002606690683264444,
+      "ci95": [
+        0.0006376911906156969,
+        0.0046040344977494934
+      ]
+    }
+  },
+  "unaligned": {
+    "stitched minus bypass": {
+      "n": 327,
+      "documents": 26,
+      "delta_nll": -0.1268304805707288,
+      "ci95": [
+        -0.24567718165739783,
+        -0.01986370808428868
+      ]
+    },
+    "stitched minus stitched-permuted": {
+      "n": 327,
+      "documents": 26,
+      "delta_nll": -0.00939033896340314,
+      "ci95": [
+        -0.02916568485505934,
+        0.005351610999687252
+      ]
+    }
+  },
+  "hard_in_source": {
+    "stitched minus bypass": {
+      "n": 9647,
+      "documents": 31,
+      "delta_nll": -1.1290665319500481,
+      "ci95": [
+        -1.2605449479586497,
+        -0.9867516655950866
+      ]
+    },
+    "stitched minus stitched-permuted": {
+      "n": 9647,
+      "documents": 31,
+      "delta_nll": 0.007068142800223006,
+      "ci95": [
+        -0.005945260582825368,
+        0.023846672182307817
+      ]
+    }
+  },
+  "hard_out_of_source": {
+    "stitched minus bypass": {
+      "n": 10629,
+      "documents": 71,
+      "delta_nll": -0.8940433553586574,
+      "ci95": [
+        -1.029202180692292,
+        -0.7664570688645759
+      ]
+    },
+    "stitched minus stitched-permuted": {
+      "n": 10629,
+      "documents": 71,
+      "delta_nll": -0.009391286146729082,
+      "ci95": [
+        -0.023315233054217135,
+        0.0041095037024640405
+      ]
+    }
+  }
+}
