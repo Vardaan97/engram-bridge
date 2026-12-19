@@ -2,7 +2,7 @@
 
 Cross-model hashed n-gram table transfer via a prefix-causal tokeniser bridge: testing whether **Qwen4-35B-A3B** can read **DeepSeek-V4.1-Flash-1214**'s frozen Engram table (196.61B parameters across donor layers 1 and 14; primary test on layer 1, with layer 14 also screened), evaluated against both a **permuted-address control** and an **equal-parameter no-table adapter**.
 
-**[Full write-up](docs/WRITEUP.md)** · [Results and raw arrays](results/INDEX.md) · [Stage 1 forensics](docs/stage1-forensics.md) · [Citation](CITATION.cff)
+**[Full write-up](docs/WRITEUP.md)** · [Hugging Face article](https://huggingface.co/blog/Vardaan97/qwen4-reads-deepseek-engram) · [Results and raw arrays](results/INDEX.md) · [Stage 1 forensics](docs/stage1-forensics.md) · [Citation](CITATION.cff)
 
 - **Author:** [Vardaan97](https://github.com/Vardaan97)
 
